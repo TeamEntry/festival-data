@@ -8,7 +8,7 @@
   "venueLocation": {
     "latitude": 37.6656,
     "longitude": 126.7413,
-    "radiusMeters": 1500
+    "radiusMeters": 600
   },
   "colorHex": "#E4003A",
   "status": "scheduled",
@@ -25,135 +25,151 @@
     "backgroundHex": "#7A0F2A"
   },
   "siteMap": null,
-  "sources": [],
+  "sources": [
+    {
+      "label": "NOL 티켓 상세(포스터, 2차 라인업 이미지)",
+      "url": "https://nol.yanolja.com/ticket/products/26016908"
+    }
+  ],
   "stages": [],
   "artists": [
     {
-      "aliases": [],
-      "genres": [],
-      "id": "fms-1",
-      "name": "공원"
+      "id": "gongwon",
+      "name": "공원",
+      "aliases": [
+        "gongwon"
+      ],
+      "genres": []
     },
     {
+      "id": "far-east-asian-tigers",
+      "name": "극동아시아타이거즈",
       "aliases": [
         "Far East Asian Tigers"
       ],
-      "genres": [],
-      "id": "fms-2",
-      "name": "극동아시아타이거즈"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "fms-3",
-      "name": "더 폴스"
-    },
-    {
-      "aliases": [
-        "Redoor"
-      ],
-      "genres": [],
-      "id": "fms-4",
-      "name": "리도어"
-    },
-    {
+      "id": "sanbo",
+      "name": "산보",
       "aliases": [
         "Sanbo"
       ],
-      "genres": [],
-      "id": "fms-5",
-      "name": "산보"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "fms-6",
-      "name": "점무"
+      "id": "jungwoo",
+      "name": "정우",
+      "aliases": [
+        "JUNGWOO"
+      ],
+      "genres": []
     },
     {
+      "id": "redoor",
+      "name": "리도어",
+      "aliases": [
+        "Redoor"
+      ],
+      "genres": []
+    },
+    {
+      "id": "the-poles",
+      "name": "더 폴스",
+      "aliases": [
+        "The Poles"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hi-fi-unicorn",
+      "name": "하이파이유니콘",
+      "aliases": [
+        "Hi-Fi Un!corn"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kardi",
+      "name": "카디",
       "aliases": [
         "KARDI"
       ],
-      "genres": [],
-      "id": "fms-7",
-      "name": "카디"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "fms-8",
-      "name": "페퍼톤스"
+      "id": "peppertones",
+      "name": "페퍼톤스",
+      "aliases": [
+        "PEPPERTONES"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "fms-9",
-      "name": "하이파이유니콘"
-    },
-    {
+      "id": "dragon-pony",
+      "name": "드래곤포니",
       "aliases": [
         "Dragon Pony"
       ],
-      "genres": [],
-      "id": "fms-10",
-      "name": "드래곤포니"
+      "genres": []
     },
     {
+      "id": "lacuna",
+      "name": "라쿠나",
       "aliases": [
         "Lacuna"
       ],
-      "genres": [],
-      "id": "fms-11",
-      "name": "라쿠나"
+      "genres": []
     },
     {
+      "id": "lucy",
+      "name": "루시",
       "aliases": [
         "LUCY"
       ],
-      "genres": [],
-      "id": "fms-12",
-      "name": "루시"
+      "genres": []
     },
     {
+      "id": "the-solutions",
+      "name": "솔루션스",
       "aliases": [
         "THE SOLUTIONS"
       ],
-      "genres": [],
-      "id": "fms-13",
-      "name": "솔루션스"
+      "genres": []
     },
     {
+      "id": "axmxp",
+      "name": "에이엠피",
       "aliases": [
-        "에이엠피"
+        "AxMxP"
       ],
-      "genres": [],
-      "id": "fms-14",
-      "name": "AxMxP"
+      "genres": []
     },
     {
+      "id": "ftisland",
+      "name": "FT아일랜드",
       "aliases": [
         "FTISLAND"
       ],
-      "genres": [],
-      "id": "fms-15",
-      "name": "FT아일랜드"
+      "genres": []
     },
     {
+      "id": "n-flying",
+      "name": "엔플라잉",
       "aliases": [
         "N.Flying"
       ],
-      "genres": [],
-      "id": "fms-16",
-      "name": "엔플라잉"
+      "genres": []
     },
     {
+      "id": "future-peer-club",
+      "name": "퓨처피어클럽",
       "aliases": [
         "FuturePeerClub"
       ],
-      "genres": [],
-      "id": "fms-17",
-      "name": "퓨처피어클럽"
+      "genres": []
     }
   ],
-  "performances": []
+  "performances": [],
+  "notes": "NOL 상세의 2차 라인업 이미지(26016908-08.jpg) 기준 17팀. 요일 배정: 1/30(토) 공원, 극동아시아타이거즈, 산보, 정우, 리도어, 더 폴스, 하이파이유니콘, 카디, 페퍼톤스 / 1/31(일) 드래곤포니, 라쿠나, 루시, 솔루션스, AxMxP, FT아일랜드, 엔플라잉, 퓨처피어클럽. 앱에 '점무'로 들어간 이름은 이미지상 '정우(JUNGWOO)'. 무대와 타임테이블은 아직 없음. 킨텍스 몇 전시장인지는 상세에서 확인하지 못함. 반경은 킨텍스 제1, 2전시장 규모로 어림."
 }

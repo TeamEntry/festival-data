@@ -4,16 +4,37 @@
   "year": 2026,
   "firstDay": "2026-11-20",
   "dayCount": 3,
-  "venue": "킨텍스",
+  "venue": "킨텍스 제2전시장 7~10홀",
   "venueLocation": {
-    "latitude": 37.6656,
-    "longitude": 126.7413,
-    "radiusMeters": 1500
+    "latitude": 37.6647,
+    "longitude": 126.7419,
+    "radiusMeters": 400
   },
-  "colorHex": "#FF6A13",
+  "colorHex": "#080808",
   "status": "scheduled",
-  "timetablePublished": false,
-  "tickets": [],
+  "timetablePublished": true,
+  "tickets": [
+    {
+      "seller": "멜론티켓",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=213793"
+    },
+    {
+      "seller": "YES24 티켓",
+      "url": "https://ticket.yes24.com/Perf/59840"
+    },
+    {
+      "seller": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/65048"
+    },
+    {
+      "seller": "멜론티켓 글로벌",
+      "url": "https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=213793"
+    },
+    {
+      "seller": "PIA",
+      "url": "https://w.pia.jp/t/wonderlivet2026/"
+    }
+  ],
   "poster": {
     "file": "poster.jpg",
     "lineupFile": "lineup.jpg",
@@ -23,267 +44,675 @@
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
-  "stages": [],
+  "sources": [
+    {
+      "label": "공식 홈페이지 (라인업, 타임테이블 텍스트, 예매처)",
+      "url": "https://www.wonderli.vet/home"
+    },
+    {
+      "label": "멜론티켓 상품 페이지 (포스터)",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=213793"
+    }
+  ],
+  "stages": [
+    {
+      "id": "wonder",
+      "name": "WONDER STAGE"
+    },
+    {
+      "id": "livet",
+      "name": "LIVET STAGE"
+    }
+  ],
   "artists": [
     {
+      "id": "aiweo",
+      "name": "A I W E O",
       "aliases": [],
-      "genres": [],
-      "id": "wl-1",
-      "name": "THE ORAL CIGARETTES"
+      "genres": []
     },
     {
+      "id": "nishina",
+      "name": "nishina",
       "aliases": [],
-      "genres": [],
-      "id": "wl-2",
-      "name": "AIWEO"
+      "genres": []
     },
     {
+      "id": "conton-candy",
+      "name": "Conton Candy",
       "aliases": [],
-      "genres": [],
-      "id": "wl-3",
-      "name": "amazarashi"
+      "genres": []
     },
     {
+      "id": "jo0ji",
+      "name": "jo0ji",
       "aliases": [],
-      "genres": [],
-      "id": "wl-4",
-      "name": "CLAN QUEEN"
+      "genres": []
     },
     {
+      "id": "clan-queen",
+      "name": "CLAN QUEEN",
       "aliases": [],
-      "genres": [],
-      "id": "wl-5",
-      "name": "Conton Candy"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "wl-6",
-      "name": "Da-iCE"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "wl-7",
-      "name": "Hoshimachi Suisei"
-    },
-    {
+      "id": "song-sohee",
+      "name": "SONG SOHEE",
       "aliases": [
-        "IDIOTAPE"
+        "송소희"
       ],
-      "genres": [],
-      "id": "wl-8",
-      "name": "이디오테잎"
+      "genres": []
     },
     {
+      "id": "reona",
+      "name": "ReoNa",
       "aliases": [],
-      "genres": [],
-      "id": "wl-9",
-      "name": "jo0ji"
+      "genres": []
     },
     {
+      "id": "da-ice",
+      "name": "Da-iCE",
       "aliases": [],
-      "genres": [],
-      "id": "wl-10",
-      "name": "natori"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "wl-11",
-      "name": "nishina"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "wl-12",
-      "name": "ReoNa"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "wl-13",
-      "name": "송소희"
-    },
-    {
+      "id": "idiotape",
+      "name": "IDIOTAPE",
       "aliases": [
-        "THORNAPPLE"
+        "이디오테잎"
       ],
-      "genres": [],
-      "id": "wl-14",
-      "name": "쏜애플"
+      "genres": []
     },
     {
+      "id": "amazarashi",
+      "name": "amazarashi",
       "aliases": [],
-      "genres": [],
-      "id": "wl-15",
-      "name": "[Alexandros]"
+      "genres": []
     },
     {
+      "id": "thornapple",
+      "name": "THORNAPPLE",
+      "aliases": [
+        "쏜애플"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hoshimachi-suisei",
+      "name": "Hoshimachi Suisei",
       "aliases": [],
-      "genres": [],
-      "id": "wl-16",
-      "name": "CHiCO with HoneyWorks"
+      "genres": []
     },
     {
+      "id": "natori",
+      "name": "natori",
       "aliases": [],
-      "genres": [],
-      "id": "wl-17",
-      "name": "FREDERIC"
+      "genres": []
     },
     {
+      "id": "the-oral-cigarettes",
+      "name": "THE ORAL CIGARETTES",
       "aliases": [],
-      "genres": [],
-      "id": "wl-18",
-      "name": "한로로"
+      "genres": []
     },
     {
+      "id": "the-shepherd-bois",
+      "name": "The Shepherd Bois",
+      "aliases": [
+        "양치기소년단"
+      ],
+      "genres": []
+    },
+    {
+      "id": "midnight-grand-orchestra",
+      "name": "Midnight Grand Orchestra",
       "aliases": [],
-      "genres": [],
-      "id": "wl-19",
-      "name": "indigo la End"
+      "genres": []
     },
     {
+      "id": "tak-with-hatsune-miku-kasane-teto",
+      "name": "TAK with Hatsune Miku & Kasane Teto",
       "aliases": [],
-      "genres": [],
-      "id": "wl-20",
-      "name": "Kyary Pamyu Pamyu"
+      "genres": []
     },
     {
+      "id": "mygo",
+      "name": "MyGO!!!!!",
       "aliases": [],
-      "genres": [],
-      "id": "wl-21",
-      "name": "Midnight Grand Orchestra"
+      "genres": []
     },
     {
+      "id": "tani-yuuki",
+      "name": "Tani Yuuki",
       "aliases": [],
-      "genres": [],
-      "id": "wl-22",
-      "name": "MyGO!!!!!"
+      "genres": []
     },
     {
+      "id": "yama",
+      "name": "yama",
       "aliases": [],
-      "genres": [],
-      "id": "wl-23",
-      "name": "Roselia"
+      "genres": []
     },
     {
+      "id": "chico-with-honeyworks",
+      "name": "CHiCO with HoneyWorks",
       "aliases": [],
-      "genres": [],
-      "id": "wl-24",
-      "name": "SAMBOMASTER"
+      "genres": []
     },
     {
+      "id": "roselia",
+      "name": "Roselia",
       "aliases": [],
-      "genres": [],
-      "id": "wl-25",
-      "name": "TAK with Hatsune Miku & Kasane Teto"
+      "genres": []
     },
     {
+      "id": "indigo-la-end",
+      "name": "indigo la End",
       "aliases": [],
-      "genres": [],
-      "id": "wl-26",
-      "name": "Tani Yuuki"
+      "genres": []
     },
     {
+      "id": "kyary-pamyu-pamyu",
+      "name": "Kyary Pamyu Pamyu",
       "aliases": [],
-      "genres": [],
-      "id": "wl-27",
-      "name": "더 셰퍼드 보이즈"
+      "genres": []
     },
     {
+      "id": "frederic",
+      "name": "FREDERIC",
       "aliases": [],
-      "genres": [],
-      "id": "wl-28",
-      "name": "yama"
+      "genres": []
     },
     {
+      "id": "hanroro",
+      "name": "HANRORO",
+      "aliases": [
+        "한로로"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sambomaster",
+      "name": "SAMBOMASTER",
       "aliases": [],
-      "genres": [],
-      "id": "wl-29",
-      "name": "YUZU"
+      "genres": []
     },
     {
+      "id": "alexandros",
+      "name": "[Alexandros]",
       "aliases": [],
-      "genres": [],
-      "id": "wl-30",
-      "name": "Ai Otsuka"
+      "genres": []
     },
     {
+      "id": "tomatomat",
+      "name": "Tomatomat",
       "aliases": [],
-      "genres": [],
-      "id": "wl-31",
-      "name": "BRANDY SENKI"
+      "genres": []
     },
     {
+      "id": "kuromi",
+      "name": "KUROMI",
       "aliases": [],
-      "genres": [],
-      "id": "wl-32",
-      "name": "CANDY TUNE"
+      "genres": []
     },
     {
+      "id": "brandy-senki",
+      "name": "BRANDY SENKI",
       "aliases": [],
-      "genres": [],
-      "id": "wl-33",
-      "name": "Chevon"
+      "genres": []
     },
     {
+      "id": "eill",
+      "name": "eill",
       "aliases": [],
-      "genres": [],
-      "id": "wl-34",
-      "name": "eill"
+      "genres": []
     },
     {
+      "id": "sweet-steady",
+      "name": "SWEET STEADY",
       "aliases": [],
-      "genres": [],
-      "id": "wl-35",
-      "name": "HUMBREADERS"
+      "genres": []
     },
     {
+      "id": "qwer",
+      "name": "QWER",
       "aliases": [],
-      "genres": [],
-      "id": "wl-36",
-      "name": "KUROMI"
+      "genres": []
     },
     {
+      "id": "chevon",
+      "name": "Chevon",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "candy-tune",
+      "name": "CANDY TUNE",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "mrch",
+      "name": "MRCH",
       "aliases": [
         "윤마치"
       ],
-      "genres": [],
-      "id": "wl-37",
-      "name": "MRCH"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "wl-38",
-      "name": "넬"
+      "id": "humbreaders",
+      "name": "HUMBREADERS",
+      "aliases": [
+        "험블리더스"
+      ],
+      "genres": []
     },
     {
+      "id": "ai-otsuka",
+      "name": "Ai Otsuka",
       "aliases": [],
-      "genres": [],
-      "id": "wl-39",
-      "name": "QWER"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "wl-40",
-      "name": "SUKIMASWITCH"
+      "id": "nell",
+      "name": "NELL",
+      "aliases": [
+        "넬"
+      ],
+      "genres": []
     },
     {
+      "id": "sukimaswitch",
+      "name": "SUKIMASWITCH",
       "aliases": [],
-      "genres": [],
-      "id": "wl-41",
-      "name": "SWEET STEADY"
+      "genres": []
     },
     {
+      "id": "yuzu",
+      "name": "YUZU",
       "aliases": [],
-      "genres": [],
-      "id": "wl-42",
-      "name": "Tomatomat"
+      "genres": []
     }
   ],
-  "performances": []
+  "performances": [
+    {
+      "id": "aiweo",
+      "artist": "aiweo",
+      "stage": "livet",
+      "day": "2026-11-20",
+      "start": "12:00",
+      "end": "12:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "nishina",
+      "artist": "nishina",
+      "stage": "wonder",
+      "day": "2026-11-20",
+      "start": "12:30",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "conton-candy",
+      "artist": "conton-candy",
+      "stage": "livet",
+      "day": "2026-11-20",
+      "start": "13:00",
+      "end": "13:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "jo0ji",
+      "artist": "jo0ji",
+      "stage": "wonder",
+      "day": "2026-11-20",
+      "start": "13:35",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "clan-queen",
+      "artist": "clan-queen",
+      "stage": "livet",
+      "day": "2026-11-20",
+      "start": "14:10",
+      "end": "14:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "song-sohee",
+      "artist": "song-sohee",
+      "stage": "wonder",
+      "day": "2026-11-20",
+      "start": "14:50",
+      "end": "15:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "reona",
+      "artist": "reona",
+      "stage": "livet",
+      "day": "2026-11-20",
+      "start": "15:30",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "da-ice",
+      "artist": "da-ice",
+      "stage": "wonder",
+      "day": "2026-11-20",
+      "start": "16:10",
+      "end": "16:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "idiotape",
+      "artist": "idiotape",
+      "stage": "livet",
+      "day": "2026-11-20",
+      "start": "16:50",
+      "end": "17:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "amazarashi",
+      "artist": "amazarashi",
+      "stage": "wonder",
+      "day": "2026-11-20",
+      "start": "17:35",
+      "end": "18:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "thornapple",
+      "artist": "thornapple",
+      "stage": "livet",
+      "day": "2026-11-20",
+      "start": "18:20",
+      "end": "19:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "hoshimachi-suisei",
+      "artist": "hoshimachi-suisei",
+      "stage": "wonder",
+      "day": "2026-11-20",
+      "start": "19:10",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "natori",
+      "artist": "natori",
+      "stage": "livet",
+      "day": "2026-11-20",
+      "start": "20:00",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "the-oral-cigarettes",
+      "artist": "the-oral-cigarettes",
+      "stage": "wonder",
+      "day": "2026-11-20",
+      "start": "21:00",
+      "end": "22:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "the-shepherd-bois",
+      "artist": "the-shepherd-bois",
+      "stage": "livet",
+      "day": "2026-11-21",
+      "start": "12:00",
+      "end": "12:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "midnight-grand-orchestra",
+      "artist": "midnight-grand-orchestra",
+      "stage": "wonder",
+      "day": "2026-11-21",
+      "start": "12:30",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "tak-with-hatsune-miku-kasane-teto",
+      "artist": "tak-with-hatsune-miku-kasane-teto",
+      "stage": "livet",
+      "day": "2026-11-21",
+      "start": "13:00",
+      "end": "13:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "mygo",
+      "artist": "mygo",
+      "stage": "wonder",
+      "day": "2026-11-21",
+      "start": "13:35",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "tani-yuuki",
+      "artist": "tani-yuuki",
+      "stage": "livet",
+      "day": "2026-11-21",
+      "start": "14:10",
+      "end": "14:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "yama",
+      "artist": "yama",
+      "stage": "wonder",
+      "day": "2026-11-21",
+      "start": "14:50",
+      "end": "15:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "chico-with-honeyworks",
+      "artist": "chico-with-honeyworks",
+      "stage": "livet",
+      "day": "2026-11-21",
+      "start": "15:30",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "roselia",
+      "artist": "roselia",
+      "stage": "wonder",
+      "day": "2026-11-21",
+      "start": "16:10",
+      "end": "16:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "indigo-la-end",
+      "artist": "indigo-la-end",
+      "stage": "livet",
+      "day": "2026-11-21",
+      "start": "16:50",
+      "end": "17:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "kyary-pamyu-pamyu",
+      "artist": "kyary-pamyu-pamyu",
+      "stage": "wonder",
+      "day": "2026-11-21",
+      "start": "17:35",
+      "end": "18:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "frederic",
+      "artist": "frederic",
+      "stage": "livet",
+      "day": "2026-11-21",
+      "start": "18:20",
+      "end": "19:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "hanroro",
+      "artist": "hanroro",
+      "stage": "wonder",
+      "day": "2026-11-21",
+      "start": "19:10",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "sambomaster",
+      "artist": "sambomaster",
+      "stage": "livet",
+      "day": "2026-11-21",
+      "start": "20:00",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "alexandros",
+      "artist": "alexandros",
+      "stage": "wonder",
+      "day": "2026-11-21",
+      "start": "21:00",
+      "end": "22:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "tomatomat",
+      "artist": "tomatomat",
+      "stage": "livet",
+      "day": "2026-11-22",
+      "start": "12:00",
+      "end": "12:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "kuromi",
+      "artist": "kuromi",
+      "stage": "wonder",
+      "day": "2026-11-22",
+      "start": "12:30",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "brandy-senki",
+      "artist": "brandy-senki",
+      "stage": "livet",
+      "day": "2026-11-22",
+      "start": "13:00",
+      "end": "13:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "eill",
+      "artist": "eill",
+      "stage": "wonder",
+      "day": "2026-11-22",
+      "start": "13:35",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "sweet-steady",
+      "artist": "sweet-steady",
+      "stage": "livet",
+      "day": "2026-11-22",
+      "start": "14:10",
+      "end": "14:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "qwer",
+      "artist": "qwer",
+      "stage": "wonder",
+      "day": "2026-11-22",
+      "start": "14:50",
+      "end": "15:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "chevon",
+      "artist": "chevon",
+      "stage": "livet",
+      "day": "2026-11-22",
+      "start": "15:30",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "candy-tune",
+      "artist": "candy-tune",
+      "stage": "wonder",
+      "day": "2026-11-22",
+      "start": "16:10",
+      "end": "16:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "mrch",
+      "artist": "mrch",
+      "stage": "livet",
+      "day": "2026-11-22",
+      "start": "16:50",
+      "end": "17:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "humbreaders",
+      "artist": "humbreaders",
+      "stage": "wonder",
+      "day": "2026-11-22",
+      "start": "17:35",
+      "end": "18:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "ai-otsuka",
+      "artist": "ai-otsuka",
+      "stage": "livet",
+      "day": "2026-11-22",
+      "start": "18:20",
+      "end": "19:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "nell",
+      "artist": "nell",
+      "stage": "wonder",
+      "day": "2026-11-22",
+      "start": "19:10",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "sukimaswitch",
+      "artist": "sukimaswitch",
+      "stage": "livet",
+      "day": "2026-11-22",
+      "start": "20:00",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "yuzu",
+      "artist": "yuzu",
+      "stage": "wonder",
+      "day": "2026-11-22",
+      "start": "21:00",
+      "end": "22:00",
+      "state": "scheduled"
+    }
+  ],
+  "notes": "타임테이블은 공식 홈페이지 TIMETABLE 절의 텍스트를 그대로 옮김(이미지 아님). 날마다 마지막 공연(THE ORAL CIGARETTES, [Alexandros], YUZU)은 홈페이지에 '21:00 - 22:00 +'로 적혀 있어 22:00을 넘길 수 있음. 홈페이지 표기상 공연장은 KINTEX HALL 7/8/9/10, 부스 오픈 10:00, 게이트 오픈 11:00. 포스터는 멜론티켓 상품 포스터(420x594)로, 더 큰 원본은 찾지 못함. 바탕색은 검정. 공식 홈페이지는 영문 표기만 써서 한글 별칭은 국내 아티스트에만 붙임."
 }

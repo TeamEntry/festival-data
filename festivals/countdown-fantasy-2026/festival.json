@@ -4,13 +4,13 @@
   "year": 2026,
   "firstDay": "2026-12-31",
   "dayCount": 1,
-  "venue": "킨텍스",
+  "venue": "킨텍스 제2전시장 6~10홀",
   "venueLocation": {
-    "latitude": 37.6656,
-    "longitude": 126.7413,
-    "radiusMeters": 1500
+    "latitude": 37.6647,
+    "longitude": 126.7419,
+    "radiusMeters": 400
   },
-  "colorHex": "#2BE23A",
+  "colorHex": "#041419",
   "status": "scheduled",
   "timetablePublished": true,
   "tickets": [
@@ -20,286 +20,323 @@
     },
     {
       "seller": "YES24 티켓",
-      "url": "https://ticket.yes24.com"
+      "url": "https://ticket.yes24.com/Perf/59339"
+    },
+    {
+      "seller": "네이버 예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1754451/items/8124828"
+    },
+    {
+      "seller": "2TM",
+      "url": "https://www.2tm.co.kr/ticket/10888"
     }
   ],
   "poster": {
     "file": "poster.jpg",
-    "lineupFile": "poster.jpg",
-    "backgroundHex": "#2F3E5C"
+    "lineupFile": "lineup.jpg",
+    "backgroundHex": "#041419"
   },
   "siteMap": {
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
+  "sources": [
+    {
+      "label": "민트페이퍼 공지 타임테이블",
+      "url": "https://mintpaper.co.kr/posts/4888"
+    },
+    {
+      "label": "타임테이블 이미지",
+      "url": "https://mintpaper.s3.ap-northeast-2.amazonaws.com/CDF_2627_v3_3dd90b6267.jpg"
+    },
+    {
+      "label": "민트페이퍼 공지 최종 라인업",
+      "url": "https://mintpaper.co.kr/posts/4886"
+    },
+    {
+      "label": "민트페이퍼 공지 맵",
+      "url": "https://mintpaper.co.kr/posts/4889"
+    },
+    {
+      "label": "민트페이퍼 공지 티켓 안내",
+      "url": "https://mintpaper.co.kr/posts/4821"
+    },
+    {
+      "label": "민트페이퍼 공지 개최 발표(포스터)",
+      "url": "https://mintpaper.co.kr/posts/4813"
+    }
+  ],
   "stages": [
     {
-      "id": "stardust",
-      "name": "스테이션 스타더스트"
+      "id": "station-stardust",
+      "name": "STATION STARDUST"
     },
     {
-      "id": "vivid",
-      "name": "비비드 플래닛 27"
+      "id": "vivid-planet-27",
+      "name": "VIVID PLANET 27"
     },
     {
-      "id": "whitemoon",
-      "name": "화이트문 라운지"
+      "id": "whitemoon-lounge",
+      "name": "WHITEMOON LOUNGE"
     }
   ],
   "artists": [
     {
-      "aliases": [
-        "Tokai"
-      ],
-      "genres": [],
-      "id": "cdf-tokai",
-      "name": "토카이"
-    },
-    {
-      "aliases": [
-        "KACHISAN"
-      ],
-      "genres": [],
-      "id": "cdf-kachisan",
-      "name": "까치산"
-    },
-    {
-      "aliases": [
-        "Band Nah"
-      ],
-      "genres": [],
-      "id": "cdf-band-nah",
-      "name": "나상현씨밴드"
-    },
-    {
-      "aliases": [
-        "jisokuryClub"
-      ],
-      "genres": [],
-      "id": "cdf-jisokury-club",
-      "name": "지소쿠리클럽"
-    },
-    {
-      "aliases": [
-        "Dragon Pony"
-      ],
-      "genres": [],
-      "id": "cdf-dragon-pony",
-      "name": "드래곤포니"
-    },
-    {
-      "aliases": [
-        "Far East Asian Tigers"
-      ],
-      "genres": [],
-      "id": "cdf-far-east-asian-tigers",
-      "name": "극동아시아타이거즈"
-    },
-    {
-      "aliases": [
-        "TOUCHED"
-      ],
-      "genres": [],
-      "id": "cdf-touched",
-      "name": "터치드"
-    },
-    {
+      "id": "hyukoh",
+      "name": "혁오",
       "aliases": [
         "HYUKOH"
       ],
-      "genres": [],
-      "id": "cdf-hyukoh",
-      "name": "혁오"
+      "genres": []
     },
     {
+      "id": "silica-gel",
+      "name": "실리카겔",
       "aliases": [
         "Silica Gel"
       ],
-      "genres": [],
-      "id": "cdf-silica-gel",
-      "name": "실리카겔"
+      "genres": []
     },
     {
+      "id": "touched",
+      "name": "터치드",
       "aliases": [
-        "Lacuna"
+        "TOUCHED"
       ],
-      "genres": [],
-      "id": "cdf-lacuna",
-      "name": "라쿠나"
+      "genres": []
     },
     {
+      "id": "lacuna",
+      "name": "Lacuna",
       "aliases": [
-        "오팔디"
+        "라쿠나"
       ],
-      "genres": [],
-      "id": "cdf-58d",
-      "name": "58D"
+      "genres": []
     },
     {
+      "id": "far-east-asian-tigers",
+      "name": "극동아시아타이거즈",
       "aliases": [
-        "Confined White"
+        "Far East Asian Tigers"
       ],
-      "genres": [],
-      "id": "cdf-confined-white",
-      "name": "컨파인드 화이트"
+      "genres": []
     },
     {
+      "id": "dragon-pony",
+      "name": "Dragon Pony",
       "aliases": [
-        "에이엠피"
+        "드래곤포니"
       ],
-      "genres": [],
-      "id": "cdf-axmxp",
-      "name": "AxMxP"
+      "genres": []
     },
     {
+      "id": "jisokuryclub",
+      "name": "지소쿠리클럽",
       "aliases": [
-        "can't be blue"
+        "jisokuryClub"
       ],
-      "genres": [],
-      "id": "cdf-cant-be-blue",
-      "name": "캔트비블루"
+      "genres": []
     },
     {
+      "id": "band-nah",
+      "name": "나상현씨밴드",
+      "aliases": [
+        "Band Nah"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kachisan",
+      "name": "까치산",
+      "aliases": [
+        "KACHISAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tokai",
+      "name": "Tokai",
+      "aliases": [
+        "토카이"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lucy",
+      "name": "LUCY",
+      "aliases": [
+        "루시"
+      ],
+      "genres": []
+    },
+    {
+      "id": "cnblue",
+      "name": "CNBLUE",
+      "aliases": [
+        "씨엔블루"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ftisland",
+      "name": "FTISLAND",
+      "aliases": [
+        "FT아일랜드"
+      ],
+      "genres": []
+    },
+    {
+      "id": "redoor",
+      "name": "Redoor",
+      "aliases": [
+        "리도어"
+      ],
+      "genres": []
+    },
+    {
+      "id": "onewe",
+      "name": "ONEWE",
+      "aliases": [
+        "원위"
+      ],
+      "genres": []
+    },
+    {
+      "id": "owalloil",
+      "name": "오월오일",
       "aliases": [
         "OWALLOIL"
       ],
-      "genres": [],
-      "id": "cdf-owalloil",
-      "name": "오월오일"
+      "genres": []
     },
     {
+      "id": "cant-be-blue",
+      "name": "캔트비블루",
       "aliases": [
-        "ONEWE"
+        "can't be blue"
       ],
-      "genres": [],
-      "id": "cdf-onewe",
-      "name": "원위"
+      "genres": []
     },
     {
+      "id": "axmxp",
+      "name": "AxMxP",
       "aliases": [
-        "Redoor"
+        "에이엠피"
       ],
-      "genres": [],
-      "id": "cdf-redoor",
-      "name": "리도어"
+      "genres": []
     },
     {
+      "id": "confined-white",
+      "name": "컨파인드 화이트",
       "aliases": [
-        "FTISLAND"
+        "Confined White"
       ],
-      "genres": [],
-      "id": "cdf-ftisland",
-      "name": "FT아일랜드"
+      "genres": []
     },
     {
+      "id": "58d",
+      "name": "58D",
       "aliases": [
-        "CNBLUE"
+        "오팔디"
       ],
-      "genres": [],
-      "id": "cdf-cnblue",
-      "name": "씨엔블루"
+      "genres": []
     },
     {
+      "id": "the-solutions",
+      "name": "THE SOLUTIONS",
       "aliases": [
-        "LUCY"
+        "솔루션스"
       ],
-      "genres": [],
-      "id": "cdf-lucy",
-      "name": "루시"
+      "genres": []
     },
     {
+      "id": "idiotape",
+      "name": "IDIOTAPE",
       "aliases": [
-        "FuturePeerClub"
+        "이디오테잎"
       ],
-      "genres": [],
-      "id": "cdf-future-peer-club",
-      "name": "퓨처피어클럽"
+      "genres": []
     },
     {
-      "aliases": [
-        "Sanbo"
-      ],
-      "genres": [],
-      "id": "cdf-sanbo",
-      "name": "산보"
-    },
-    {
-      "aliases": [
-        "OYSTERS"
-      ],
-      "genres": [],
-      "id": "cdf-oysters",
-      "name": "오이스터즈"
-    },
-    {
-      "aliases": [
-        "POSER"
-      ],
-      "genres": [],
-      "id": "cdf-poser",
-      "name": "포져군단"
-    },
-    {
-      "aliases": [
-        "LOW HIGH LOW"
-      ],
-      "genres": [],
-      "id": "cdf-low-high-low",
-      "name": "로우하이로우"
-    },
-    {
+      "id": "greenflameboys",
+      "name": "초록불꽃소년단",
       "aliases": [
         "GREENFLAMEBOYS"
       ],
-      "genres": [],
-      "id": "cdf-greenflameboys",
-      "name": "초록불꽃소년단"
+      "genres": []
     },
     {
+      "id": "kardi",
+      "name": "KARDI",
       "aliases": [
-        "THE SOLUTIONS"
+        "카디"
       ],
-      "genres": [],
-      "id": "cdf-the-solutions",
-      "name": "솔루션스"
+      "genres": []
     },
     {
+      "id": "low-high-low",
+      "name": "LOW HIGH LOW",
       "aliases": [
-        "KARDI"
+        "로우하이로우"
       ],
-      "genres": [],
-      "id": "cdf-kardi",
-      "name": "카디"
+      "genres": []
     },
     {
+      "id": "poser",
+      "name": "포져군단",
       "aliases": [
-        "LIFERADIO"
+        "POSER"
       ],
-      "genres": [],
-      "id": "cdf-liferadio",
-      "name": "라이프라디오"
+      "genres": []
     },
     {
+      "id": "oysters",
+      "name": "OYSTERS",
       "aliases": [
-        "IDIOTAPE"
+        "오이스터즈"
       ],
-      "genres": [],
-      "id": "cdf-idiotape",
-      "name": "이디오테잎"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "cdf-funkin-cat",
-      "name": "DJ 펀킨캣"
+      "id": "liferadio",
+      "name": "LIFERADIO",
+      "aliases": [
+        "라이프라디오"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sanbo",
+      "name": "산보",
+      "aliases": [
+        "Sanbo"
+      ],
+      "genres": []
+    },
+    {
+      "id": "futurepeerclub",
+      "name": "FuturePeerClub",
+      "aliases": [
+        "퓨처피어클럽"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dj-funkin-cat",
+      "name": "DJ Funkin Cat",
+      "aliases": [
+        "펀킨캣",
+        "Funkin Cat",
+        "DJ 펀킨캣"
+      ],
+      "genres": []
     }
   ],
   "performances": [
     {
       "id": "cdf-tokai",
-      "artist": "cdf-tokai",
-      "stage": "stardust",
+      "artist": "tokai",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "15:30",
       "end": "16:10",
@@ -307,8 +344,8 @@
     },
     {
       "id": "cdf-kachisan",
-      "artist": "cdf-kachisan",
-      "stage": "stardust",
+      "artist": "kachisan",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "16:30",
       "end": "17:10",
@@ -316,8 +353,8 @@
     },
     {
       "id": "cdf-band-nah",
-      "artist": "cdf-band-nah",
-      "stage": "stardust",
+      "artist": "band-nah",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "17:30",
       "end": "18:10",
@@ -325,8 +362,8 @@
     },
     {
       "id": "cdf-jisokury-club",
-      "artist": "cdf-jisokury-club",
-      "stage": "stardust",
+      "artist": "jisokuryclub",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "18:30",
       "end": "19:10",
@@ -334,8 +371,8 @@
     },
     {
       "id": "cdf-dragon-pony",
-      "artist": "cdf-dragon-pony",
-      "stage": "stardust",
+      "artist": "dragon-pony",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "19:30",
       "end": "20:20",
@@ -343,8 +380,8 @@
     },
     {
       "id": "cdf-far-east-asian-tigers",
-      "artist": "cdf-far-east-asian-tigers",
-      "stage": "stardust",
+      "artist": "far-east-asian-tigers",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "20:40",
       "end": "21:30",
@@ -352,8 +389,8 @@
     },
     {
       "id": "cdf-touched",
-      "artist": "cdf-touched",
-      "stage": "stardust",
+      "artist": "touched",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "22:00",
       "end": "22:50",
@@ -361,8 +398,8 @@
     },
     {
       "id": "cdf-hyukoh",
-      "artist": "cdf-hyukoh",
-      "stage": "stardust",
+      "artist": "hyukoh",
+      "stage": "station-stardust",
       "day": "2026-12-31",
       "start": "23:20",
       "end": "00:20",
@@ -370,8 +407,8 @@
     },
     {
       "id": "cdf-silica-gel",
-      "artist": "cdf-silica-gel",
-      "stage": "stardust",
+      "artist": "silica-gel",
+      "stage": "station-stardust",
       "day": "2027-01-01",
       "start": "00:50",
       "end": "01:40",
@@ -379,17 +416,17 @@
     },
     {
       "id": "cdf-lacuna",
-      "artist": "cdf-lacuna",
-      "stage": "stardust",
+      "artist": "lacuna",
+      "stage": "station-stardust",
       "day": "2027-01-01",
       "start": "02:00",
-      "end": "02:40",
+      "end": "02:50",
       "state": "scheduled"
     },
     {
       "id": "cdf-58d",
-      "artist": "cdf-58d",
-      "stage": "vivid",
+      "artist": "58d",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "14:00",
       "end": "14:30",
@@ -397,8 +434,8 @@
     },
     {
       "id": "cdf-confined-white",
-      "artist": "cdf-confined-white",
-      "stage": "vivid",
+      "artist": "confined-white",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "14:50",
       "end": "15:30",
@@ -406,8 +443,8 @@
     },
     {
       "id": "cdf-axmxp",
-      "artist": "cdf-axmxp",
-      "stage": "vivid",
+      "artist": "axmxp",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "15:50",
       "end": "16:30",
@@ -415,8 +452,8 @@
     },
     {
       "id": "cdf-cant-be-blue",
-      "artist": "cdf-cant-be-blue",
-      "stage": "vivid",
+      "artist": "cant-be-blue",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "16:50",
       "end": "17:30",
@@ -424,8 +461,8 @@
     },
     {
       "id": "cdf-owalloil",
-      "artist": "cdf-owalloil",
-      "stage": "vivid",
+      "artist": "owalloil",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "17:50",
       "end": "18:40",
@@ -433,8 +470,8 @@
     },
     {
       "id": "cdf-onewe",
-      "artist": "cdf-onewe",
-      "stage": "vivid",
+      "artist": "onewe",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "19:00",
       "end": "19:50",
@@ -442,8 +479,8 @@
     },
     {
       "id": "cdf-redoor",
-      "artist": "cdf-redoor",
-      "stage": "vivid",
+      "artist": "redoor",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "20:20",
       "end": "21:10",
@@ -451,8 +488,8 @@
     },
     {
       "id": "cdf-ftisland",
-      "artist": "cdf-ftisland",
-      "stage": "vivid",
+      "artist": "ftisland",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "21:40",
       "end": "22:30",
@@ -460,8 +497,8 @@
     },
     {
       "id": "cdf-cnblue",
-      "artist": "cdf-cnblue",
-      "stage": "vivid",
+      "artist": "cnblue",
+      "stage": "vivid-planet-27",
       "day": "2026-12-31",
       "start": "23:00",
       "end": "23:50",
@@ -469,17 +506,17 @@
     },
     {
       "id": "cdf-lucy",
-      "artist": "cdf-lucy",
-      "stage": "vivid",
+      "artist": "lucy",
+      "stage": "vivid-planet-27",
       "day": "2027-01-01",
       "start": "00:20",
-      "end": "01:10",
+      "end": "01:20",
       "state": "scheduled"
     },
     {
       "id": "cdf-future-peer-club",
-      "artist": "cdf-future-peer-club",
-      "stage": "whitemoon",
+      "artist": "futurepeerclub",
+      "stage": "whitemoon-lounge",
       "day": "2026-12-31",
       "start": "17:30",
       "end": "18:10",
@@ -487,8 +524,8 @@
     },
     {
       "id": "cdf-sanbo",
-      "artist": "cdf-sanbo",
-      "stage": "whitemoon",
+      "artist": "sanbo",
+      "stage": "whitemoon-lounge",
       "day": "2026-12-31",
       "start": "18:30",
       "end": "19:10",
@@ -496,8 +533,8 @@
     },
     {
       "id": "cdf-oysters",
-      "artist": "cdf-oysters",
-      "stage": "whitemoon",
+      "artist": "oysters",
+      "stage": "whitemoon-lounge",
       "day": "2026-12-31",
       "start": "19:30",
       "end": "20:10",
@@ -505,8 +542,8 @@
     },
     {
       "id": "cdf-poser",
-      "artist": "cdf-poser",
-      "stage": "whitemoon",
+      "artist": "poser",
+      "stage": "whitemoon-lounge",
       "day": "2026-12-31",
       "start": "20:30",
       "end": "21:10",
@@ -514,8 +551,8 @@
     },
     {
       "id": "cdf-low-high-low",
-      "artist": "cdf-low-high-low",
-      "stage": "whitemoon",
+      "artist": "low-high-low",
+      "stage": "whitemoon-lounge",
       "day": "2026-12-31",
       "start": "21:30",
       "end": "22:10",
@@ -523,8 +560,8 @@
     },
     {
       "id": "cdf-greenflameboys",
-      "artist": "cdf-greenflameboys",
-      "stage": "whitemoon",
+      "artist": "greenflameboys",
+      "stage": "whitemoon-lounge",
       "day": "2026-12-31",
       "start": "22:30",
       "end": "23:20",
@@ -532,8 +569,8 @@
     },
     {
       "id": "cdf-the-solutions",
-      "artist": "cdf-the-solutions",
-      "stage": "whitemoon",
+      "artist": "the-solutions",
+      "stage": "whitemoon-lounge",
       "day": "2026-12-31",
       "start": "23:50",
       "end": "00:40",
@@ -541,8 +578,8 @@
     },
     {
       "id": "cdf-kardi",
-      "artist": "cdf-kardi",
-      "stage": "whitemoon",
+      "artist": "kardi",
+      "stage": "whitemoon-lounge",
       "day": "2027-01-01",
       "start": "01:00",
       "end": "01:50",
@@ -550,8 +587,8 @@
     },
     {
       "id": "cdf-liferadio",
-      "artist": "cdf-liferadio",
-      "stage": "whitemoon",
+      "artist": "liferadio",
+      "stage": "whitemoon-lounge",
       "day": "2027-01-01",
       "start": "02:10",
       "end": "02:50",
@@ -559,8 +596,8 @@
     },
     {
       "id": "cdf-idiotape",
-      "artist": "cdf-idiotape",
-      "stage": "whitemoon",
+      "artist": "idiotape",
+      "stage": "whitemoon-lounge",
       "day": "2027-01-01",
       "start": "03:10",
       "end": "04:00",
@@ -568,12 +605,13 @@
     },
     {
       "id": "cdf-funkin-cat",
-      "artist": "cdf-funkin-cat",
-      "stage": "whitemoon",
+      "artist": "dj-funkin-cat",
+      "stage": "whitemoon-lounge",
       "day": "2027-01-01",
       "start": "04:00",
       "end": "05:00",
       "state": "scheduled"
     }
-  ]
+  ],
+  "notes": "타임테이블은 2026-12-08 민트페이퍼 공지(posts/4888)의 이미지(파일명 v3)에서 옮겼습니다. 이후 변경 공지는 찾지 못했습니다(posts/4890 D-20 다음 글 없음). 무대와 홀: STATION STARDUST는 9홀, VIVID PLANET 27은 8홀, WHITEMOON LOUNGE는 7홀입니다. 문 여는 시각은 VIVID 13:20, STARDUST 14:50, WHITEMOON 17:00입니다. 자정을 넘긴 공연은 실제 날짜 2027-01-01로 적었습니다. 혁오(23:20~00:20), THE SOLUTIONS(23:50~00:40)는 12/31에 시작하므로 day를 2026-12-31로 두었습니다. STATION STARDUST 마지막 Lacuna는 '02:00-', VIVID PLANET 27 마지막 LUCY는 '00:20-'으로 끝 시각이 없어 end를 null로 두었습니다. 혁오와 THE SOLUTIONS 칸에는 'Countdown Event!', DJ Funkin Cat 칸에는 'CLOSING PARTY' 표시가 붙어 있습니다. 58D 칸에는 '대전음악창작소'가 함께 적혀 있습니다. CONTENTS & EVENT 열(7홀, 밴드판 힙합 선수권대회, 새해 이벤트 등)은 공연이 아니라 빼었습니다. 포스터는 개최 발표 공지(posts/4813)의 키 비주얼(2250x2812)이고, 바탕색은 그 이미지에서 가장 넓은 색입니다. 좌표는 OpenStreetMap '한국국제전시장 2전시장' 중심값입니다.\n끝 시각이 발표되지 않아 정한 공연: 2027-01-01 Lacuna 02:00~02:50 (그 무대 가장 긴 공연 길이); 2027-01-01 LUCY 00:20~01:20 (그 무대 가장 긴 공연 길이)"
 }

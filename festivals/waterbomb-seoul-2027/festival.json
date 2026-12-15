@@ -8,25 +8,51 @@
   "venueLocation": {
     "latitude": 37.6647,
     "longitude": 126.7419,
-    "radiusMeters": 1500
+    "radiusMeters": 400
   },
   "colorHex": "#F21CE0",
   "status": "scheduled",
   "timetablePublished": false,
   "tickets": [
     {
-      "seller": "워터밤 공식 예매 안내",
-      "url": "https://www.waterbombfestival.com/ticket-seoul"
+      "seller": "KREAM",
+      "url": "https://kream.co.kr/brand-stores/waterbomb"
+    },
+    {
+      "seller": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/66847"
+    },
+    {
+      "seller": "네이버 예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1781628"
+    },
+    {
+      "seller": "퀸즈스마일",
+      "url": "https://queenssmile.co.kr/shop/festival/NDYy"
+    },
+    {
+      "seller": "WATERBOMB SHOP(해외)",
+      "url": "https://shop.waterbombfestival.com/products/waterbomb-seoul-2027-ticket"
     }
   ],
   "poster": {
     "file": "poster.jpg",
     "lineupFile": null,
-    "backgroundHex": "#FFF000"
+    "backgroundHex": "#F377E2"
   },
   "siteMap": null,
-  "sources": [],
+  "sources": [
+    {
+      "label": "공식 홈페이지 서울 티켓",
+      "url": "https://www.waterbombfestival.com/ticket-seoul"
+    },
+    {
+      "label": "공식 홈페이지 2027 라인업(COMING SOON)",
+      "url": "https://www.waterbombfestival.com/2027-lineup"
+    }
+  ],
   "stages": [],
   "artists": [],
-  "performances": []
+  "performances": [],
+  "notes": "공식 홈페이지 기준 2027-07-24~25 킨텍스 야외 글로벌 스테이지, 티켓 판매 중. 라인업 페이지는 COMING SOON. 포스터는 티켓 페이지의 1228x1536 PNG(위 주소는 Wix 원본 경로). 포스터가 여러 색 타일 모자이크라 backgroundHex는 가운데 가장 큰 자홍색 칸을 눈으로 고른 값. 티켓링크 상품 번호 66847이 2027 회차인지는 티켓링크 페이지를 열지 못해 공식 홈페이지 버튼 연결로만 확인.\n포스터 바탕색 #EE3FD6는 글자 대비가 모자라 가까운 #F377E2로 고름."
 }

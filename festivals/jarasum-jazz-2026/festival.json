@@ -4,16 +4,21 @@
   "year": 2026,
   "firstDay": "2026-10-09",
   "dayCount": 3,
-  "venue": "자라섬",
+  "venue": "자라섬 및 가평읍 일대",
   "venueLocation": {
-    "latitude": 37.817,
-    "longitude": 127.524,
-    "radiusMeters": 1500
+    "latitude": 37.814,
+    "longitude": 127.528,
+    "radiusMeters": 1000
   },
-  "colorHex": "#E4572E",
+  "colorHex": "#58A8D8",
   "status": "scheduled",
-  "timetablePublished": false,
-  "tickets": [],
+  "timetablePublished": true,
+  "tickets": [
+    {
+      "seller": "YES24 티켓",
+      "url": "https://ticket.yes24.com/Perf/58947"
+    }
+  ],
   "poster": {
     "file": "poster.jpg",
     "lineupFile": null,
@@ -23,8 +28,1170 @@
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
-  "stages": [],
-  "artists": [],
-  "performances": []
+  "sources": [
+    {
+      "label": "공식 홈페이지 타임테이블 10/09",
+      "url": "https://jarasumjazz.com/timetable_1009"
+    },
+    {
+      "label": "공식 홈페이지 타임테이블 10/10",
+      "url": "https://jarasumjazz.com/timetable_1010"
+    },
+    {
+      "label": "공식 홈페이지 타임테이블 10/11",
+      "url": "https://jarasumjazz.com/timetable_1011"
+    },
+    {
+      "label": "타임테이블 10/09 이미지(2026-09-27판)",
+      "url": "https://cdn.imweb.me/thumbnail/20260927/6527ac3ccd99a.jpeg"
+    },
+    {
+      "label": "타임테이블 10/10 이미지(2026-10-07판)",
+      "url": "https://cdn.imweb.me/thumbnail/20261007/9716065922361.png"
+    },
+    {
+      "label": "타임테이블 10/11 이미지(2026-09-29판)",
+      "url": "https://cdn.imweb.me/thumbnail/20260929/97cdb576ef968.jpeg"
+    },
+    {
+      "label": "공식 홈페이지 티켓",
+      "url": "https://jarasumjazz.com/2026Ticket"
+    }
+  ],
+  "stages": [
+    {
+      "id": "jazz-island",
+      "name": "Jazz Island"
+    },
+    {
+      "id": "jazz-ai-lounge",
+      "name": "Jazz AI Lounge"
+    },
+    {
+      "id": "welcome-post",
+      "name": "Welcome Post"
+    },
+    {
+      "id": "party-stage",
+      "name": "Party Stage"
+    },
+    {
+      "id": "jazz-street",
+      "name": "Jazz Street"
+    },
+    {
+      "id": "jazz-station",
+      "name": "Jazz Station"
+    },
+    {
+      "id": "midnight-kumho",
+      "name": "Midnight Jazz Cafe (금호타이어)"
+    },
+    {
+      "id": "midnight-bus-terminal",
+      "name": "Midnight Jazz Cafe (가평 버스터미널)"
+    }
+  ],
+  "artists": [
+    {
+      "id": "bando",
+      "name": "반도",
+      "aliases": [
+        "Bando"
+      ],
+      "genres": []
+    },
+    {
+      "id": "alto-for-two",
+      "name": "알토 포 투",
+      "aliases": [
+        "Alto for Two"
+      ],
+      "genres": []
+    },
+    {
+      "id": "annoyingbox",
+      "name": "어노잉박스",
+      "aliases": [
+        "AnnoyingBox"
+      ],
+      "genres": []
+    },
+    {
+      "id": "youngjoo-song-trio",
+      "name": "송영주 트리오",
+      "aliases": [
+        "Youngjoo Song Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "takuya-kuroda",
+      "name": "타쿠야 쿠로다",
+      "aliases": [
+        "Takuya Kuroda"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nate-smith",
+      "name": "네이트 스미스",
+      "aliases": [
+        "Nate Smith"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jeong-yongdoe",
+      "name": "정용도",
+      "aliases": [
+        "Jeong Yongdoe"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jimindorothy",
+      "name": "지민도로시",
+      "aliases": [
+        "Jimindorothy"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kwak-jung-min-trio",
+      "name": "곽정민 Trio",
+      "aliases": [
+        "Kwak Jung Min Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "mihyang-moon-daeho-kim",
+      "name": "문미향X김대호",
+      "aliases": [
+        "Mihyang Moon X Daeho Kim"
+      ],
+      "genres": []
+    },
+    {
+      "id": "big-jeeq",
+      "name": "빅직",
+      "aliases": [
+        "Big JEEQ"
+      ],
+      "genres": []
+    },
+    {
+      "id": "shinsung-band",
+      "name": "신성밴드(가평고)",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "ggs-band",
+      "name": "갑근세",
+      "aliases": [
+        "GGS band"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hwang-gina",
+      "name": "황진아",
+      "aliases": [
+        "Hwang Gina"
+      ],
+      "genres": []
+    },
+    {
+      "id": "siiil",
+      "name": "실",
+      "aliases": [
+        "SiiiL"
+      ],
+      "genres": []
+    },
+    {
+      "id": "namdo-calling",
+      "name": "남도콜링",
+      "aliases": [
+        "NAMDO CALLING"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hanchul-lee",
+      "name": "이한철",
+      "aliases": [
+        "Hanchul Lee"
+      ],
+      "genres": []
+    },
+    {
+      "id": "anamaria-oramas",
+      "name": "아나마리아 오라마스",
+      "aliases": [
+        "Anamaría Oramas"
+      ],
+      "genres": []
+    },
+    {
+      "id": "the-ska-jazz-unit",
+      "name": "스카재즈유닛",
+      "aliases": [
+        "The Ska Jazz Unit"
+      ],
+      "genres": []
+    },
+    {
+      "id": "gray-by-silver",
+      "name": "그레이바이실버",
+      "aliases": [
+        "Gray by Silver"
+      ],
+      "genres": []
+    },
+    {
+      "id": "mihaly-borbely-quartet",
+      "name": "미하이 보르베이 퀄텟",
+      "aliases": [
+        "Mihály Borbély Quartet"
+      ],
+      "genres": []
+    },
+    {
+      "id": "wakan",
+      "name": "와칸",
+      "aliases": [
+        "WAKAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ritual-diamonds",
+      "name": "리추얼 다이아몬즈",
+      "aliases": [
+        "Ritual Diamonds"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jambinai",
+      "name": "잠비나이",
+      "aliases": [
+        "JAMBINAI"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bruno-pernadas",
+      "name": "브루노 페르나다스",
+      "aliases": [
+        "Bruno Pernadas"
+      ],
+      "genres": []
+    },
+    {
+      "id": "andromeda-mega-express-orchestra",
+      "name": "안드로메다 메가 익스프레스 오케스트라",
+      "aliases": [
+        "Andromeda Mega Express Orchestra"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kimoki-luvluv",
+      "name": "김오키럽럽",
+      "aliases": [
+        "Kimoki LuvLuv"
+      ],
+      "genres": []
+    },
+    {
+      "id": "alfredo-rodriguez",
+      "name": "알프레도 로드리게즈",
+      "aliases": [
+        "Alfredo Rodriguez"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hyunvin-an",
+      "name": "안현빈",
+      "aliases": [
+        "Hyunvin An"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kang-jiung",
+      "name": "강지웅",
+      "aliases": [
+        "Kang Jiung"
+      ],
+      "genres": []
+    },
+    {
+      "id": "heo-daeuk",
+      "name": "허대욱",
+      "aliases": [
+        "Heo Daeuk"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jazz-train",
+      "name": "재즈 트레인 (영양여중 빅밴드)",
+      "aliases": [
+        "Jazz Train"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ods",
+      "name": "O.D.S",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "bukhangang-band",
+      "name": "북한강밴드",
+      "aliases": [
+        "Bukhangang Band"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dima-jazz-quartet",
+      "name": "디마 재즈쿼텟",
+      "aliases": [
+        "DIMA Jazz Quartet"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bluelight-dj-b7",
+      "name": "BLUELIGHT DJ B7 (백제예대 DJ)",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "bumpy",
+      "name": "범피",
+      "aliases": [
+        "BUMPY"
+      ],
+      "genres": []
+    },
+    {
+      "id": "afrolatin-jam-all-stars",
+      "name": "아프로라틴 잼 올스타즈",
+      "aliases": [
+        "Afrolatin Jam All Stars"
+      ],
+      "genres": []
+    },
+    {
+      "id": "snf-untitled",
+      "name": "SnF UNTITLED (백제예대 DJ)",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "xiido",
+      "name": "시도",
+      "aliases": [
+        "XIIDO"
+      ],
+      "genres": []
+    },
+    {
+      "id": "verb",
+      "name": "버브",
+      "aliases": [
+        "VERB"
+      ],
+      "genres": []
+    },
+    {
+      "id": "yl-jazz-trio",
+      "name": "와이엘 재즈 트리오",
+      "aliases": [
+        "YL Jazz Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jeonglim-yang-zodiac-trio",
+      "name": "양정림 조디악 트리오",
+      "aliases": [
+        "Jeonglim Yang's Zodiac Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "mats-gustafsson-kimmo-pohjonen",
+      "name": "마츠 구스타프손 & 키모 포요넨",
+      "aliases": [
+        "Mats Gustafsson & Kimmo Pohjonen"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kyungju-tak-jaekon-jeon",
+      "name": "탁경주 X 전제곤",
+      "aliases": [
+        "Kyungju Tak X Jaekon Jeon"
+      ],
+      "genres": []
+    },
+    {
+      "id": "youngwoo-lee-sangjun-ahn",
+      "name": "이영우 X 안상준",
+      "aliases": [
+        "Youngwoo Lee X Sangjun Ahn"
+      ],
+      "genres": []
+    },
+    {
+      "id": "yejin-angela-park-yesol-an",
+      "name": "예진 안젤라 박 X 안예솔",
+      "aliases": [
+        "Yejin Angela Park X Yesol An"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jiho-lee-jazz-community",
+      "name": "이지호 [재즈 커뮤니티]",
+      "aliases": [
+        "Jiho Lee [Jazz Community]"
+      ],
+      "genres": []
+    },
+    {
+      "id": "andres-coll-cosmic-trio",
+      "name": "안드레스 코이 코스믹 트리오",
+      "aliases": [
+        "Andrés Coll Cosmic Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "camille-bertault",
+      "name": "카미유 베르토",
+      "aliases": [
+        "Camille Bertault"
+      ],
+      "genres": []
+    },
+    {
+      "id": "robinson-khoury-mya",
+      "name": "호뱅송 쿠리 MŸA",
+      "aliases": [
+        "Robinson Khoury MŸA"
+      ],
+      "genres": []
+    },
+    {
+      "id": "daeho-kim-tough-life",
+      "name": "김대호 터프라이프",
+      "aliases": [
+        "Daeho Kim Tough Life"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jsfa",
+      "name": "JSFA",
+      "aliases": [
+        "즈스파"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tigran-hamasyan",
+      "name": "티그랑 하마시안",
+      "aliases": [
+        "Tigran Hamasyan"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lee-ji-young",
+      "name": "이지영",
+      "aliases": [
+        "Lee Ji-young"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jaejin-ahn",
+      "name": "안재진",
+      "aliases": [
+        "Jaejin Ahn"
+      ],
+      "genres": []
+    },
+    {
+      "id": "so-young-quartet",
+      "name": "소영 쿼텟",
+      "aliases": [
+        "So Young Quartet"
+      ],
+      "genres": []
+    },
+    {
+      "id": "witty",
+      "name": "위티(조종중)",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "gapyeong-wind-orchestra",
+      "name": "가평윈드 오케스트라",
+      "aliases": [
+        "Gapyeong Wind Orchestra"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jkl",
+      "name": "정강이",
+      "aliases": [
+        "JKL"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sinabro",
+      "name": "시나브로(가평중)",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "miraka-tk-0x",
+      "name": "Miraka × TK-ØX (백제예대 DJ)",
+      "aliases": [
+        "Miraka (백제예대 DJ)",
+        "TK-ØX (백제예대 DJ)"
+      ],
+      "genres": []
+    },
+    {
+      "id": "born-o-tk-0x",
+      "name": "Born O × TK-ØX (백제예대 DJ)",
+      "aliases": [
+        "Born O (백제예대 DJ)",
+        "TK-ØX (백제예대 DJ)"
+      ],
+      "genres": []
+    }
+  ],
+  "performances": [
+    {
+      "id": "bando",
+      "artist": "bando",
+      "stage": "jazz-island",
+      "day": "2026-10-09",
+      "start": "13:00",
+      "end": "13:45",
+      "state": "scheduled"
+    },
+    {
+      "id": "alto-for-two",
+      "artist": "alto-for-two",
+      "stage": "jazz-island",
+      "day": "2026-10-09",
+      "start": "14:10",
+      "end": "14:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "annoyingbox",
+      "artist": "annoyingbox",
+      "stage": "jazz-island",
+      "day": "2026-10-09",
+      "start": "15:25",
+      "end": "16:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "youngjoo-song-trio",
+      "artist": "youngjoo-song-trio",
+      "stage": "jazz-island",
+      "day": "2026-10-09",
+      "start": "16:45",
+      "end": "17:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "takuya-kuroda",
+      "artist": "takuya-kuroda",
+      "stage": "jazz-island",
+      "day": "2026-10-09",
+      "start": "17:50",
+      "end": "18:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "nate-smith",
+      "artist": "nate-smith",
+      "stage": "jazz-island",
+      "day": "2026-10-09",
+      "start": "19:00",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "jeong-yongdoe",
+      "artist": "jeong-yongdoe",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-09",
+      "start": "12:40",
+      "end": "12:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "jimindorothy",
+      "artist": "jimindorothy",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-09",
+      "start": "13:50",
+      "end": "14:05",
+      "state": "scheduled"
+    },
+    {
+      "id": "kwak-jung-min-trio",
+      "artist": "kwak-jung-min-trio",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-09",
+      "start": "15:00",
+      "end": "15:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "mihyang-moon-daeho-kim",
+      "artist": "mihyang-moon-daeho-kim",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-09",
+      "start": "16:20",
+      "end": "16:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "big-jeeq",
+      "artist": "big-jeeq",
+      "stage": "welcome-post",
+      "day": "2026-10-09",
+      "start": "12:30",
+      "end": "13:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "shinsung-band",
+      "artist": "shinsung-band",
+      "stage": "welcome-post",
+      "day": "2026-10-09",
+      "start": "13:30",
+      "end": "13:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "ggs-band",
+      "artist": "ggs-band",
+      "stage": "welcome-post",
+      "day": "2026-10-09",
+      "start": "14:15",
+      "end": "14:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "hwang-gina",
+      "artist": "hwang-gina",
+      "stage": "welcome-post",
+      "day": "2026-10-09",
+      "start": "14:50",
+      "end": "15:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "siiil",
+      "artist": "siiil",
+      "stage": "welcome-post",
+      "day": "2026-10-09",
+      "start": "15:20",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "namdo-calling",
+      "artist": "namdo-calling",
+      "stage": "party-stage",
+      "day": "2026-10-09",
+      "start": "20:30",
+      "end": "21:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "hanchul-lee",
+      "artist": "hanchul-lee",
+      "stage": "party-stage",
+      "day": "2026-10-09",
+      "start": "21:30",
+      "end": "22:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "anamaria-oramas",
+      "artist": "anamaria-oramas",
+      "stage": "jazz-street",
+      "day": "2026-10-09",
+      "start": "21:00",
+      "end": "21:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "the-ska-jazz-unit",
+      "artist": "the-ska-jazz-unit",
+      "stage": "jazz-street",
+      "day": "2026-10-09",
+      "start": "22:00",
+      "end": "22:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "gray-by-silver",
+      "artist": "gray-by-silver",
+      "stage": "jazz-station",
+      "day": "2026-10-09",
+      "start": "20:30",
+      "end": "21:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "mihaly-borbely-quartet",
+      "artist": "mihaly-borbely-quartet",
+      "stage": "jazz-station",
+      "day": "2026-10-09",
+      "start": "21:30",
+      "end": "22:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "wakan",
+      "artist": "wakan",
+      "stage": "jazz-station",
+      "day": "2026-10-09",
+      "start": "22:30",
+      "end": "23:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "ritual-diamonds",
+      "artist": "ritual-diamonds",
+      "stage": "jazz-island",
+      "day": "2026-10-10",
+      "start": "13:00",
+      "end": "13:45",
+      "state": "scheduled"
+    },
+    {
+      "id": "jambinai",
+      "artist": "jambinai",
+      "stage": "jazz-island",
+      "day": "2026-10-10",
+      "start": "14:10",
+      "end": "14:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "bruno-pernadas",
+      "artist": "bruno-pernadas",
+      "stage": "jazz-island",
+      "day": "2026-10-10",
+      "start": "15:25",
+      "end": "16:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "andromeda-mega-express-orchestra",
+      "artist": "andromeda-mega-express-orchestra",
+      "stage": "jazz-island",
+      "day": "2026-10-10",
+      "start": "16:45",
+      "end": "17:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "kimoki-luvluv",
+      "artist": "kimoki-luvluv",
+      "stage": "jazz-island",
+      "day": "2026-10-10",
+      "start": "17:50",
+      "end": "18:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "alfredo-rodriguez",
+      "artist": "alfredo-rodriguez",
+      "stage": "jazz-island",
+      "day": "2026-10-10",
+      "start": "19:00",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "hyunvin-an",
+      "artist": "hyunvin-an",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-10",
+      "start": "12:40",
+      "end": "12:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "kang-jiung",
+      "artist": "kang-jiung",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-10",
+      "start": "13:50",
+      "end": "14:05",
+      "state": "scheduled"
+    },
+    {
+      "id": "heo-daeuk",
+      "artist": "heo-daeuk",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-10",
+      "start": "15:00",
+      "end": "15:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "mihyang-moon-daeho-kim-2",
+      "artist": "mihyang-moon-daeho-kim",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-10",
+      "start": "16:20",
+      "end": "16:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "jazz-train",
+      "artist": "jazz-train",
+      "stage": "welcome-post",
+      "day": "2026-10-10",
+      "start": "12:30",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "ods",
+      "artist": "ods",
+      "stage": "welcome-post",
+      "day": "2026-10-10",
+      "start": "13:20",
+      "end": "13:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "bukhangang-band",
+      "artist": "bukhangang-band",
+      "stage": "welcome-post",
+      "day": "2026-10-10",
+      "start": "14:00",
+      "end": "14:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "dima-jazz-quartet",
+      "artist": "dima-jazz-quartet",
+      "stage": "welcome-post",
+      "day": "2026-10-10",
+      "start": "14:30",
+      "end": "15:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "miraka-tk-0x",
+      "artist": "miraka-tk-0x",
+      "stage": "welcome-post",
+      "day": "2026-10-10",
+      "start": "15:30",
+      "end": "16:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "bluelight-dj-b7",
+      "artist": "bluelight-dj-b7",
+      "stage": "party-stage",
+      "day": "2026-10-10",
+      "start": "19:20",
+      "end": "20:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "bumpy",
+      "artist": "bumpy",
+      "stage": "party-stage",
+      "day": "2026-10-10",
+      "start": "20:30",
+      "end": "21:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "afrolatin-jam-all-stars",
+      "artist": "afrolatin-jam-all-stars",
+      "stage": "party-stage",
+      "day": "2026-10-10",
+      "start": "21:30",
+      "end": "22:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "snf-untitled",
+      "artist": "snf-untitled",
+      "stage": "jazz-street",
+      "day": "2026-10-10",
+      "start": "19:50",
+      "end": "20:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "xiido",
+      "artist": "xiido",
+      "stage": "jazz-street",
+      "day": "2026-10-10",
+      "start": "21:00",
+      "end": "21:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "verb",
+      "artist": "verb",
+      "stage": "jazz-street",
+      "day": "2026-10-10",
+      "start": "22:00",
+      "end": "22:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "yl-jazz-trio",
+      "artist": "yl-jazz-trio",
+      "stage": "jazz-station",
+      "day": "2026-10-10",
+      "start": "20:30",
+      "end": "21:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "jeonglim-yang-zodiac-trio",
+      "artist": "jeonglim-yang-zodiac-trio",
+      "stage": "jazz-station",
+      "day": "2026-10-10",
+      "start": "21:30",
+      "end": "22:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "mats-gustafsson-kimmo-pohjonen",
+      "artist": "mats-gustafsson-kimmo-pohjonen",
+      "stage": "jazz-station",
+      "day": "2026-10-10",
+      "start": "22:30",
+      "end": "23:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "born-o-tk-0x",
+      "artist": "born-o-tk-0x",
+      "stage": "midnight-kumho",
+      "day": "2026-10-10",
+      "start": "20:20",
+      "end": "21:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "kyungju-tak-jaekon-jeon",
+      "artist": "kyungju-tak-jaekon-jeon",
+      "stage": "midnight-kumho",
+      "day": "2026-10-10",
+      "start": "21:30",
+      "end": "22:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "youngwoo-lee-sangjun-ahn",
+      "artist": "youngwoo-lee-sangjun-ahn",
+      "stage": "midnight-kumho",
+      "day": "2026-10-10",
+      "start": "22:30",
+      "end": "23:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "yejin-angela-park-yesol-an",
+      "artist": "yejin-angela-park-yesol-an",
+      "stage": "midnight-bus-terminal",
+      "day": "2026-10-10",
+      "start": "21:30",
+      "end": "22:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "mihyang-moon-daeho-kim-3",
+      "artist": "mihyang-moon-daeho-kim",
+      "stage": "midnight-bus-terminal",
+      "day": "2026-10-10",
+      "start": "22:30",
+      "end": "23:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "jiho-lee-jazz-community",
+      "artist": "jiho-lee-jazz-community",
+      "stage": "jazz-island",
+      "day": "2026-10-11",
+      "start": "13:00",
+      "end": "13:45",
+      "state": "scheduled"
+    },
+    {
+      "id": "andres-coll-cosmic-trio",
+      "artist": "andres-coll-cosmic-trio",
+      "stage": "jazz-island",
+      "day": "2026-10-11",
+      "start": "14:10",
+      "end": "14:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "camille-bertault",
+      "artist": "camille-bertault",
+      "stage": "jazz-island",
+      "day": "2026-10-11",
+      "start": "15:25",
+      "end": "16:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "robinson-khoury-mya",
+      "artist": "robinson-khoury-mya",
+      "stage": "jazz-island",
+      "day": "2026-10-11",
+      "start": "16:45",
+      "end": "17:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "daeho-kim-tough-life",
+      "artist": "daeho-kim-tough-life",
+      "stage": "jazz-island",
+      "day": "2026-10-11",
+      "start": "17:50",
+      "end": "18:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "jsfa",
+      "artist": "jsfa",
+      "stage": "jazz-island",
+      "day": "2026-10-11",
+      "start": "19:00",
+      "end": "19:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "tigran-hamasyan",
+      "artist": "tigran-hamasyan",
+      "stage": "jazz-island",
+      "day": "2026-10-11",
+      "start": "20:10",
+      "end": "21:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "lee-ji-young",
+      "artist": "lee-ji-young",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-11",
+      "start": "12:40",
+      "end": "12:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "jaejin-ahn",
+      "artist": "jaejin-ahn",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-11",
+      "start": "13:50",
+      "end": "14:05",
+      "state": "scheduled"
+    },
+    {
+      "id": "heo-daeuk-2",
+      "artist": "heo-daeuk",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-11",
+      "start": "15:00",
+      "end": "15:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "kwak-jung-min-trio-2",
+      "artist": "kwak-jung-min-trio",
+      "stage": "jazz-ai-lounge",
+      "day": "2026-10-11",
+      "start": "16:20",
+      "end": "16:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "so-young-quartet",
+      "artist": "so-young-quartet",
+      "stage": "welcome-post",
+      "day": "2026-10-11",
+      "start": "12:30",
+      "end": "13:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "witty",
+      "artist": "witty",
+      "stage": "welcome-post",
+      "day": "2026-10-11",
+      "start": "13:30",
+      "end": "13:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "gapyeong-wind-orchestra",
+      "artist": "gapyeong-wind-orchestra",
+      "stage": "welcome-post",
+      "day": "2026-10-11",
+      "start": "14:10",
+      "end": "14:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "jkl",
+      "artist": "jkl",
+      "stage": "welcome-post",
+      "day": "2026-10-11",
+      "start": "15:00",
+      "end": "15:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "sinabro",
+      "artist": "sinabro",
+      "stage": "welcome-post",
+      "day": "2026-10-11",
+      "start": "15:50",
+      "end": "16:10",
+      "state": "scheduled"
+    }
+  ],
+  "notes": "각 날짜 페이지에 타임테이블 이미지가 두 장씩 있어, 파일 경로의 날짜가 가장 늦은 것을 씀(10/09는 0927판, 10/11은 0929판, 10/10은 1007판 두 장 중 1920px짜리). 10/10의 다른 한 장(프로그램북 13쪽, https://cdn.imweb.me/thumbnail/20261007/f281a6033af04.png)은 Party Stage 첫 칸이 'LAST QUARTER DJ ST'로 달라서 어느 쪽이 최종인지 확인 못함. 여기서는 'BLUELIGHT DJ B7'을 씀. 10/09 Welcome Post 황진아는 이미지에 14:50~15:35로 적혀 있어 다음 칸 실(15:20~16:20)과 15분 겹침. 적힌 그대로 옮김. 10/10 Welcome Post 15:30~16:30 칸은 'Miraka, TK-ØX (백제예대 DJ)' 두 이름이 한 칸에 있고, Midnight Jazz Cafe 금호타이어 20:20~21:20 칸도 'Born O, TK-ØX (백제예대 DJ)' 두 이름이라 각각 같은 시각의 공연 두 개로 나눔. 문미향X김대호는 사흘 내내 Jazz AI Lounge에 있고 10/10에는 Midnight Jazz Cafe 가평 버스터미널에도 있음. 스테이지 위치: Jazz Island, Jazz AI Lounge=자라섬 중도, Welcome Post=자라섬 서도, Party Stage=잣고을시장 광장, Jazz Street=오리나무길 흥농종묘, Jazz Station=음악역 1939, Midnight Jazz Cafe=금호타이어, 가평 버스터미널(10/10만). Party Stage, Jazz Street, Jazz Station, Midnight Jazz Cafe는 가평읍내(자라섬에서 약 2km)라 venueLocation 반경(자라섬 중심 1km) 밖에 있음. 포스터는 YES24 상품 포스터(430x602)로, 더 큰 원본은 찾지 못함. 바탕색은 여러 색이 섞여 하늘색을 고름.\n한 칸에 이름이 둘인 DJ 칸 두 개는 한 공연으로 묶음(Miraka × TK-ØX, Born O × TK-ØX)."
 }

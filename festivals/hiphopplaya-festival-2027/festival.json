@@ -1,0 +1,33 @@
+{
+  "id": "hiphopplaya-festival-2027",
+  "name": "힙합플레이야 페스티벌 2027",
+  "year": 2027,
+  "firstDay": "2027-05-01",
+  "dayCount": 1,
+  "venue": "킨텍스",
+  "venueLocation": {
+    "latitude": 37.6656,
+    "longitude": 126.7413,
+    "radiusMeters": 600
+  },
+  "colorHex": "#111111",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [],
+  "poster": null,
+  "siteMap": null,
+  "sources": [
+    {
+      "label": "공식 인스타그램 개최 일정 게시물(2026-10-13)",
+      "url": "https://www.instagram.com/hiphopplayafestival/p/DecDaS7JJim/"
+    },
+    {
+      "label": "공식 인스타그램 프로필(May 1, 2027 · KINTEX)",
+      "url": "https://www.instagram.com/hiphopplayafestival/"
+    }
+  ],
+  "stages": [],
+  "artists": [],
+  "performances": [],
+  "notes": "공식 인스타그램이 '2027년 5월 1일 토요일, KINTEX'로 발표. 라인업은 아직 없고 보고 싶은 아티스트 설문만 진행 중. 킨텍스 몇 전시장인지는 미발표(2026년은 제2전시장 9, 10홀). 티켓 오픈 전. 공지 그림은 인스타그램에만 있어(기한 있는 서명 주소) poster는 비움. colorHex는 정해진 브랜드 색을 확인하지 못해 임시로 검정."
+}

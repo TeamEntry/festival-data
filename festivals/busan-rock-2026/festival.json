@@ -8,22 +8,64 @@
   "venueLocation": {
     "latitude": 35.173,
     "longitude": 128.971,
-    "radiusMeters": 1500
+    "radiusMeters": 1200
   },
-  "colorHex": "#1F78D1",
+  "colorHex": "#4788D7",
   "status": "scheduled",
   "timetablePublished": true,
-  "tickets": [],
+  "tickets": [
+    {
+      "seller": "YES24 티켓",
+      "url": "https://ticket.yes24.com/Perf/58933"
+    }
+  ],
   "poster": {
     "file": "poster.jpg",
     "lineupFile": "lineup.jpg",
-    "backgroundHex": "#173F73"
+    "backgroundHex": "#1E56AC"
   },
   "siteMap": {
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
+  "sources": [
+    {
+      "label": "공식 홈페이지 타임테이블",
+      "url": "https://busanrockfestival.com/TIMETABLE/"
+    },
+    {
+      "label": "공식 공지 UPDATED TIMETABLE",
+      "url": "https://busanrockfestival.com/notice/2026notice_38/"
+    },
+    {
+      "label": "공식 타임테이블 DAY1 이미지",
+      "url": "https://busanrockfestival.com/wp-content/uploads/2026/10/KakaoTalk_Photo_2026-10-02-14-36-47-001-scaled.jpeg"
+    },
+    {
+      "label": "공식 타임테이블 DAY2 이미지",
+      "url": "https://busanrockfestival.com/wp-content/uploads/2026/10/KakaoTalk_Photo_2026-10-02-14-36-50-002-scaled.jpeg"
+    },
+    {
+      "label": "공식 타임테이블 DAY3 이미지",
+      "url": "https://busanrockfestival.com/wp-content/uploads/2026/10/KakaoTalk_Photo_2026-10-02-14-36-53-003-scaled.jpeg"
+    },
+    {
+      "label": "공식 공지 10/2 출연진 변동(MEGADETH 양일 출연)",
+      "url": "https://busanrockfestival.com/notice/2026notice_37/"
+    },
+    {
+      "label": "공식 공지 AVENGED SEVENFOLD 출연 취소",
+      "url": "https://busanrockfestival.com/notice/2026notice_36/"
+    },
+    {
+      "label": "공식 공지 최종 라인업",
+      "url": "https://busanrockfestival.com/notice/2026notice_12/"
+    },
+    {
+      "label": "공식 홈페이지 라인업",
+      "url": "https://busanrockfestival.com/LINEUP/"
+    }
+  ],
   "stages": [
     {
       "id": "samrock",
@@ -48,640 +90,742 @@
   ],
   "artists": [
     {
+      "id": "megadeth",
+      "name": "MEGADETH",
       "aliases": [],
-      "genres": [],
-      "id": "brf-dadada",
-      "name": "다다다"
+      "genres": []
     },
     {
+      "id": "avenged-sevenfold",
+      "name": "AVENGED SEVENFOLD",
       "aliases": [],
-      "genres": [],
-      "id": "brf-jungwoo",
-      "name": "정우"
+      "genres": []
     },
     {
+      "id": "broccoli-you-too",
+      "name": "브로콜리너마저",
       "aliases": [
-        "카디"
+        "Broccoli, you too?"
       ],
-      "genres": [],
-      "id": "brf-kardi",
-      "name": "KARDI"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-romantic-punch",
-      "name": "로맨틱펀치"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-broccoli-you-too",
-      "name": "브로콜리너마저"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-creephyp",
-      "name": "CreepHyp"
-    },
-    {
+      "id": "lee-seung-yoon",
+      "name": "이승윤",
       "aliases": [
-        "토카이"
+        "LEE SEUNG YOON"
       ],
-      "genres": [],
-      "id": "brf-tokai",
-      "name": "Tokai"
+      "genres": []
     },
     {
+      "id": "jang-beom-june",
+      "name": "장범준",
+      "aliases": [
+        "JANG BEOM JUNE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "creephyp",
+      "name": "CreepHyp",
       "aliases": [],
-      "genres": [],
-      "id": "brf-hathaw9y",
-      "name": "hathaw9y"
+      "genres": []
     },
     {
+      "id": "kang-san-eh",
+      "name": "강산에",
+      "aliases": [
+        "Kang San Eh"
+      ],
+      "genres": []
+    },
+    {
+      "id": "gongwon",
+      "name": "공원",
+      "aliases": [
+        "gongwon"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dadada",
+      "name": "다다다",
+      "aliases": [
+        "DADADA"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dygl",
+      "name": "DYGL",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "d82",
+      "name": "D82",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "lucklife",
+      "name": "LUCKLIFE",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "romantic-punch",
+      "name": "로맨틱펀치",
+      "aliases": [
+        "Romantic Punch"
+      ],
+      "genres": []
+    },
+    {
+      "id": "redoor",
+      "name": "Redoor",
       "aliases": [
         "리도어"
       ],
-      "genres": [],
-      "id": "brf-redoor",
-      "name": "Redoor"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-lucklife",
-      "name": "LUCKLIFE"
-    },
-    {
+      "id": "bandkirin",
+      "name": "밴드기린",
       "aliases": [
-        "엑스디너리 히어로즈"
+        "BANDKIRIN"
       ],
-      "genres": [],
-      "id": "brf-xdinary-heroes",
-      "name": "Xdinary Heroes"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-jang-beom-june",
-      "name": "장범준"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-lee-seung-yoon",
-      "name": "이승윤"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-hrtz-wav",
-      "name": "hrtz.wav"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-dygl",
-      "name": "DYGL"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-gongwon",
-      "name": "공원"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-han-yo-han",
-      "name": "한요한"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-elephant-gym",
-      "name": "Elephant Gym"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-peppertones",
-      "name": "페퍼톤스"
-    },
-    {
-      "aliases": [
-        "엔플라잉"
-      ],
-      "genres": [],
-      "id": "brf-nflying",
-      "name": "N.Flying"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-d82",
-      "name": "D82"
-    },
-    {
+      "id": "sanbo",
+      "name": "산보",
       "aliases": [
         "Sanbo"
       ],
-      "genres": [],
-      "id": "brf-sanbo",
-      "name": "산보"
+      "genres": []
     },
     {
+      "id": "aleph",
+      "name": "알레프",
+      "aliases": [
+        "ALEPH"
+      ],
+      "genres": []
+    },
+    {
+      "id": "xdinary-heroes",
+      "name": "Xdinary Heroes",
+      "aliases": [
+        "엑스디너리 히어로즈"
+      ],
+      "genres": []
+    },
+    {
+      "id": "n-flying",
+      "name": "N.Flying",
+      "aliases": [
+        "엔플라잉"
+      ],
+      "genres": []
+    },
+    {
+      "id": "elephant-gym",
+      "name": "Elephant Gym",
       "aliases": [],
-      "genres": [],
-      "id": "brf-hoa",
-      "name": "HOA"
+      "genres": []
     },
     {
+      "id": "j-e-b",
+      "name": "J.E.B",
       "aliases": [],
-      "genres": [],
-      "id": "brf-bandkirin",
-      "name": "밴드기린"
+      "genres": []
     },
     {
+      "id": "jungwoo",
+      "name": "정우",
+      "aliases": [
+        "JUNGWOO"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kardi",
+      "name": "KARDI",
+      "aliases": [
+        "카디"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tokai",
+      "name": "Tokai",
+      "aliases": [
+        "토카이"
+      ],
+      "genres": []
+    },
+    {
+      "id": "peppertones",
+      "name": "페퍼톤스",
+      "aliases": [
+        "PEPPERTONES"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hrtz-wav",
+      "name": "hrtz.wav",
       "aliases": [],
-      "genres": [],
-      "id": "brf-aleph",
-      "name": "알레프"
+      "genres": []
     },
     {
+      "id": "han-yo-han",
+      "name": "한요한",
+      "aliases": [
+        "Han Yo Han"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hathaw9y",
+      "name": "hathaw9y",
       "aliases": [],
-      "genres": [],
-      "id": "brf-kang-san-eh",
-      "name": "강산에"
+      "genres": []
     },
     {
+      "id": "hoa",
+      "name": "HOA",
       "aliases": [],
-      "genres": [],
-      "id": "brf-jeb",
-      "name": "J.E.B"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-noa-coast",
-      "name": "노아코스트"
+      "id": "natasha",
+      "name": "나타샤",
+      "aliases": [
+        "NATASHA"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-blue-is-not-blue",
-      "name": "블낫블"
+      "id": "noa-coast",
+      "name": "노아코스트",
+      "aliases": [
+        "Noa Coast"
+      ],
+      "genres": []
     },
     {
+      "id": "blue-is-not-blue",
+      "name": "블낫블",
+      "aliases": [
+        "Blue is Not Blue"
+      ],
+      "genres": []
+    },
+    {
+      "id": "asraii",
+      "name": "아스라이",
+      "aliases": [
+        "asraii"
+      ],
+      "genres": []
+    },
+    {
+      "id": "futurepeerclub",
+      "name": "퓨처피어클럽",
       "aliases": [
         "FuturePeerClub"
       ],
-      "genres": [],
-      "id": "brf-future-peer-club",
-      "name": "퓨처피어클럽"
+      "genres": []
     },
     {
+      "id": "suchmos",
+      "name": "Suchmos",
       "aliases": [],
-      "genres": [],
-      "id": "brf-asraii",
-      "name": "아스라이"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-natasha",
-      "name": "나타샤"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-wah-wah-wah",
-      "name": "Wah Wah Wah"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-shin-in-ryu",
-      "name": "신인류"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-spacey-jane",
-      "name": "SPACEY JANE"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-woodz",
-      "name": "WOODZ"
-    },
-    {
-      "aliases": [
-        "TOUCHED"
-      ],
-      "genres": [],
-      "id": "brf-touched",
-      "name": "터치드"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-jannabi",
-      "name": "잔나비"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-megadeth",
-      "name": "MEGADETH"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-frankly",
-      "name": "프랭클리"
-    },
-    {
-      "aliases": [
-        "can't be blue"
-      ],
-      "genres": [],
-      "id": "brf-cant-be-blue",
-      "name": "캔트비블루"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-skawakers",
-      "name": "스카웨이커스"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-broken-valentine",
-      "name": "브로큰 발렌타인"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-adoy",
-      "name": "ADOY"
-    },
-    {
+      "id": "idiotape",
+      "name": "IDIOTAPE",
       "aliases": [
         "이디오테잎"
       ],
-      "genres": [],
-      "id": "brf-idiotape",
-      "name": "IDIOTAPE"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-suchmos",
-      "name": "Suchmos"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-yajasu",
-      "name": "야자수"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-its",
-      "name": "이츠"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-gogohawk",
-      "name": "고고학"
-    },
-    {
+      "id": "jannabi",
+      "name": "잔나비",
       "aliases": [
-        "OWALLOIL"
+        "JANNABI"
       ],
-      "genres": [],
-      "id": "brf-owalloil",
-      "name": "오월오일"
+      "genres": []
     },
     {
+      "id": "touched",
+      "name": "터치드",
       "aliases": [
-        "MRCH"
+        "TOUCHED"
       ],
-      "genres": [],
-      "id": "brf-mrch",
-      "name": "윤마치"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-kwon-jin-ah",
-      "name": "권진아"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-henry-moodie",
-      "name": "Henry Moodie"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-dangamjah",
-      "name": "단감자"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-chivan",
-      "name": "Chivan"
-    },
-    {
+      "id": "gogohawk",
+      "name": "고고학",
       "aliases": [
-        "에이엠피"
+        "GOGOHAWK"
       ],
-      "genres": [],
-      "id": "brf-axmxp",
-      "name": "AxMxP"
+      "genres": []
     },
     {
+      "id": "goodmood",
+      "name": "GOODMOOD",
       "aliases": [],
-      "genres": [],
-      "id": "brf-goodmood",
-      "name": "GOODMOOD"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-wendy-wander",
-      "name": "Wendy Wander"
+      "id": "kwon-jin-ah",
+      "name": "권진아",
+      "aliases": [
+        "KWON JIN AH"
+      ],
+      "genres": []
     },
     {
+      "id": "dangamjah",
+      "name": "단감자",
+      "aliases": [
+        "dangamjah"
+      ],
+      "genres": []
+    },
+    {
+      "id": "broken-valentine",
+      "name": "브로큰 발렌타인",
+      "aliases": [
+        "BROKEN VALENTINE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "say-sue-me",
+      "name": "세이수미",
       "aliases": [
         "Say Sue Me"
       ],
-      "genres": [],
-      "id": "brf-say-sue-me",
-      "name": "세이수미"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-hypnosis-therapy",
-      "name": "HYPNOSIS THERAPY"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-beirut-taxi",
-      "name": "베이루트택시"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-band-cmc",
-      "name": "최춘목밴드"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-cheondung-ori",
-      "name": "천둥오리"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-to-more-raw",
-      "name": "To More Raw"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-eddie-and-the-bricks",
-      "name": "Eddie and the Bricks"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-the-shepherd-bois",
-      "name": "양치기소년단"
-    },
-    {
+      "id": "skawakers",
+      "name": "스카웨이커스",
       "aliases": [
-        "Far East Asian Tigers"
+        "SKAWAKERs"
       ],
-      "genres": [],
-      "id": "brf-far-east-asian-tigers",
-      "name": "극동아시아타이거즈"
+      "genres": []
     },
     {
+      "id": "spacey-jane",
+      "name": "SPACEY JANE",
       "aliases": [],
-      "genres": [],
-      "id": "brf-nerd-connection",
-      "name": "너드커넥션"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-hanabie",
-      "name": "HANABIE."
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-hanroro",
-      "name": "한로로"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-hitsujibungaku",
-      "name": "Hitsujibungaku"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-the-libertines",
-      "name": "THE LIBERTINES"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-simile-land",
-      "name": "심아일랜드"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-lazybone",
-      "name": "레이지본"
-    },
-    {
+      "id": "shin-in-ryu",
+      "name": "신인류",
       "aliases": [
-        "드래곤포니"
+        "Shin In Ryu"
       ],
-      "genres": [],
-      "id": "brf-dragon-pony",
-      "name": "Dragon Pony"
+      "genres": []
     },
     {
+      "id": "adoy",
+      "name": "ADOY",
       "aliases": [],
-      "genres": [],
-      "id": "brf-aina-the-end",
-      "name": "AiNA THE END"
+      "genres": []
     },
     {
+      "id": "yajasu",
+      "name": "야자수",
       "aliases": [
-        "루시"
+        "Yajasu"
       ],
-      "genres": [],
-      "id": "brf-lucy",
-      "name": "LUCY"
+      "genres": []
     },
     {
+      "id": "axmxp",
+      "name": "AxMxP",
+      "aliases": [
+        "에이엠피"
+      ],
+      "genres": []
+    },
+    {
+      "id": "owalloil",
+      "name": "오월오일",
+      "aliases": [
+        "OWALLOIL"
+      ],
+      "genres": []
+    },
+    {
+      "id": "wah-wah-wah",
+      "name": "Wah Wah Wah",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "woodz",
+      "name": "WOODZ",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "wendy-wander",
+      "name": "Wendy Wander",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "mrch",
+      "name": "윤마치",
+      "aliases": [
+        "MRCH"
+      ],
+      "genres": []
+    },
+    {
+      "id": "its",
+      "name": "이츠",
+      "aliases": [
+        "IT'S"
+      ],
+      "genres": []
+    },
+    {
+      "id": "chivan",
+      "name": "Chivan",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "cant-be-blue",
+      "name": "캔트비블루",
+      "aliases": [
+        "can't be blue"
+      ],
+      "genres": []
+    },
+    {
+      "id": "frankly",
+      "name": "프랭클리",
+      "aliases": [
+        "FRankly"
+      ],
+      "genres": []
+    },
+    {
+      "id": "henry-moodie",
+      "name": "Henry Moodie",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "hypnosis-therapy",
+      "name": "HYPNOSIS THERAPY",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "beirut-taxi",
+      "name": "베이루트택시",
+      "aliases": [
+        "BEIRUT TAXI"
+      ],
+      "genres": []
+    },
+    {
+      "id": "eddie-and-the-bricks",
+      "name": "Eddie and the Bricks",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "cheondungori",
+      "name": "천둥오리",
+      "aliases": [
+        "CheondungOri"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bandcmc",
+      "name": "최춘목밴드",
+      "aliases": [
+        "BandCMC"
+      ],
+      "genres": []
+    },
+    {
+      "id": "to-more-raw",
+      "name": "To More Raw",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "the-libertines",
+      "name": "THE LIBERTINES",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "songolmae",
+      "name": "송골매",
+      "aliases": [
+        "Songolmae"
+      ],
+      "genres": []
+    },
+    {
+      "id": "cnblue",
+      "name": "CNBLUE",
       "aliases": [
         "씨엔블루"
       ],
-      "genres": [],
-      "id": "brf-cnblue",
-      "name": "CNBLUE"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-songolmae",
-      "name": "송골매"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-heegyu",
-      "name": "희규"
-    },
-    {
+      "id": "hanroro",
+      "name": "한로로",
       "aliases": [
-        "오이스터즈"
+        "HANRORO"
       ],
-      "genres": [],
-      "id": "brf-oysters",
-      "name": "OYSTERS"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-ardhito-pramono",
-      "name": "Ardhito Pramono"
+      "id": "hitsujibungaku",
+      "name": "Hitsujibungaku",
+      "aliases": [
+        "羊文学"
+      ],
+      "genres": []
     },
     {
+      "id": "kachisan",
+      "name": "까치산",
       "aliases": [
         "KACHISAN"
       ],
-      "genres": [],
-      "id": "brf-kachisan",
-      "name": "까치산"
+      "genres": []
     },
     {
+      "id": "far-east-asian-tigers",
+      "name": "극동아시아타이거즈",
+      "aliases": [
+        "Far East Asian Tigers"
+      ],
+      "genres": []
+    },
+    {
+      "id": "meaningful-stone",
+      "name": "김뜻돌",
+      "aliases": [
+        "Meaningful Stone"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kim-sung-kyu",
+      "name": "김성규",
+      "aliases": [
+        "KIM SUNG KYU"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nerd-connection",
+      "name": "너드커넥션",
+      "aliases": [
+        "Nerd Connection"
+      ],
+      "genres": []
+    },
+    {
+      "id": "noridogam",
+      "name": "놀이도감",
+      "aliases": [
+        "Noridogam"
+      ],
+      "genres": []
+    },
+    {
+      "id": "damons-year",
+      "name": "데이먼스 이어",
+      "aliases": [
+        "DAMONS YEAR"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dragon-pony",
+      "name": "Dragon Pony",
+      "aliases": [
+        "드래곤포니"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lazybone",
+      "name": "레이지본",
+      "aliases": [
+        "LAZYBONE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lucy",
+      "name": "LUCY",
+      "aliases": [
+        "루시"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bojeong",
+      "name": "BØJEONG",
       "aliases": [],
-      "genres": [],
-      "id": "brf-meaningful-stone",
-      "name": "김뜻돌"
+      "genres": []
     },
     {
+      "id": "simile-land",
+      "name": "심아일랜드",
+      "aliases": [
+        "SIMILE LAND"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ardhito-pramono",
+      "name": "Ardhito Pramono",
       "aliases": [],
-      "genres": [],
-      "id": "brf-kim-sung-kyu",
-      "name": "김성규"
+      "genres": []
     },
     {
+      "id": "aina-the-end",
+      "name": "AiNA THE END",
       "aliases": [],
-      "genres": [],
-      "id": "brf-car-the-garden",
-      "name": "카더가든"
+      "genres": []
     },
     {
+      "id": "the-shepherd-bois",
+      "name": "양치기 소년단",
+      "aliases": [
+        "The Shepherd Bois"
+      ],
+      "genres": []
+    },
+    {
+      "id": "oysters",
+      "name": "OYSTERS",
+      "aliases": [
+        "오이스터즈"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jungsoomin",
+      "name": "정수민",
+      "aliases": [
+        "JUNGSOOMIN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "car-the-garden",
+      "name": "카더가든",
+      "aliases": [
+        "Car, the garden"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kik",
+      "name": "KIK",
       "aliases": [],
-      "genres": [],
-      "id": "brf-jungsoomin",
-      "name": "정수민"
+      "genres": []
     },
     {
+      "id": "tiger-disco",
+      "name": "타이거디스코",
+      "aliases": [
+        "Tiger Disco"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tuesday-beach-club",
+      "name": "Tuesday Beach Club",
       "aliases": [],
-      "genres": [],
-      "id": "brf-bojeong",
-      "name": "BØJEONG"
+      "genres": []
     },
     {
+      "id": "hanabie",
+      "name": "HANABIE.",
       "aliases": [],
-      "genres": [],
-      "id": "brf-kik",
-      "name": "KIK"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-tuesday-beach-club",
-      "name": "Tuesday Beach Club"
+      "id": "heegyu",
+      "name": "희규",
+      "aliases": [
+        "heegyu"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-noridogam",
-      "name": "놀이도감"
+      "id": "kim-pureum",
+      "name": "김푸름",
+      "aliases": [
+        "KIM PUREUM"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-damons-year",
-      "name": "데이먼스 이어"
+      "id": "theyneverchange",
+      "name": "데이네버체인지",
+      "aliases": [
+        "TheyNeverChange"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-tiger-disco",
-      "name": "타이거디스코"
+      "id": "for-the-poet",
+      "name": "시인을 위하여",
+      "aliases": [
+        "for the poet"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-kim-pureum",
-      "name": "김푸름"
+      "id": "asadal",
+      "name": "아사달",
+      "aliases": [
+        "Asadal"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-for-the-poet",
-      "name": "시인을 위하여"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-they-never-change",
-      "name": "데이네버체인지"
-    },
-    {
+      "id": "poser",
+      "name": "포져군단",
       "aliases": [
         "POSER"
       ],
-      "genres": [],
-      "id": "brf-poser",
-      "name": "포져군단"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "brf-asadal",
-      "name": "아사달"
+      "genres": []
     }
   ],
   "performances": [
     {
       "id": "brf-dadada",
-      "artist": "brf-dadada",
+      "artist": "dadada",
       "stage": "samrock",
       "day": "2026-10-02",
       "start": "12:00",
@@ -690,7 +834,7 @@
     },
     {
       "id": "brf-jungwoo",
-      "artist": "brf-jungwoo",
+      "artist": "jungwoo",
       "stage": "samrock",
       "day": "2026-10-02",
       "start": "13:00",
@@ -699,7 +843,7 @@
     },
     {
       "id": "brf-kardi",
-      "artist": "brf-kardi",
+      "artist": "kardi",
       "stage": "samrock",
       "day": "2026-10-02",
       "start": "14:00",
@@ -708,7 +852,7 @@
     },
     {
       "id": "brf-romantic-punch",
-      "artist": "brf-romantic-punch",
+      "artist": "romantic-punch",
       "stage": "samrock",
       "day": "2026-10-02",
       "start": "15:20",
@@ -717,7 +861,7 @@
     },
     {
       "id": "brf-broccoli-you-too",
-      "artist": "brf-broccoli-you-too",
+      "artist": "broccoli-you-too",
       "stage": "samrock",
       "day": "2026-10-02",
       "start": "16:50",
@@ -726,7 +870,7 @@
     },
     {
       "id": "brf-creephyp",
-      "artist": "brf-creephyp",
+      "artist": "creephyp",
       "stage": "samrock",
       "day": "2026-10-02",
       "start": "18:30",
@@ -734,8 +878,17 @@
       "state": "scheduled"
     },
     {
+      "id": "megadeth",
+      "artist": "megadeth",
+      "stage": "samrock",
+      "day": "2026-10-02",
+      "start": "21:00",
+      "end": "22:00",
+      "state": "changed"
+    },
+    {
       "id": "brf-tokai",
-      "artist": "brf-tokai",
+      "artist": "tokai",
       "stage": "green",
       "day": "2026-10-02",
       "start": "11:30",
@@ -744,7 +897,7 @@
     },
     {
       "id": "brf-hathaw9y",
-      "artist": "brf-hathaw9y",
+      "artist": "hathaw9y",
       "stage": "green",
       "day": "2026-10-02",
       "start": "12:30",
@@ -753,7 +906,7 @@
     },
     {
       "id": "brf-redoor",
-      "artist": "brf-redoor",
+      "artist": "redoor",
       "stage": "green",
       "day": "2026-10-02",
       "start": "13:30",
@@ -762,7 +915,7 @@
     },
     {
       "id": "brf-lucklife",
-      "artist": "brf-lucklife",
+      "artist": "lucklife",
       "stage": "green",
       "day": "2026-10-02",
       "start": "14:40",
@@ -771,7 +924,7 @@
     },
     {
       "id": "brf-xdinary-heroes",
-      "artist": "brf-xdinary-heroes",
+      "artist": "xdinary-heroes",
       "stage": "green",
       "day": "2026-10-02",
       "start": "16:00",
@@ -780,7 +933,7 @@
     },
     {
       "id": "brf-jang-beom-june",
-      "artist": "brf-jang-beom-june",
+      "artist": "jang-beom-june",
       "stage": "green",
       "day": "2026-10-02",
       "start": "17:40",
@@ -789,16 +942,16 @@
     },
     {
       "id": "brf-lee-seung-yoon",
-      "artist": "brf-lee-seung-yoon",
+      "artist": "lee-seung-yoon",
       "stage": "green",
       "day": "2026-10-02",
       "start": "19:30",
       "end": "20:50",
-      "state": "scheduled"
+      "state": "changed"
     },
     {
       "id": "brf-hrtz-wav",
-      "artist": "brf-hrtz-wav",
+      "artist": "hrtz-wav",
       "stage": "river",
       "day": "2026-10-02",
       "start": "11:40",
@@ -807,7 +960,7 @@
     },
     {
       "id": "brf-dygl",
-      "artist": "brf-dygl",
+      "artist": "dygl",
       "stage": "river",
       "day": "2026-10-02",
       "start": "12:40",
@@ -816,7 +969,7 @@
     },
     {
       "id": "brf-gongwon",
-      "artist": "brf-gongwon",
+      "artist": "gongwon",
       "stage": "river",
       "day": "2026-10-02",
       "start": "13:40",
@@ -825,7 +978,7 @@
     },
     {
       "id": "brf-han-yo-han",
-      "artist": "brf-han-yo-han",
+      "artist": "han-yo-han",
       "stage": "river",
       "day": "2026-10-02",
       "start": "14:50",
@@ -834,7 +987,7 @@
     },
     {
       "id": "brf-elephant-gym",
-      "artist": "brf-elephant-gym",
+      "artist": "elephant-gym",
       "stage": "river",
       "day": "2026-10-02",
       "start": "16:00",
@@ -843,7 +996,7 @@
     },
     {
       "id": "brf-peppertones",
-      "artist": "brf-peppertones",
+      "artist": "peppertones",
       "stage": "river",
       "day": "2026-10-02",
       "start": "17:10",
@@ -852,7 +1005,7 @@
     },
     {
       "id": "brf-nflying",
-      "artist": "brf-nflying",
+      "artist": "n-flying",
       "stage": "river",
       "day": "2026-10-02",
       "start": "18:40",
@@ -861,7 +1014,7 @@
     },
     {
       "id": "brf-d82",
-      "artist": "brf-d82",
+      "artist": "d82",
       "stage": "wave",
       "day": "2026-10-02",
       "start": "11:30",
@@ -870,7 +1023,7 @@
     },
     {
       "id": "brf-sanbo",
-      "artist": "brf-sanbo",
+      "artist": "sanbo",
       "stage": "wave",
       "day": "2026-10-02",
       "start": "12:30",
@@ -879,7 +1032,7 @@
     },
     {
       "id": "brf-hoa",
-      "artist": "brf-hoa",
+      "artist": "hoa",
       "stage": "wave",
       "day": "2026-10-02",
       "start": "13:30",
@@ -888,7 +1041,7 @@
     },
     {
       "id": "brf-bandkirin",
-      "artist": "brf-bandkirin",
+      "artist": "bandkirin",
       "stage": "wave",
       "day": "2026-10-02",
       "start": "14:40",
@@ -897,7 +1050,7 @@
     },
     {
       "id": "brf-aleph",
-      "artist": "brf-aleph",
+      "artist": "aleph",
       "stage": "wave",
       "day": "2026-10-02",
       "start": "16:00",
@@ -906,7 +1059,7 @@
     },
     {
       "id": "brf-kang-san-eh",
-      "artist": "brf-kang-san-eh",
+      "artist": "kang-san-eh",
       "stage": "wave",
       "day": "2026-10-02",
       "start": "17:40",
@@ -915,7 +1068,7 @@
     },
     {
       "id": "brf-jeb",
-      "artist": "brf-jeb",
+      "artist": "j-e-b",
       "stage": "wave",
       "day": "2026-10-02",
       "start": "19:30",
@@ -924,7 +1077,7 @@
     },
     {
       "id": "brf-noa-coast",
-      "artist": "brf-noa-coast",
+      "artist": "noa-coast",
       "stage": "hidden",
       "day": "2026-10-02",
       "start": "13:20",
@@ -933,7 +1086,7 @@
     },
     {
       "id": "brf-blue-is-not-blue",
-      "artist": "brf-blue-is-not-blue",
+      "artist": "blue-is-not-blue",
       "stage": "hidden",
       "day": "2026-10-02",
       "start": "14:10",
@@ -942,7 +1095,7 @@
     },
     {
       "id": "brf-future-peer-club",
-      "artist": "brf-future-peer-club",
+      "artist": "futurepeerclub",
       "stage": "hidden",
       "day": "2026-10-02",
       "start": "15:00",
@@ -951,7 +1104,7 @@
     },
     {
       "id": "brf-asraii",
-      "artist": "brf-asraii",
+      "artist": "asraii",
       "stage": "hidden",
       "day": "2026-10-02",
       "start": "15:50",
@@ -960,7 +1113,7 @@
     },
     {
       "id": "brf-natasha",
-      "artist": "brf-natasha",
+      "artist": "natasha",
       "stage": "hidden",
       "day": "2026-10-02",
       "start": "16:40",
@@ -969,7 +1122,7 @@
     },
     {
       "id": "brf-wah-wah-wah",
-      "artist": "brf-wah-wah-wah",
+      "artist": "wah-wah-wah",
       "stage": "samrock",
       "day": "2026-10-03",
       "start": "12:00",
@@ -978,7 +1131,7 @@
     },
     {
       "id": "brf-shin-in-ryu",
-      "artist": "brf-shin-in-ryu",
+      "artist": "shin-in-ryu",
       "stage": "samrock",
       "day": "2026-10-03",
       "start": "13:00",
@@ -987,7 +1140,7 @@
     },
     {
       "id": "brf-spacey-jane",
-      "artist": "brf-spacey-jane",
+      "artist": "spacey-jane",
       "stage": "samrock",
       "day": "2026-10-03",
       "start": "14:00",
@@ -996,7 +1149,7 @@
     },
     {
       "id": "brf-woodz",
-      "artist": "brf-woodz",
+      "artist": "woodz",
       "stage": "samrock",
       "day": "2026-10-03",
       "start": "15:20",
@@ -1005,7 +1158,7 @@
     },
     {
       "id": "brf-touched",
-      "artist": "brf-touched",
+      "artist": "touched",
       "stage": "samrock",
       "day": "2026-10-03",
       "start": "16:50",
@@ -1014,7 +1167,7 @@
     },
     {
       "id": "brf-jannabi",
-      "artist": "brf-jannabi",
+      "artist": "jannabi",
       "stage": "samrock",
       "day": "2026-10-03",
       "start": "18:30",
@@ -1023,7 +1176,7 @@
     },
     {
       "id": "brf-megadeth",
-      "artist": "brf-megadeth",
+      "artist": "megadeth",
       "stage": "samrock",
       "day": "2026-10-03",
       "start": "20:40",
@@ -1032,7 +1185,7 @@
     },
     {
       "id": "brf-frankly",
-      "artist": "brf-frankly",
+      "artist": "frankly",
       "stage": "green",
       "day": "2026-10-03",
       "start": "11:30",
@@ -1041,7 +1194,7 @@
     },
     {
       "id": "brf-cant-be-blue",
-      "artist": "brf-cant-be-blue",
+      "artist": "cant-be-blue",
       "stage": "green",
       "day": "2026-10-03",
       "start": "12:30",
@@ -1050,7 +1203,7 @@
     },
     {
       "id": "brf-skawakers",
-      "artist": "brf-skawakers",
+      "artist": "skawakers",
       "stage": "green",
       "day": "2026-10-03",
       "start": "13:30",
@@ -1059,7 +1212,7 @@
     },
     {
       "id": "brf-broken-valentine",
-      "artist": "brf-broken-valentine",
+      "artist": "broken-valentine",
       "stage": "green",
       "day": "2026-10-03",
       "start": "14:40",
@@ -1068,7 +1221,7 @@
     },
     {
       "id": "brf-adoy",
-      "artist": "brf-adoy",
+      "artist": "adoy",
       "stage": "green",
       "day": "2026-10-03",
       "start": "16:00",
@@ -1077,7 +1230,7 @@
     },
     {
       "id": "brf-idiotape",
-      "artist": "brf-idiotape",
+      "artist": "idiotape",
       "stage": "green",
       "day": "2026-10-03",
       "start": "17:40",
@@ -1086,7 +1239,7 @@
     },
     {
       "id": "brf-suchmos",
-      "artist": "brf-suchmos",
+      "artist": "suchmos",
       "stage": "green",
       "day": "2026-10-03",
       "start": "19:30",
@@ -1095,7 +1248,7 @@
     },
     {
       "id": "brf-yajasu",
-      "artist": "brf-yajasu",
+      "artist": "yajasu",
       "stage": "river",
       "day": "2026-10-03",
       "start": "11:40",
@@ -1104,7 +1257,7 @@
     },
     {
       "id": "brf-its",
-      "artist": "brf-its",
+      "artist": "its",
       "stage": "river",
       "day": "2026-10-03",
       "start": "12:40",
@@ -1113,7 +1266,7 @@
     },
     {
       "id": "brf-gogohawk",
-      "artist": "brf-gogohawk",
+      "artist": "gogohawk",
       "stage": "river",
       "day": "2026-10-03",
       "start": "13:40",
@@ -1122,7 +1275,7 @@
     },
     {
       "id": "brf-owalloil",
-      "artist": "brf-owalloil",
+      "artist": "owalloil",
       "stage": "river",
       "day": "2026-10-03",
       "start": "14:50",
@@ -1131,7 +1284,7 @@
     },
     {
       "id": "brf-mrch",
-      "artist": "brf-mrch",
+      "artist": "mrch",
       "stage": "river",
       "day": "2026-10-03",
       "start": "16:00",
@@ -1140,7 +1293,7 @@
     },
     {
       "id": "brf-kwon-jin-ah",
-      "artist": "brf-kwon-jin-ah",
+      "artist": "kwon-jin-ah",
       "stage": "river",
       "day": "2026-10-03",
       "start": "17:10",
@@ -1149,7 +1302,7 @@
     },
     {
       "id": "brf-henry-moodie",
-      "artist": "brf-henry-moodie",
+      "artist": "henry-moodie",
       "stage": "river",
       "day": "2026-10-03",
       "start": "18:40",
@@ -1158,7 +1311,7 @@
     },
     {
       "id": "brf-dangamjah",
-      "artist": "brf-dangamjah",
+      "artist": "dangamjah",
       "stage": "wave",
       "day": "2026-10-03",
       "start": "11:30",
@@ -1167,7 +1320,7 @@
     },
     {
       "id": "brf-chivan",
-      "artist": "brf-chivan",
+      "artist": "chivan",
       "stage": "wave",
       "day": "2026-10-03",
       "start": "12:30",
@@ -1176,7 +1329,7 @@
     },
     {
       "id": "brf-axmxp",
-      "artist": "brf-axmxp",
+      "artist": "axmxp",
       "stage": "wave",
       "day": "2026-10-03",
       "start": "13:30",
@@ -1185,7 +1338,7 @@
     },
     {
       "id": "brf-goodmood",
-      "artist": "brf-goodmood",
+      "artist": "goodmood",
       "stage": "wave",
       "day": "2026-10-03",
       "start": "14:40",
@@ -1194,7 +1347,7 @@
     },
     {
       "id": "brf-wendy-wander",
-      "artist": "brf-wendy-wander",
+      "artist": "wendy-wander",
       "stage": "wave",
       "day": "2026-10-03",
       "start": "16:00",
@@ -1203,7 +1356,7 @@
     },
     {
       "id": "brf-say-sue-me",
-      "artist": "brf-say-sue-me",
+      "artist": "say-sue-me",
       "stage": "wave",
       "day": "2026-10-03",
       "start": "17:40",
@@ -1212,7 +1365,7 @@
     },
     {
       "id": "brf-hypnosis-therapy",
-      "artist": "brf-hypnosis-therapy",
+      "artist": "hypnosis-therapy",
       "stage": "wave",
       "day": "2026-10-03",
       "start": "19:30",
@@ -1221,7 +1374,7 @@
     },
     {
       "id": "brf-beirut-taxi",
-      "artist": "brf-beirut-taxi",
+      "artist": "beirut-taxi",
       "stage": "hidden",
       "day": "2026-10-03",
       "start": "13:20",
@@ -1230,7 +1383,7 @@
     },
     {
       "id": "brf-band-cmc",
-      "artist": "brf-band-cmc",
+      "artist": "bandcmc",
       "stage": "hidden",
       "day": "2026-10-03",
       "start": "14:10",
@@ -1239,7 +1392,7 @@
     },
     {
       "id": "brf-cheondung-ori",
-      "artist": "brf-cheondung-ori",
+      "artist": "cheondungori",
       "stage": "hidden",
       "day": "2026-10-03",
       "start": "15:00",
@@ -1248,7 +1401,7 @@
     },
     {
       "id": "brf-to-more-raw",
-      "artist": "brf-to-more-raw",
+      "artist": "to-more-raw",
       "stage": "hidden",
       "day": "2026-10-03",
       "start": "15:50",
@@ -1257,7 +1410,7 @@
     },
     {
       "id": "brf-eddie-and-the-bricks",
-      "artist": "brf-eddie-and-the-bricks",
+      "artist": "eddie-and-the-bricks",
       "stage": "hidden",
       "day": "2026-10-03",
       "start": "16:40",
@@ -1266,7 +1419,7 @@
     },
     {
       "id": "brf-the-shepherd-bois",
-      "artist": "brf-the-shepherd-bois",
+      "artist": "the-shepherd-bois",
       "stage": "samrock",
       "day": "2026-10-04",
       "start": "12:00",
@@ -1275,7 +1428,7 @@
     },
     {
       "id": "brf-far-east-asian-tigers",
-      "artist": "brf-far-east-asian-tigers",
+      "artist": "far-east-asian-tigers",
       "stage": "samrock",
       "day": "2026-10-04",
       "start": "13:00",
@@ -1284,7 +1437,7 @@
     },
     {
       "id": "brf-nerd-connection",
-      "artist": "brf-nerd-connection",
+      "artist": "nerd-connection",
       "stage": "samrock",
       "day": "2026-10-04",
       "start": "14:00",
@@ -1293,7 +1446,7 @@
     },
     {
       "id": "brf-hanabie",
-      "artist": "brf-hanabie",
+      "artist": "hanabie",
       "stage": "samrock",
       "day": "2026-10-04",
       "start": "15:20",
@@ -1302,7 +1455,7 @@
     },
     {
       "id": "brf-hanroro",
-      "artist": "brf-hanroro",
+      "artist": "hanroro",
       "stage": "samrock",
       "day": "2026-10-04",
       "start": "16:50",
@@ -1311,7 +1464,7 @@
     },
     {
       "id": "brf-hitsujibungaku",
-      "artist": "brf-hitsujibungaku",
+      "artist": "hitsujibungaku",
       "stage": "samrock",
       "day": "2026-10-04",
       "start": "18:40",
@@ -1320,7 +1473,7 @@
     },
     {
       "id": "brf-the-libertines",
-      "artist": "brf-the-libertines",
+      "artist": "the-libertines",
       "stage": "samrock",
       "day": "2026-10-04",
       "start": "20:50",
@@ -1329,7 +1482,7 @@
     },
     {
       "id": "brf-simile-land",
-      "artist": "brf-simile-land",
+      "artist": "simile-land",
       "stage": "green",
       "day": "2026-10-04",
       "start": "11:30",
@@ -1338,7 +1491,7 @@
     },
     {
       "id": "brf-lazybone",
-      "artist": "brf-lazybone",
+      "artist": "lazybone",
       "stage": "green",
       "day": "2026-10-04",
       "start": "12:30",
@@ -1347,7 +1500,7 @@
     },
     {
       "id": "brf-dragon-pony",
-      "artist": "brf-dragon-pony",
+      "artist": "dragon-pony",
       "stage": "green",
       "day": "2026-10-04",
       "start": "13:30",
@@ -1356,7 +1509,7 @@
     },
     {
       "id": "brf-aina-the-end",
-      "artist": "brf-aina-the-end",
+      "artist": "aina-the-end",
       "stage": "green",
       "day": "2026-10-04",
       "start": "14:40",
@@ -1365,7 +1518,7 @@
     },
     {
       "id": "brf-lucy",
-      "artist": "brf-lucy",
+      "artist": "lucy",
       "stage": "green",
       "day": "2026-10-04",
       "start": "16:00",
@@ -1374,7 +1527,7 @@
     },
     {
       "id": "brf-cnblue",
-      "artist": "brf-cnblue",
+      "artist": "cnblue",
       "stage": "green",
       "day": "2026-10-04",
       "start": "17:40",
@@ -1383,7 +1536,7 @@
     },
     {
       "id": "brf-songolmae",
-      "artist": "brf-songolmae",
+      "artist": "songolmae",
       "stage": "green",
       "day": "2026-10-04",
       "start": "19:40",
@@ -1392,7 +1545,7 @@
     },
     {
       "id": "brf-heegyu",
-      "artist": "brf-heegyu",
+      "artist": "heegyu",
       "stage": "river",
       "day": "2026-10-04",
       "start": "11:40",
@@ -1401,7 +1554,7 @@
     },
     {
       "id": "brf-oysters",
-      "artist": "brf-oysters",
+      "artist": "oysters",
       "stage": "river",
       "day": "2026-10-04",
       "start": "12:40",
@@ -1410,7 +1563,7 @@
     },
     {
       "id": "brf-ardhito-pramono",
-      "artist": "brf-ardhito-pramono",
+      "artist": "ardhito-pramono",
       "stage": "river",
       "day": "2026-10-04",
       "start": "13:40",
@@ -1419,7 +1572,7 @@
     },
     {
       "id": "brf-kachisan",
-      "artist": "brf-kachisan",
+      "artist": "kachisan",
       "stage": "river",
       "day": "2026-10-04",
       "start": "14:50",
@@ -1428,7 +1581,7 @@
     },
     {
       "id": "brf-meaningful-stone",
-      "artist": "brf-meaningful-stone",
+      "artist": "meaningful-stone",
       "stage": "river",
       "day": "2026-10-04",
       "start": "16:00",
@@ -1437,7 +1590,7 @@
     },
     {
       "id": "brf-kim-sung-kyu",
-      "artist": "brf-kim-sung-kyu",
+      "artist": "kim-sung-kyu",
       "stage": "river",
       "day": "2026-10-04",
       "start": "17:10",
@@ -1446,7 +1599,7 @@
     },
     {
       "id": "brf-car-the-garden",
-      "artist": "brf-car-the-garden",
+      "artist": "car-the-garden",
       "stage": "river",
       "day": "2026-10-04",
       "start": "18:40",
@@ -1455,7 +1608,7 @@
     },
     {
       "id": "brf-jungsoomin",
-      "artist": "brf-jungsoomin",
+      "artist": "jungsoomin",
       "stage": "wave",
       "day": "2026-10-04",
       "start": "11:30",
@@ -1464,7 +1617,7 @@
     },
     {
       "id": "brf-bojeong",
-      "artist": "brf-bojeong",
+      "artist": "bojeong",
       "stage": "wave",
       "day": "2026-10-04",
       "start": "12:30",
@@ -1473,7 +1626,7 @@
     },
     {
       "id": "brf-kik",
-      "artist": "brf-kik",
+      "artist": "kik",
       "stage": "wave",
       "day": "2026-10-04",
       "start": "13:30",
@@ -1482,7 +1635,7 @@
     },
     {
       "id": "brf-tuesday-beach-club",
-      "artist": "brf-tuesday-beach-club",
+      "artist": "tuesday-beach-club",
       "stage": "wave",
       "day": "2026-10-04",
       "start": "14:40",
@@ -1491,7 +1644,7 @@
     },
     {
       "id": "brf-noridogam",
-      "artist": "brf-noridogam",
+      "artist": "noridogam",
       "stage": "wave",
       "day": "2026-10-04",
       "start": "16:00",
@@ -1500,7 +1653,7 @@
     },
     {
       "id": "brf-damons-year",
-      "artist": "brf-damons-year",
+      "artist": "damons-year",
       "stage": "wave",
       "day": "2026-10-04",
       "start": "17:40",
@@ -1509,7 +1662,7 @@
     },
     {
       "id": "brf-tiger-disco",
-      "artist": "brf-tiger-disco",
+      "artist": "tiger-disco",
       "stage": "wave",
       "day": "2026-10-04",
       "start": "19:40",
@@ -1518,7 +1671,7 @@
     },
     {
       "id": "brf-kim-pureum",
-      "artist": "brf-kim-pureum",
+      "artist": "kim-pureum",
       "stage": "hidden",
       "day": "2026-10-04",
       "start": "13:20",
@@ -1527,7 +1680,7 @@
     },
     {
       "id": "brf-for-the-poet",
-      "artist": "brf-for-the-poet",
+      "artist": "for-the-poet",
       "stage": "hidden",
       "day": "2026-10-04",
       "start": "14:10",
@@ -1536,7 +1689,7 @@
     },
     {
       "id": "brf-they-never-change",
-      "artist": "brf-they-never-change",
+      "artist": "theyneverchange",
       "stage": "hidden",
       "day": "2026-10-04",
       "start": "15:00",
@@ -1545,7 +1698,7 @@
     },
     {
       "id": "brf-poser",
-      "artist": "brf-poser",
+      "artist": "poser",
       "stage": "hidden",
       "day": "2026-10-04",
       "start": "15:50",
@@ -1554,12 +1707,13 @@
     },
     {
       "id": "brf-asadal",
-      "artist": "brf-asadal",
+      "artist": "asadal",
       "stage": "hidden",
       "day": "2026-10-04",
       "start": "16:40",
       "end": "17:10",
       "state": "scheduled"
     }
-  ]
+  ],
+  "notes": "행사 날짜는 공식 공지 기준 2026-10-02(금)~10-04(일)입니다(요청에 날짜가 없어 공식값을 씀). 타임테이블은 2026-10-02에 올라온 '변경된 타임테이블'(notice_38) 날별 이미지 3장에서 옮겼습니다. 다섯 무대 모두, 칸마다 적힌 길이와 시각이 맞습니다. 10/2 SAMROCK 헤드라이너 AVENGED SEVENFOLD는 공연 직전 취소되었고(notice_36), MEGADETH가 10/2와 10/3 양일 출연으로 바뀌었습니다(notice_37). AVENGED SEVENFOLD의 원래 시간은 찾지 못해 performances에 넣지 않고 artists에만 남겼습니다. 10/2 MEGADETH는 표에 '21:00 ~ / TBD'로만 적혀 있어 end를 null로 두었고, 헤드라이너 교체로 바뀐 칸이라 state를 changed로 두었습니다. 10/2 GREEN 이승윤(19:30~20:50)은 공지에 '헤드라이너 변경에 따른 러닝타임 조정'으로 언급돼 changed로 두었습니다. 원래 시각은 모릅니다. HIDDEN 무대의 행사 칸(부락 대운동회 17:40~18:20, 부락 노래자랑 18:30~19:20, 10/4 Rookies on the BU-ROCK Awards 17:40~18:20)은 아티스트 공연이 아니라 빼었습니다. WAVE 마지막 칸(J.E.B, HYPNOSIS THERAPY, 타이거디스코)에는 'DANCING WAVE' 표시가 붙어 있습니다. 포스터는 공식 사이트의 '2026burockPoster1.png'(개최 일자 공지, 1080x1350, 공연장 사진)를 썼습니다. 일러스트 키 비주얼만 담긴 원본은 찾지 못했고, 최종 라인업 이미지(4321x5401)를 lineupImageURL에 넣었습니다. 포스터에서 가장 넓은 색은 아래쪽 관객 그림자의 검정(#050506)이지만 바탕은 하늘이라 하늘색(#4788D7)을 골랐습니다. 좌표는 OpenStreetMap '삼락공원'(사상구) 중심값이며, 행사장이 공원 안 어디인지는 지도로 확인하지 않아 반경을 넓게 잡았습니다.\n끝 시각이 발표되지 않아 정한 공연: 2026-10-02 MEGADETH 21:00~22:00 (그 무대 가장 긴 공연 길이)\n포스터 바탕색은 하늘색에서 글자 대비 4.5를 넘는 짙은 쪽(#1E56AC)으로 고름."
 }

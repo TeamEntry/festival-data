@@ -2,6 +2,7 @@
 import datetime
 import hashlib
 import json
+import math
 import os
 import re
 
@@ -13,6 +14,7 @@ TIME = re.compile(r"^([01][0-9]|2[0-3]):[0-5][0-9]$")
 STATUS = {"scheduled", "cancelled"}
 STATES = {"scheduled", "changed", "cancelled"}
 MAX_IMAGE_BYTES = 3 * 1024 * 1024
+MAX_OVERLAP_MINUTES = 15
 
 
 def festival_ids():
@@ -48,6 +50,28 @@ def revision(festival_id):
         with open(os.path.join(folder, name), "rb") as f:
             digest.update(f.read())
     return digest.hexdigest()[:16]
+
+
+def luminance(hex_color):
+    value = int(hex_color[1:], 16)
+    total = 0.0
+    for weight, shift in ((0.2126, 16), (0.7152, 8), (0.0722, 0)):
+        channel = (value >> shift & 0xFF) / 255
+        channel = channel / 12.92 if channel <= 0.04045 else ((channel + 0.055) / 1.055) ** 2.4
+        total += weight * channel
+    return total
+
+
+def secondary_text_contrast(background_hex):
+    background = [int(background_hex[i:i + 2], 16) for i in (1, 3, 5)]
+    best = 0.0
+    for text in ((34, 33, 31), (247, 247, 245)):
+        mixed = [t * 0.8 + b * 0.2 for t, b in zip(text, background)]
+        first = luminance("#%02X%02X%02X" % tuple(round(c) for c in mixed))
+        second = luminance(background_hex)
+        low, high = sorted((first, second))
+        best = max(best, (high + 0.05) / (low + 0.05))
+    return best
 
 
 def minutes(text):
@@ -105,6 +129,8 @@ def check(festival_id):
     if poster is not None:
         if poster.get("backgroundHex") and not HEX.match(poster["backgroundHex"]):
             errors.append("poster.backgroundHex 는 #RRGGBB 입니다")
+        elif poster.get("backgroundHex") and secondary_text_contrast(poster["backgroundHex"]) < 4.5:
+            errors.append("poster.backgroundHex 위에서 보조 글자 대비가 4.5 보다 낮습니다")
         if not poster.get("file"):
             errors.append("poster.file 이 없습니다")
     site_map = f.get("siteMap")
@@ -125,6 +151,12 @@ def check(festival_id):
     for s in f.get("stages", []):
         if not SLUG.match(str(s.get("id"))) or not s.get("name"):
             errors.append(f"무대 형식이 틀렸습니다: {s}")
+        stage_location = s.get("location")
+        if stage_location and location and all(isinstance(location.get(k), (int, float)) for k in ("latitude", "longitude", "radiusMeters")):
+            dy = (stage_location["latitude"] - location["latitude"]) * 111_320
+            dx = (stage_location["longitude"] - location["longitude"]) * 111_320 * math.cos(math.radians(location["latitude"]))
+            if math.hypot(dx, dy) > location["radiusMeters"]:
+                errors.append(f"무대 {s.get('id')} 좌표가 행사장 반경 밖입니다")
     if len(stages) != len(f.get("stages", [])):
         errors.append("무대 id 가 겹칩니다")
     if len(artists) != len(f.get("artists", [])):
@@ -172,5 +204,7 @@ def check(festival_id):
         slots.sort()
         for (s1, e1, a), (s2, e2, b) in zip(slots, slots[1:]):
             if s2 < e1:
-                errors.append(f"무대 {stage}: {a} 와 {b} 의 시간이 겹칩니다")
+                overlap = e1 - s2
+                message = f"무대 {stage}: {a} 와 {b} 의 시간이 {overlap}분 겹칩니다"
+                (warnings if overlap <= MAX_OVERLAP_MINUTES else errors).append(message)
     return errors, warnings

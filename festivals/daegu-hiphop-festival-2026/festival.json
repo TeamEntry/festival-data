@@ -1,0 +1,638 @@
+{
+  "id": "daegu-hiphop-festival-2026",
+  "name": "대구힙합페스티벌 2026",
+  "year": 2026,
+  "firstDay": "2026-12-25",
+  "dayCount": 2,
+  "venue": "엑스코 동관 4, 5홀",
+  "venueLocation": {
+    "latitude": 35.9066,
+    "longitude": 128.6131,
+    "radiusMeters": 300
+  },
+  "colorHex": "#E5202E",
+  "status": "scheduled",
+  "timetablePublished": true,
+  "tickets": [
+    {
+      "seller": "멜론티켓",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=213665"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": "lineup.jpg",
+    "backgroundHex": "#0A0A0A"
+  },
+  "siteMap": null,
+  "sources": [
+    {
+      "label": "멜론티켓 상세(라인업, 타임테이블 이미지)",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=213665"
+    },
+    {
+      "label": "멜론 상세 타임테이블 이미지",
+      "url": "https://cdnticket.melon.co.kr/resource/image/upload/product/2026/12/20261209170704091de46a-c95a-414e-be18-04c2d542e535.png"
+    }
+  ],
+  "stages": [
+    {
+      "id": "main",
+      "name": "메인 스테이지"
+    }
+  ],
+  "artists": [
+    {
+      "id": "kanghyuk",
+      "name": "KANGHYUK",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "ghvstclub",
+      "name": "고스트클럽",
+      "aliases": [
+        "Ghvstclub"
+      ],
+      "genres": []
+    },
+    {
+      "id": "choi-seong",
+      "name": "최성",
+      "aliases": [
+        "choi seong"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ek",
+      "name": "EK",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "okashii",
+      "name": "OKASHII",
+      "aliases": [
+        "오카시"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kid-milli",
+      "name": "키드밀리",
+      "aliases": [
+        "Kid Milli"
+      ],
+      "genres": []
+    },
+    {
+      "id": "noel",
+      "name": "NO:EL",
+      "aliases": [
+        "노엘"
+      ],
+      "genres": []
+    },
+    {
+      "id": "han-yo-han",
+      "name": "한요한",
+      "aliases": [
+        "Han Yo Han"
+      ],
+      "genres": []
+    },
+    {
+      "id": "black-nut",
+      "name": "블랙넛",
+      "aliases": [
+        "Black Nut"
+      ],
+      "genres": []
+    },
+    {
+      "id": "justhis",
+      "name": "저스디스",
+      "aliases": [
+        "JUSTHIS"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ash-island",
+      "name": "ASH ISLAND",
+      "aliases": [
+        "애쉬 아일랜드"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bobby",
+      "name": "BOBBY",
+      "aliases": [
+        "바비"
+      ],
+      "genres": []
+    },
+    {
+      "id": "collie-wave",
+      "name": "Collie Wave",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "0wave",
+      "name": "0WAVE",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "skyminhyuk",
+      "name": "스카이민혁",
+      "aliases": [
+        "Skyminhyuk"
+      ],
+      "genres": []
+    },
+    {
+      "id": "colde",
+      "name": "Colde",
+      "aliases": [
+        "콜드"
+      ],
+      "genres": []
+    },
+    {
+      "id": "vinxen",
+      "name": "빈첸",
+      "aliases": [
+        "VINXEN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "shyboii",
+      "name": "ShyBoii",
+      "aliases": [
+        "Shyboiitobii",
+        "샤이보이토비"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jvcki-wai",
+      "name": "Jvcki Wai",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "camo",
+      "name": "CAMO",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "bewhy",
+      "name": "비와이",
+      "aliases": [
+        "BewhY"
+      ],
+      "genres": []
+    },
+    {
+      "id": "coogie",
+      "name": "쿠기",
+      "aliases": [
+        "Coogie"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sik-k",
+      "name": "식케이",
+      "aliases": [
+        "Sik-K"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ggm-kimbo-ggm-soulja",
+      "name": "GGM Kimbo, GGM Soulja",
+      "aliases": [
+        "GGM Kimbo",
+        "GGM Soulja"
+      ],
+      "genres": []
+    },
+    {
+      "id": "superbee-uneducated-kid-crew",
+      "name": "수퍼비, UNEDUCATED KID, Royal 44",
+      "aliases": [
+        "수퍼비",
+        "SUPERBEE",
+        "UNEDUCATED KID",
+        "Royal 44"
+      ],
+      "genres": []
+    },
+    {
+      "id": "zene-the-zilla-hash-swan-crew",
+      "name": "ZENE THE ZILLA, Hash Swan, Nosun",
+      "aliases": [
+        "ZENE THE ZILLA",
+        "Hash Swan",
+        "Nosun"
+      ],
+      "genres": []
+    },
+    {
+      "id": "big-9ulpo-jin",
+      "name": "BIG 9ULPO, JIN",
+      "aliases": [
+        "BIG 9ULPO",
+        "JIN",
+        "하진수"
+      ],
+      "genres": []
+    },
+    {
+      "id": "swings-nochang-crew",
+      "name": "스윙스, 그냥노창, shinjihang, 율음, hyeminsong",
+      "aliases": [
+        "스윙스",
+        "Swings",
+        "그냥노창",
+        "Nochang",
+        "shinjihang",
+        "율음",
+        "YULEUM",
+        "hyeminsong"
+      ],
+      "genres": []
+    },
+    {
+      "id": "b-free-kwon-ki-baek-crew",
+      "name": "비프리, 권기백, •ㄷㄹ, IAMMONEY, 남궁만",
+      "aliases": [
+        "비프리",
+        "B-Free",
+        "권기백",
+        "KWON KI BAEK",
+        "•ㄷㄹ",
+        "ㅇㄷㄹ",
+        "IAMMONEY",
+        "남궁만",
+        "NGM10000"
+      ],
+      "genres": []
+    },
+    {
+      "id": "polodared-fleeky-bang-crew",
+      "name": "Polodared, Fleeky Bang, Tray B",
+      "aliases": [
+        "Polodared",
+        "Fleeky Bang",
+        "Tray B"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kim-seungmin-layone",
+      "name": "김승민, 래원",
+      "aliases": [
+        "김승민",
+        "Kim Seungmin",
+        "래원",
+        "Layone"
+      ],
+      "genres": []
+    },
+    {
+      "id": "skinny-brown-jaeha",
+      "name": "Skinny Brown, JAEHA",
+      "aliases": [
+        "Skinny Brown",
+        "JAEHA",
+        "재하"
+      ],
+      "genres": []
+    },
+    {
+      "id": "keem-hyo-eun-don-malik-crew",
+      "name": "김효은, 던말릭, TRADE L, 언텔, MilliMax",
+      "aliases": [
+        "김효은",
+        "KEEM HYO-EUN",
+        "던말릭",
+        "DON MALIK",
+        "TRADE L",
+        "트레이드 엘",
+        "언텔",
+        "untell",
+        "MilliMax",
+        "밀리맥스"
+      ],
+      "genres": []
+    }
+  ],
+  "performances": [
+    {
+      "id": "kanghyuk",
+      "artist": "kanghyuk",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "11:10",
+      "end": "11:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "ggm-kimbo-ggm-soulja",
+      "artist": "ggm-kimbo-ggm-soulja",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "11:30",
+      "end": "11:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "ghvstclub",
+      "artist": "ghvstclub",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "11:50",
+      "end": "12:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "choi-seong",
+      "artist": "choi-seong",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "12:20",
+      "end": "12:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "ek",
+      "artist": "ek",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "12:55",
+      "end": "13:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "superbee-uneducated-kid-crew",
+      "artist": "superbee-uneducated-kid-crew",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "13:35",
+      "end": "14:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "zene-the-zilla-hash-swan-crew",
+      "artist": "zene-the-zilla-hash-swan-crew",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "14:40",
+      "end": "15:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "big-9ulpo-jin",
+      "artist": "big-9ulpo-jin",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "15:45",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "okashii",
+      "artist": "okashii",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "16:15",
+      "end": "16:45",
+      "state": "scheduled"
+    },
+    {
+      "id": "kid-milli",
+      "artist": "kid-milli",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "16:45",
+      "end": "17:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "noel",
+      "artist": "noel",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "17:15",
+      "end": "17:45",
+      "state": "scheduled"
+    },
+    {
+      "id": "han-yo-han",
+      "artist": "han-yo-han",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "17:45",
+      "end": "18:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "black-nut",
+      "artist": "black-nut",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "18:25",
+      "end": "19:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "justhis",
+      "artist": "justhis",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "19:05",
+      "end": "19:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "swings-nochang-crew",
+      "artist": "swings-nochang-crew",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "20:00",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "ash-island",
+      "artist": "ash-island",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "21:05",
+      "end": "21:45",
+      "state": "scheduled"
+    },
+    {
+      "id": "bobby",
+      "artist": "bobby",
+      "stage": "main",
+      "day": "2026-12-25",
+      "start": "21:50",
+      "end": "22:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "collie-wave",
+      "artist": "collie-wave",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "11:05",
+      "end": "11:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "0wave",
+      "artist": "0wave",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "11:15",
+      "end": "11:35",
+      "state": "scheduled"
+    },
+    {
+      "id": "skyminhyuk",
+      "artist": "skyminhyuk",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "11:40",
+      "end": "12:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "b-free-kwon-ki-baek-crew",
+      "artist": "b-free-kwon-ki-baek-crew",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "12:15",
+      "end": "12:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "polodared-fleeky-bang-crew",
+      "artist": "polodared-fleeky-bang-crew",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "13:00",
+      "end": "13:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "kim-seungmin-layone",
+      "artist": "kim-seungmin-layone",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "13:45",
+      "end": "14:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "skinny-brown-jaeha",
+      "artist": "skinny-brown-jaeha",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "14:35",
+      "end": "15:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "colde",
+      "artist": "colde",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "15:25",
+      "end": "15:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "keem-hyo-eun-don-malik-crew",
+      "artist": "keem-hyo-eun-don-malik-crew",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "16:00",
+      "end": "17:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "vinxen",
+      "artist": "vinxen",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "17:25",
+      "end": "17:55",
+      "state": "scheduled"
+    },
+    {
+      "id": "shyboii",
+      "artist": "shyboii",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "18:00",
+      "end": "18:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "jvcki-wai",
+      "artist": "jvcki-wai",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "18:35",
+      "end": "19:05",
+      "state": "scheduled"
+    },
+    {
+      "id": "camo",
+      "artist": "camo",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "19:10",
+      "end": "19:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "bewhy",
+      "artist": "bewhy",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "19:45",
+      "end": "20:25",
+      "state": "scheduled"
+    },
+    {
+      "id": "coogie",
+      "artist": "coogie",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "20:30",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "sik-k",
+      "artist": "sik-k",
+      "stage": "main",
+      "day": "2026-12-26",
+      "start": "21:20",
+      "end": "22:20",
+      "state": "scheduled"
+    }
+  ],
+  "notes": "DHF 2026. 주최 사단법인 고래, 주관 미래사회. 타임테이블은 멜론 상세 이미지의 시작 시각과 분을 더해 종료 시각을 계산함. 무대는 하나이고 이름이 없어 'main'으로 둠. 레이블 묶음 무대는 구성원마다 같은 시각으로 넣음: Yng & Rich(SUPERBEE, UNEDUCATED KID, Royal 44), AMBITION MUSIK 12/25(ZENE THE ZILLA, Hash Swan, Nosun), HW MUSIC(BIG 9ULPO, JIN), Just Music(Swings, Nochang, shinjihang, YULEUM, hyeminsong), New Wave Records(B-FREE, KWON KI BAEK, •ㄷㄹ, IAMMONEY, NGM10000), DIRTY PLAY RECORDS(Polodared, Fleeky Bang, Tray B), AMBITION MUSIK 12/26(KEEM HYO-EUN, Don Malik, TRADE L, Untell, MilliMax), Kim Seungmin과 Layone, Skinny Brown과 JAEHA. OKASHII 무대에 Jeffrey White, MASON HOME, Raf Sandou, PULLUPBOI, Matthew가 함께 적혀 있음. JUSTHIS와 BOBBY는 BAND 표기. 라인업 이미지의 POV(Kid Milli, OKASHII)는 타임테이블에서 각각 따로 나옴. 호스트 DJ DASOL, Ricky는 artists에 넣지 않음. '•ㄷㄹ'은 이미지 글자가 작아 멜론 출연진 표기('•ㄷㄹ (ㅇㄷㄹ)')를 따름. 공지상 21:30부터 입장 제한. poster.imageURL은 멜론 상품 이미지(2026-07 등록, 420x594 판)로 최종 라인업판이 아님. venueLocation은 엑스코 위치를 어림한 값.\n같은 시각에 함께 나오는 레이블 무대는 한 공연으로 묶음."
+}

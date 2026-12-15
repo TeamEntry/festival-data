@@ -1,113 +1,346 @@
 {
   "id": "autumn-star-2025",
-  "name": "자라섬 재즈 페스티벌 2025",
+  "name": "자라섬재즈페스티벌 2025",
   "year": 2025,
-  "firstDay": "2025-10-11",
-  "dayCount": 2,
+  "firstDay": "2025-10-17",
+  "dayCount": 3,
   "venue": "가평 자라섬",
   "venueLocation": {
-    "latitude": 37.817,
-    "longitude": 127.524,
-    "radiusMeters": 1500
+    "latitude": 37.814,
+    "longitude": 127.528,
+    "radiusMeters": 700
   },
-  "colorHex": "#9B5DE5",
+  "colorHex": "#FDEDCA",
   "status": "scheduled",
-  "timetablePublished": true,
-  "tickets": [],
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "YES24 티켓",
+      "url": "https://ticket.yes24.com/Perf/54480"
+    }
+  ],
   "poster": null,
   "siteMap": {
     "file": "site-map.jpg",
     "year": 2025
   },
-  "sources": [],
-  "stages": [
+  "sources": [
     {
-      "id": "olympic",
-      "location": {
-        "latitude": 37.818,
-        "longitude": 127.5225
-      },
-      "name": "재즈 아일랜드"
+      "label": "공식 홈페이지 22회 아카이브(무대별 라인업)",
+      "url": "https://jarasumjazz.com/562"
     },
     {
-      "id": "lake",
-      "location": {
-        "latitude": 37.816,
-        "longitude": 127.526
-      },
-      "name": "파티 스테이지"
+      "label": "공식 홈페이지 2025 티켓 안내",
+      "url": "https://jarasumjazz.com/ticket2025"
+    },
+    {
+      "label": "YES24 티켓 상세(포스터, 2차 라인업 이미지)",
+      "url": "https://ticket.yes24.com/Perf/54480"
     }
   ],
+  "stages": [],
   "artists": [
     {
-      "aliases": [],
-      "genres": [
-        "재즈"
+      "id": "stanley-clarke-n4ever",
+      "name": "스탠리 클락 앤 포에버",
+      "aliases": [
+        "Stanley Clarke N4EVER"
       ],
-      "id": "as-comet",
-      "name": "윤석철 트리오"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [
-        "재즈"
+      "id": "dresch-quartet",
+      "name": "드레쉬 퀄텟",
+      "aliases": [
+        "Dresch Quartet"
       ],
-      "id": "as-orbit",
-      "name": "나윤선"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [
-        "재즈"
+      "id": "lucid-fall",
+      "name": "루시드폴",
+      "aliases": [
+        "Lucid Fall"
       ],
-      "id": "as-milkyway",
-      "name": "웅산"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [
-        "재즈"
+      "id": "annie-and-the-caldwells",
+      "name": "애니&더 칼드웰스",
+      "aliases": [
+        "Annie & The Caldwells"
       ],
-      "id": "as-moonlight",
-      "name": "말로"
+      "genres": []
+    },
+    {
+      "id": "jeremy-ledbetter-trio",
+      "name": "제레미 레드베터 트리오",
+      "aliases": [
+        "Jeremy Ledbetter Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "wolfgang-muthspiel-trio",
+      "name": "볼프강 무트슈필 트리오",
+      "aliases": [
+        "Wolfgang Muthspiel Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ibrahim-maalouf",
+      "name": "이브라힘 말루프",
+      "aliases": [
+        "Ibrahim Maalouf"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jazz-association-singapore-orchestra-lee-dae-won",
+      "name": "싱가포르 재즈 협회 오케스트라 & 이대원",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "seo-su-jin-colorless-trio",
+      "name": "서수진 컬러리스 트리오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "mathias-eick-quintet",
+      "name": "마티아스 아익 퀸텟",
+      "aliases": [
+        "Mathias Eick Quintet"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bill-frisell-trio",
+      "name": "빌 프리셀 트리오",
+      "aliases": [
+        "Bill Frisell Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "shin-a-ram-bium-project",
+      "name": "신아람 비움 프로젝트",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "park-ki-hoon-sextet",
+      "name": "박기훈 섹스텟",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "balint-gyemant-trio",
+      "name": "발린트 지에먼트 트리오",
+      "aliases": [
+        "Bálint Gyémánt Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kim-jun-beom-trio",
+      "name": "김준범 트리오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "viktor-toth-skylark-metropolitan",
+      "name": "빅토르 토트 스카이락 메트로폴리탄",
+      "aliases": [
+        "Viktor Tóth Skylark Metropolitan"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kim-yu-jin",
+      "name": "김유진",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "swingsters",
+      "name": "스윙스터즈",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "moses-yoofee-trio",
+      "name": "모세스 유피 트리오",
+      "aliases": [
+        "Moses Yoofee Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kim-sol-a-quintet",
+      "name": "김솔아 퀸텟",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "nam-ye-ji",
+      "name": "남예지 오래된 노래, 틈",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "alemay-fernandez",
+      "name": "알러메이 페르난데즈",
+      "aliases": [
+        "Alemay Fernandez"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sowhatnola",
+      "name": "쏘왓놀라",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "marion-rampal",
+      "name": "마리옹 람팔",
+      "aliases": [
+        "Marion Rampal"
+      ],
+      "genres": []
+    },
+    {
+      "id": "frente-cumbiero",
+      "name": "프렌테 꿈비에로",
+      "aliases": [
+        "Frente Cumbiero"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lazykuma-cosmic-comics",
+      "name": "레이지쿠마 코스믹 코믹스",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "kim-min-kyu",
+      "name": "김민규(델리스파이스, 스위트피)",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "han-sang-won-band",
+      "name": "한상원 밴드",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "miklos-lukacs",
+      "name": "미클로스 루카치",
+      "aliases": [
+        "Miklós Lukács"
+      ],
+      "genres": []
+    },
+    {
+      "id": "andrew-lim-trio",
+      "name": "앤드류 림 트리오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "joanna-duda-trio",
+      "name": "요안나 두다 트리오",
+      "aliases": [
+        "Joanna Duda Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "steve-lehman-trio",
+      "name": "스티브 리먼 트리오",
+      "aliases": [
+        "Steve Lehman Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "biyang-electric",
+      "name": "비양 일렉트릭",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "seongsilhan-duo",
+      "name": "성실한 듀오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "thirty-club",
+      "name": "서티클럽",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "feel-that-groove",
+      "name": "필 댓 그루브",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "one-mind-trio",
+      "name": "원마인드 트리오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "everpulse",
+      "name": "에버펄스",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "sian",
+      "name": "시안",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "gapyeong-youth-orchestra",
+      "name": "가평군 청소년 오케스트라",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "kim-yu-jin-x-lee-seo-in-duo",
+      "name": "김유진 x 이서인 듀오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "oldy-but-goody",
+      "name": "올디 벗 구디",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "kim-jun-beom-x-kim-in-young-duo",
+      "name": "김준범 x 김인영 듀오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "song-nam-hyun",
+      "name": "송남현",
+      "aliases": [],
+      "genres": []
     }
   ],
-  "performances": [
-    {
-      "id": "as-comet",
-      "artist": "as-comet",
-      "stage": "lake",
-      "day": "2025-10-11",
-      "start": "14:00",
-      "end": "14:50",
-      "state": "scheduled"
-    },
-    {
-      "id": "as-orbit",
-      "artist": "as-orbit",
-      "stage": "olympic",
-      "day": "2025-10-11",
-      "start": "17:00",
-      "end": "18:00",
-      "state": "scheduled"
-    },
-    {
-      "id": "as-milkyway",
-      "artist": "as-milkyway",
-      "stage": "olympic",
-      "day": "2025-10-12",
-      "start": "16:00",
-      "end": "16:50",
-      "state": "scheduled"
-    },
-    {
-      "id": "as-moonlight",
-      "artist": "as-moonlight",
-      "stage": "lake",
-      "day": "2025-10-12",
-      "start": "18:30",
-      "end": "19:30",
-      "state": "scheduled"
-    }
-  ]
+  "performances": [],
+  "notes": "행사는 이미 열렸지만(2025-10-17~19) 공식 타임테이블을 찾지 못해 timetablePublished를 false로 두었습니다. 공식 홈페이지는 2026년(23회)으로 바뀌어 2025 타임테이블 페이지가 사라졌고(/timetable_1017 등 404), 공지 게시판과 YES24 상세에도 타임테이블이 없습니다. 공식 인스타그램은 로그인 벽으로 지난 게시물을 볼 수 없었습니다. 라인업은 공식 아카이브(/562)의 무대별 목록 44팀입니다. 공식 집계는 '총 49팀'이라 5팀 차이가 납니다. 무대(아카이브 기준): 재즈 아일랜드, 재즈 라운지, 재즈 스트리트, 파티 스테이지, 재즈 스테이션, 웰컴 포스트, 미드나잇 재즈카페. 일자별 배정은 YES24 2차 라인업 이미지에만 있고 최종본이 아닐 수 있어 옮기지 않았습니다. 포스터는 공식 홈페이지에 남아 있지 않아 YES24 상품 포스터(430x602)를 썼습니다. 원본 해상도 포스터는 찾지 못했습니다. 영문 별칭은 해외 팀의 공식 표기가 확실한 것만 넣었고, 국내 팀 영문 표기는 확인하지 못해 비웠습니다. 좌표는 OpenStreetMap '자라섬'(가평읍 달전리) 중심값입니다."
 }

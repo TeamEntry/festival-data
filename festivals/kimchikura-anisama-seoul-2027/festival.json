@@ -1,0 +1,147 @@
+{
+  "id": "kimchikura-anisama-seoul-2027",
+  "name": "KIMCHIKURA x ANISAMA SEOUL 2027",
+  "year": 2027,
+  "firstDay": "2027-01-23",
+  "dayCount": 2,
+  "venue": "블루스퀘어 우리WON뱅킹홀",
+  "venueLocation": {
+    "latitude": 37.5408,
+    "longitude": 127.0028,
+    "radiusMeters": 150
+  },
+  "colorHex": "#E8467C",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26016535"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": "lineup.jpg",
+    "backgroundHex": "#F6EEF3"
+  },
+  "siteMap": null,
+  "sources": [
+    {
+      "label": "NOL 티켓 상세 공지(요일별 라인업)",
+      "url": "https://nol.yanolja.com/ticket/products/26016535"
+    }
+  ],
+  "stages": [],
+  "artists": [
+    {
+      "id": "the-idolmster-shiny-colors-illumination-stars",
+      "name": "THE IDOLM@STER SHINY COLORS 【illumination STARS】",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "burnout-syndromes",
+      "name": "BURNOUT SYNDROMES",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "chico-with-honeyworks",
+      "name": "CHiCO with HoneyWorks",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "dj-kazu",
+      "name": "DJ Kazu",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "isekaijoucho",
+      "name": "이세계정서",
+      "aliases": [
+        "ISEKAIJOUCHO"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jo-stars",
+      "name": "JO☆STARS",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "mugendai-mewtype",
+      "name": "무겐다이 뮤타입",
+      "aliases": [
+        "Mugendai MewType"
+      ],
+      "genres": []
+    },
+    {
+      "id": "rico-sasaki",
+      "name": "사사키 리코",
+      "aliases": [
+        "Rico Sasaki"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sangatsu-no-phantasia",
+      "name": "3월의 판타시아",
+      "aliases": [
+        "Sangatsu no Phantasia"
+      ],
+      "genres": []
+    },
+    {
+      "id": "the-idolmster-shiny-colors-shhis",
+      "name": "THE IDOLM@STER SHINY COLORS 【SHHis】",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "minori-chihara",
+      "name": "치하라 미노리",
+      "aliases": [
+        "Minori Chihara"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dave-rodgers",
+      "name": "DAVE RODGERS",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "kaf",
+      "name": "카후",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "nako-misaki",
+      "name": "미사키 나코",
+      "aliases": [
+        "Nako Misaki"
+      ],
+      "genres": []
+    },
+    {
+      "id": "raise-a-suilen",
+      "name": "RAISE A SUILEN",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "konomi-suzuki",
+      "name": "스즈키 코노미",
+      "aliases": [],
+      "genres": []
+    }
+  ],
+  "performances": [],
+  "notes": "NOL 공지 문구 '김치쿠라가 선보이는 애니송 페스티벌'. 실내 공연장 한 곳에서 이틀 열리는 애니송 행사라 앱에 넣을지는 정할 것. 요일: 1/23 THE IDOLM@STER SHINY COLORS 【illumination STARS】, BURNOUT SYNDROMES, CHiCO with HoneyWorks, DJ Kazu, 이세계정서, JO☆STARS, 무겐다이 뮤타입, 사사키 리코, 3월의 판타시아 / 1/24 THE IDOLM@STER SHINY COLORS 【SHHis】, CHiCO with HoneyWorks, 치하라 미노리, DAVE RODGERS, DJ Kazu, JO☆STARS, 카후, 미사키 나코, RAISE A SUILEN, 스즈키 코노미. 표기 순서는 출연 순서와 무관하다고 공지됨. 영문 별칭은 포스터 사진 아래 표기에서 옮김. 매일 16:00 시작, 240분. 포스터에 요일별 라인업이 함께 있어 lineupImageURL도 같은 주소. venueLocation은 블루스퀘어를 어림한 값."
+}
