@@ -1,0 +1,37 @@
+{
+  "id": "seoul-jazz-2027",
+  "name": "서울재즈페스티벌 2027",
+  "year": 2027,
+  "firstDay": "2027-05-21",
+  "dayCount": 3,
+  "venue": "올림픽공원",
+  "venueLocation": {
+    "latitude": 37.5207,
+    "longitude": 127.1215,
+    "radiusMeters": 900
+  },
+  "colorHex": "#DD707A",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": null,
+    "backgroundHex": "#E48F97"
+  },
+  "siteMap": null,
+  "sources": [
+    {
+      "label": "공식 홈페이지(19th SEOUL JAZZ FESTIVAL 2027, 5.21 FRI - 5.23 SUN, OLYMPIC PARK)",
+      "url": "https://www.seouljazz.co.kr/"
+    },
+    {
+      "label": "공식 홈페이지 티켓(COMING SOON)",
+      "url": "https://www.seouljazz.co.kr/ticket-kr"
+    }
+  ],
+  "stages": [],
+  "artists": [],
+  "performances": [],
+  "notes": "제19회. 주최 프라이빗커브. 라인업은 'WHO'S NEXT? COMING SOON', 티켓 페이지도 COMING SOON이라 tickets는 비움(키 비주얼에 ticket.melon.com 표기). poster.imageURL은 홈페이지 맨 위 1800x800 가로형 키 비주얼이고 세로 포스터는 아직 없음.\n포스터 바탕색 #DD707A는 글자 대비가 모자라 가까운 #E48F97로 고름."
+}

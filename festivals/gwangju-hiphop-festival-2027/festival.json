@@ -1,0 +1,42 @@
+{
+  "id": "gwangju-hiphop-festival-2027",
+  "name": "광주 힙합 페스티벌 2027",
+  "year": 2027,
+  "firstDay": "2027-02-13",
+  "dayCount": 1,
+  "venue": "조선대학교 실내체육관",
+  "venueLocation": {
+    "latitude": 35.1407,
+    "longitude": 126.933,
+    "radiusMeters": 500
+  },
+  "colorHex": "#1A1A1A",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "멜론티켓",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=214511"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": null,
+    "backgroundHex": "#FFFFFF"
+  },
+  "siteMap": null,
+  "sources": [
+    {
+      "label": "멜론티켓 상세(2차 얼리버드, 공연 정보)",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=214511"
+    },
+    {
+      "label": "멜론 상세 이미지",
+      "url": "https://cdnticket.melon.co.kr/resource/image/upload/product/2026/12/202612101158494c33e08d-f6f3-4d46-80c8-44866a3e3c22.jpg"
+    }
+  ],
+  "stages": [],
+  "artists": [],
+  "performances": [],
+  "notes": "2027-02-13(토) 15:00 시작, 관람시간 420분. 주최, 주관 쓰리아이드몬스터, 메이커스, 웹스크레이티브. 상세 이미지에 라인업은 '순차 공개'로만 적혀 있음. 멜론 2차 얼리버드 상품은 판매 종료 상태. 포스터는 멜론 상품 이미지(420x594, 흰 바탕 손그림). venueLocation은 조선대 캠퍼스 가운데를 어림한 값이라 체육관 위치를 지도로 다시 확인 필요."
+}

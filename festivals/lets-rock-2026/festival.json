@@ -6,13 +6,13 @@
   "dayCount": 2,
   "venue": "난지한강공원",
   "venueLocation": {
-    "latitude": 37.5663,
-    "longitude": 126.8758,
-    "radiusMeters": 1500
+    "latitude": 37.5664,
+    "longitude": 126.8769,
+    "radiusMeters": 700
   },
-  "colorHex": "#E04E8B",
+  "colorHex": "#38A848",
   "status": "scheduled",
-  "timetablePublished": false,
+  "timetablePublished": true,
   "tickets": [
     {
       "seller": "NOL 티켓",
@@ -28,51 +28,350 @@
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
-  "stages": [],
-  "artists": [
+  "sources": [
     {
-      "aliases": [],
-      "genres": [],
-      "id": "lr-1",
-      "name": "Nothing But Thieves"
+      "label": "NOL 티켓 상품 페이지",
+      "url": "https://nol.yanolja.com/ticket/products/26010980"
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "lr-2",
-      "name": "넬"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "lr-3",
-      "name": "자우림"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "lr-4",
-      "name": "국카스텐"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "lr-5",
-      "name": "크라잉넛"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "lr-6",
-      "name": "노브레인"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "lr-7",
-      "name": "갤럭시 익스프레스"
+      "label": "NOL 상품 상세 이미지(라인업, 타임테이블)",
+      "url": "http://ticketimage.interpark.com/Play/image/etc/26/26010980-06.jpg"
     }
   ],
-  "performances": []
+  "stages": [
+    {
+      "id": "main",
+      "name": "메인 스테이지"
+    }
+  ],
+  "artists": [
+    {
+      "id": "bobbypins",
+      "name": "바비핀스",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "alice-syndrome",
+      "name": "앨리스 신드롬",
+      "aliases": [
+        "앨리스신드롬"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kim-seungju",
+      "name": "김승주",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "yoon-jiyoung",
+      "name": "윤지영",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "jisokury-club",
+      "name": "지소쿠리클럽",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "pitta",
+      "name": "PITTA(강형호)",
+      "aliases": [
+        "강형호"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nam-woohyun",
+      "name": "남우현",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "thornapple",
+      "name": "쏜애플",
+      "aliases": [
+        "THORNAPPLE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nell",
+      "name": "NELL",
+      "aliases": [
+        "넬"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nothing-but-thieves",
+      "name": "Nothing But Thieves",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "chwihyang-sangjeom",
+      "name": "취향상점",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "chorokbulkkot-sonyeondan",
+      "name": "초록불꽃소년단",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "adiosaudio",
+      "name": "아디오스오디오",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "crackshot",
+      "name": "크랙샷",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "bye-bye-badman",
+      "name": "바이 바이 배드맨",
+      "aliases": [
+        "Bye Bye Badman"
+      ],
+      "genres": []
+    },
+    {
+      "id": "schizo",
+      "name": "스키조",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "galaxy-express",
+      "name": "갤럭시 익스프레스",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "crying-nut",
+      "name": "크라잉넛",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "no-brain",
+      "name": "노브레인",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "guckkasten",
+      "name": "국카스텐",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "jaurim",
+      "name": "자우림",
+      "aliases": [],
+      "genres": []
+    }
+  ],
+  "performances": [
+    {
+      "id": "bobbypins",
+      "artist": "bobbypins",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "11:20",
+      "end": "11:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "alice-syndrome",
+      "artist": "alice-syndrome",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "12:00",
+      "end": "12:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "kim-seungju",
+      "artist": "kim-seungju",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "12:40",
+      "end": "13:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "yoon-jiyoung",
+      "artist": "yoon-jiyoung",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "13:30",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "jisokury-club",
+      "artist": "jisokury-club",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "14:20",
+      "end": "15:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "pitta",
+      "artist": "pitta",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "15:10",
+      "end": "15:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "nam-woohyun",
+      "artist": "nam-woohyun",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "16:00",
+      "end": "16:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "thornapple",
+      "artist": "thornapple",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "16:50",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "nell",
+      "artist": "nell",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "17:50",
+      "end": "18:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "nothing-but-thieves",
+      "artist": "nothing-but-thieves",
+      "stage": "main",
+      "day": "2026-10-03",
+      "start": "19:40",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "chwihyang-sangjeom",
+      "artist": "chwihyang-sangjeom",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "11:20",
+      "end": "11:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "chorokbulkkot-sonyeondan",
+      "artist": "chorokbulkkot-sonyeondan",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "12:00",
+      "end": "12:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "adiosaudio",
+      "artist": "adiosaudio",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "12:50",
+      "end": "13:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "crackshot",
+      "artist": "crackshot",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "13:40",
+      "end": "14:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "bye-bye-badman",
+      "artist": "bye-bye-badman",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "14:30",
+      "end": "15:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "schizo",
+      "artist": "schizo",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "15:20",
+      "end": "16:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "galaxy-express",
+      "artist": "galaxy-express",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "16:10",
+      "end": "16:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "crying-nut",
+      "artist": "crying-nut",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "17:00",
+      "end": "17:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "no-brain",
+      "artist": "no-brain",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "17:50",
+      "end": "18:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "guckkasten",
+      "artist": "guckkasten",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "18:50",
+      "end": "19:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "jaurim",
+      "artist": "jaurim",
+      "stage": "main",
+      "day": "2026-10-04",
+      "start": "20:00",
+      "end": "21:00",
+      "state": "scheduled"
+    }
+  ],
+  "notes": "타임테이블은 NOL 상품 상세 이미지(840x26862) 가운데 TIME TABLE 부분에서 옮김. 무대 이름이 없는 한 무대 타임테이블이라 stage를 'main' 하나로 둠. 첫 칸(바비핀스, 취향상점 11:20~11:50)은 다른 색 칸이고 옆에 후원사로 보이는 로고가 붙어 있음. 10/03 NELL(17:50~18:40)과 Nothing But Thieves(19:40~21:00) 사이 18:40~19:40은 그림으로 채워진 빈 시간. NOL에만 단독 판매. 공식 홈페이지나 공식 SNS는 확인하지 않음. 아티스트 영문 표기는 이미지에 없어 지어내지 않고 비워 둠. 포스터는 NOL 상품 포스터(750x1000)로, 더 큰 원본은 찾지 못함. 바탕은 초록, 노랑, 분홍, 주황, 파랑이 섞인 그래픽이라 위쪽 바탕색인 초록을 고름. 운영 시간(NOL 이용안내): 10/03, 10/04 모두 12:00~21:00로 적혀 있지만 타임테이블 첫 공연은 11:20."
 }

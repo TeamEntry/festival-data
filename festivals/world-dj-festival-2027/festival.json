@@ -8,7 +8,7 @@
   "venueLocation": {
     "latitude": 37.4341,
     "longitude": 127.0203,
-    "radiusMeters": 1500
+    "radiusMeters": 500
   },
   "colorHex": "#7A3FF2",
   "status": "scheduled",
@@ -25,8 +25,18 @@
     "backgroundHex": "#140A24"
   },
   "siteMap": null,
-  "sources": [],
+  "sources": [
+    {
+      "label": "NOL 티켓 상세(포스터, 상세 이미지)",
+      "url": "https://nol.yanolja.com/ticket/products/26014860"
+    },
+    {
+      "label": "NOL 상세 이미지",
+      "url": "http://ticketimage.interpark.com/Play/image/etc/26/26014860-01.jpg"
+    }
+  ],
   "stages": [],
   "artists": [],
-  "performances": []
+  "performances": [],
+  "notes": "NOL 상세는 슈퍼 얼리버드, 얼리버드, 오피셜 티켓 안내와 관람 안내뿐이고 라인업은 아직 없음. 주최 BEPC TANGENT. 상세 이미지 맨 위에도 같은 포스터가 있음."
 }

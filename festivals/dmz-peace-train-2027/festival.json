@@ -1,0 +1,25 @@
+{
+  "id": "dmz-peace-train-2027",
+  "name": "DMZ 피스트레인 뮤직 페스티벌 2027",
+  "year": 2027,
+  "firstDay": "2027-06-11",
+  "dayCount": 3,
+  "venue": "철원",
+  "venueLocation": null,
+  "colorHex": "#E0473A",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [],
+  "poster": null,
+  "siteMap": null,
+  "sources": [
+    {
+      "label": "공식 인스타그램 SAVE THE DATE 게시물(2026-12-12)",
+      "url": "https://www.instagram.com/dmzpeacetrain/p/Dg2HpkTIGTW/"
+    }
+  ],
+  "stages": [],
+  "artists": [],
+  "performances": [],
+  "notes": "공식 인스타그램이 '2027년 6월 11일부터 13일까지, 다시 철원에서 만나요'로 날짜와 지역만 발표함. 세부 장소(예년의 고석정 일대)는 공식 발표에서 확인하지 못해 venueLocation은 비움. 팬 정보 사이트(festivallife.kr)는 '철원 고석정 일대'로 적음. SAVE THE DATE 그림(빨간 바탕, 하트 모양)은 인스타그램에만 있고 이미지 주소가 기한 있는 서명 주소라 poster.imageURL은 비움. 공식 홈페이지(dmzpeacetrain.com)는 아직 2027 정보가 없음. 티켓 오픈 전."
+}

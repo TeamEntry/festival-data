@@ -6,25 +6,896 @@
   "dayCount": 2,
   "venue": "문화비축기지",
   "venueLocation": {
-    "latitude": 37.5716,
-    "longitude": 126.8935,
-    "radiusMeters": 1500
+    "latitude": 37.571,
+    "longitude": 126.8942,
+    "radiusMeters": 400
   },
-  "colorHex": "#E5566D",
+  "colorHex": "#181818",
   "status": "scheduled",
-  "timetablePublished": false,
-  "tickets": [],
+  "timetablePublished": true,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://tickets.interpark.com/goods/26002268"
+    },
+    {
+      "seller": "YES24 티켓",
+      "url": "https://ticket.yes24.com/Perf/57200"
+    },
+    {
+      "seller": "NAVER 예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1597631/items/7439479?tab=details"
+    }
+  ],
   "poster": {
     "file": "poster.jpg",
     "lineupFile": null,
-    "backgroundHex": "#191C19"
+    "backgroundHex": "#181818"
   },
   "siteMap": {
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
-  "stages": [],
-  "artists": [],
-  "performances": []
+  "sources": [
+    {
+      "label": "민트페이퍼 공지: 타임테이블 / 맵 / 안내 사항",
+      "url": "https://www.mintpaper.co.kr/festivals/170/notice/4673"
+    },
+    {
+      "label": "타임테이블 5/30 이미지",
+      "url": "https://mintpaper.s3.ap-northeast-2.amazonaws.com/BML_2026_a7aa5b466b.jpg"
+    },
+    {
+      "label": "타임테이블 5/31 이미지",
+      "url": "https://mintpaper.s3.ap-northeast-2.amazonaws.com/BML_2026_edit_43a5abef72.jpg"
+    },
+    {
+      "label": "민트페이퍼 공지: 최종 라인업",
+      "url": "https://www.mintpaper.co.kr/festivals/170/notice/4671"
+    },
+    {
+      "label": "민트페이퍼 공지: 티켓(예매처)",
+      "url": "https://www.mintpaper.co.kr/festivals/170/notice/4655"
+    }
+  ],
+  "stages": [
+    {
+      "id": "mint",
+      "name": "Mint Stage"
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze Stage"
+    },
+    {
+      "id": "loving-forest-garden",
+      "name": "Loving Forest Garden"
+    },
+    {
+      "id": "flood-in-the-cave",
+      "name": "Flood in the Cave"
+    }
+  ],
+  "artists": [
+    {
+      "id": "axmxp",
+      "name": "에이엠피",
+      "aliases": [
+        "AxMxP"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nerd-connection",
+      "name": "너드커넥션",
+      "aliases": [
+        "Nerd Connection"
+      ],
+      "genres": []
+    },
+    {
+      "id": "soran",
+      "name": "소란",
+      "aliases": [
+        "SORAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "daybreak",
+      "name": "데이브레이크",
+      "aliases": [
+        "Daybreak"
+      ],
+      "genres": []
+    },
+    {
+      "id": "peppertones",
+      "name": "페퍼톤스",
+      "aliases": [
+        "PEPPERTONES"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jung-seung-hwan",
+      "name": "정승환",
+      "aliases": [
+        "Jung Seung Hwan"
+      ],
+      "genres": []
+    },
+    {
+      "id": "car-the-garden",
+      "name": "카더가든",
+      "aliases": [
+        "Car, the garden"
+      ],
+      "genres": []
+    },
+    {
+      "id": "touched",
+      "name": "터치드",
+      "aliases": [
+        "TOUCHED"
+      ],
+      "genres": []
+    },
+    {
+      "id": "n-flying",
+      "name": "엔플라잉",
+      "aliases": [
+        "N.Flying"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lucy",
+      "name": "루시",
+      "aliases": [
+        "LUCY"
+      ],
+      "genres": []
+    },
+    {
+      "id": "chanmin",
+      "name": "찬민",
+      "aliases": [
+        "CHANMIN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "its",
+      "name": "이츠",
+      "aliases": [
+        "IT'S"
+      ],
+      "genres": []
+    },
+    {
+      "id": "low",
+      "name": "이오욱(LOW)",
+      "aliases": [
+        "Lee Oh Wook",
+        "LOW"
+      ],
+      "genres": []
+    },
+    {
+      "id": "yeonjeong",
+      "name": "연정",
+      "aliases": [
+        "YEONJEONG"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kim-suyoung",
+      "name": "김수영",
+      "aliases": [
+        "Kim Suyoung"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ahn-yeeun",
+      "name": "안예은",
+      "aliases": [
+        "AHN YEEUN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ha-dong-qn",
+      "name": "하동균",
+      "aliases": [
+        "Ha Dong Qn"
+      ],
+      "genres": []
+    },
+    {
+      "id": "uinone",
+      "name": "유인원",
+      "aliases": [
+        "UINONE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ghost-bookstore",
+      "name": "유령서점",
+      "aliases": [
+        "Ghost Bookstore"
+      ],
+      "genres": []
+    },
+    {
+      "id": "decadent",
+      "name": "데카당",
+      "aliases": [
+        "DECADENT"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jkc",
+      "name": "잭킹콩",
+      "aliases": [
+        "JKC"
+      ],
+      "genres": []
+    },
+    {
+      "id": "87dance",
+      "name": "87dance",
+      "aliases": [
+        "팔칠댄스"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tuesday-beach-club",
+      "name": "Tuesday Beach Club",
+      "aliases": [
+        "튜즈데이 비치 클럽"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dasutt",
+      "name": "다섯",
+      "aliases": [
+        "DASUTT"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kachisan",
+      "name": "까치산",
+      "aliases": [
+        "KACHISAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dragon-pony",
+      "name": "드래곤포니",
+      "aliases": [
+        "Dragon Pony"
+      ],
+      "genres": []
+    },
+    {
+      "id": "owalloil",
+      "name": "오월오일",
+      "aliases": [
+        "OWALLOIL"
+      ],
+      "genres": []
+    },
+    {
+      "id": "so-soo-bin",
+      "name": "소수빈",
+      "aliases": [
+        "So Soo Bin"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ha-hyun-sang",
+      "name": "하현상",
+      "aliases": [
+        "HA HYUN SANG"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lucia",
+      "name": "심규선",
+      "aliases": [
+        "Lucia"
+      ],
+      "genres": []
+    },
+    {
+      "id": "roy-kim",
+      "name": "로이킴",
+      "aliases": [
+        "Roy Kim"
+      ],
+      "genres": []
+    },
+    {
+      "id": "chang-kiha",
+      "name": "장기하",
+      "aliases": [
+        "Chang Kiha"
+      ],
+      "genres": []
+    },
+    {
+      "id": "wonpil",
+      "name": "원필",
+      "aliases": [
+        "WONPIL"
+      ],
+      "genres": []
+    },
+    {
+      "id": "akmu",
+      "name": "악뮤",
+      "aliases": [
+        "AKMU"
+      ],
+      "genres": []
+    },
+    {
+      "id": "imzoo",
+      "name": "imzoo",
+      "aliases": [
+        "임지우"
+      ],
+      "genres": []
+    },
+    {
+      "id": "band-kirin",
+      "name": "BAND KIRIN",
+      "aliases": [
+        "밴드기린"
+      ],
+      "genres": []
+    },
+    {
+      "id": "g0nny",
+      "name": "거니",
+      "aliases": [
+        "g0nny"
+      ],
+      "genres": []
+    },
+    {
+      "id": "o3ohn",
+      "name": "오존",
+      "aliases": [
+        "O3ohn"
+      ],
+      "genres": []
+    },
+    {
+      "id": "92914",
+      "name": "92914",
+      "aliases": [
+        "구이구일사"
+      ],
+      "genres": []
+    },
+    {
+      "id": "aleph",
+      "name": "알레프",
+      "aliases": [
+        "ALEPH"
+      ],
+      "genres": []
+    },
+    {
+      "id": "okdal",
+      "name": "옥상달빛",
+      "aliases": [
+        "OKDAL"
+      ],
+      "genres": []
+    },
+    {
+      "id": "the-shepherd-bois",
+      "name": "양치기소년단",
+      "aliases": [
+        "The Shepherd Bois"
+      ],
+      "genres": []
+    },
+    {
+      "id": "oysters",
+      "name": "오이스터즈",
+      "aliases": [
+        "OYSTERS"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kik",
+      "name": "KIK",
+      "aliases": [
+        "킥"
+      ],
+      "genres": []
+    },
+    {
+      "id": "low-high-low",
+      "name": "LOW HIGH LOW",
+      "aliases": [
+        "로우하이로우"
+      ],
+      "genres": []
+    },
+    {
+      "id": "wah-wah-wah",
+      "name": "Wah Wah Wah",
+      "aliases": [
+        "와와와"
+      ],
+      "genres": []
+    },
+    {
+      "id": "snake-chicken-soup",
+      "name": "Snake Chicken Soup",
+      "aliases": [
+        "스네이크 치킨 수프"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kardi",
+      "name": "KARDI",
+      "aliases": [
+        "카디"
+      ],
+      "genres": []
+    }
+  ],
+  "performances": [
+    {
+      "id": "axmxp",
+      "artist": "axmxp",
+      "stage": "breeze",
+      "day": "2026-05-30",
+      "start": "12:00",
+      "end": "12:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "nerd-connection",
+      "artist": "nerd-connection",
+      "stage": "mint",
+      "day": "2026-05-30",
+      "start": "12:40",
+      "end": "13:25",
+      "state": "scheduled"
+    },
+    {
+      "id": "soran",
+      "artist": "soran",
+      "stage": "breeze",
+      "day": "2026-05-30",
+      "start": "13:30",
+      "end": "14:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "daybreak",
+      "artist": "daybreak",
+      "stage": "mint",
+      "day": "2026-05-30",
+      "start": "14:20",
+      "end": "15:05",
+      "state": "scheduled"
+    },
+    {
+      "id": "peppertones",
+      "artist": "peppertones",
+      "stage": "breeze",
+      "day": "2026-05-30",
+      "start": "15:10",
+      "end": "16:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "jung-seung-hwan",
+      "artist": "jung-seung-hwan",
+      "stage": "mint",
+      "day": "2026-05-30",
+      "start": "16:10",
+      "end": "17:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "car-the-garden",
+      "artist": "car-the-garden",
+      "stage": "breeze",
+      "day": "2026-05-30",
+      "start": "17:10",
+      "end": "18:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "touched",
+      "artist": "touched",
+      "stage": "mint",
+      "day": "2026-05-30",
+      "start": "18:10",
+      "end": "19:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "n-flying",
+      "artist": "n-flying",
+      "stage": "breeze",
+      "day": "2026-05-30",
+      "start": "19:10",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "lucy",
+      "artist": "lucy",
+      "stage": "mint",
+      "day": "2026-05-30",
+      "start": "20:10",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "chanmin",
+      "artist": "chanmin",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-30",
+      "start": "12:20",
+      "end": "12:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "its",
+      "artist": "its",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-30",
+      "start": "13:20",
+      "end": "14:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "low",
+      "artist": "low",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-30",
+      "start": "14:30",
+      "end": "15:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "yeonjeong",
+      "artist": "yeonjeong",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-30",
+      "start": "15:40",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "kim-suyoung",
+      "artist": "kim-suyoung",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-30",
+      "start": "16:50",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "ahn-yeeun",
+      "artist": "ahn-yeeun",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-30",
+      "start": "18:10",
+      "end": "19:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "ha-dong-qn",
+      "artist": "ha-dong-qn",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-30",
+      "start": "19:40",
+      "end": "20:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "uinone",
+      "artist": "uinone",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-30",
+      "start": "11:50",
+      "end": "12:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "ghost-bookstore",
+      "artist": "ghost-bookstore",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-30",
+      "start": "12:50",
+      "end": "13:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "decadent",
+      "artist": "decadent",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-30",
+      "start": "14:00",
+      "end": "14:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "jkc",
+      "artist": "jkc",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-30",
+      "start": "15:10",
+      "end": "15:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "87dance",
+      "artist": "87dance",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-30",
+      "start": "16:20",
+      "end": "17:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "tuesday-beach-club",
+      "artist": "tuesday-beach-club",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-30",
+      "start": "17:30",
+      "end": "18:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "dasutt",
+      "artist": "dasutt",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-30",
+      "start": "19:00",
+      "end": "19:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "kachisan",
+      "artist": "kachisan",
+      "stage": "mint",
+      "day": "2026-05-31",
+      "start": "12:00",
+      "end": "12:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "dragon-pony",
+      "artist": "dragon-pony",
+      "stage": "breeze",
+      "day": "2026-05-31",
+      "start": "12:40",
+      "end": "13:25",
+      "state": "scheduled"
+    },
+    {
+      "id": "owalloil",
+      "artist": "owalloil",
+      "stage": "mint",
+      "day": "2026-05-31",
+      "start": "13:30",
+      "end": "14:15",
+      "state": "scheduled"
+    },
+    {
+      "id": "so-soo-bin",
+      "artist": "so-soo-bin",
+      "stage": "breeze",
+      "day": "2026-05-31",
+      "start": "14:20",
+      "end": "15:05",
+      "state": "scheduled"
+    },
+    {
+      "id": "ha-hyun-sang",
+      "artist": "ha-hyun-sang",
+      "stage": "mint",
+      "day": "2026-05-31",
+      "start": "15:10",
+      "end": "16:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "lucia",
+      "artist": "lucia",
+      "stage": "breeze",
+      "day": "2026-05-31",
+      "start": "16:10",
+      "end": "17:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "roy-kim",
+      "artist": "roy-kim",
+      "stage": "mint",
+      "day": "2026-05-31",
+      "start": "17:10",
+      "end": "18:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "chang-kiha",
+      "artist": "chang-kiha",
+      "stage": "breeze",
+      "day": "2026-05-31",
+      "start": "18:10",
+      "end": "19:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "wonpil",
+      "artist": "wonpil",
+      "stage": "mint",
+      "day": "2026-05-31",
+      "start": "19:10",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "akmu",
+      "artist": "akmu",
+      "stage": "breeze",
+      "day": "2026-05-31",
+      "start": "20:10",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "imzoo",
+      "artist": "imzoo",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-31",
+      "start": "12:20",
+      "end": "12:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "band-kirin",
+      "artist": "band-kirin",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-31",
+      "start": "13:20",
+      "end": "14:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "g0nny",
+      "artist": "g0nny",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-31",
+      "start": "14:30",
+      "end": "15:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "o3ohn",
+      "artist": "o3ohn",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-31",
+      "start": "15:40",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "92914",
+      "artist": "92914",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-31",
+      "start": "16:50",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "aleph",
+      "artist": "aleph",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-31",
+      "start": "18:10",
+      "end": "19:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "okdal",
+      "artist": "okdal",
+      "stage": "loving-forest-garden",
+      "day": "2026-05-31",
+      "start": "19:40",
+      "end": "20:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "the-shepherd-bois",
+      "artist": "the-shepherd-bois",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-31",
+      "start": "11:50",
+      "end": "12:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "oysters",
+      "artist": "oysters",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-31",
+      "start": "12:50",
+      "end": "13:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "kik",
+      "artist": "kik",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-31",
+      "start": "14:00",
+      "end": "14:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "low-high-low",
+      "artist": "low-high-low",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-31",
+      "start": "15:10",
+      "end": "15:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "wah-wah-wah",
+      "artist": "wah-wah-wah",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-31",
+      "start": "16:20",
+      "end": "17:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "snake-chicken-soup",
+      "artist": "snake-chicken-soup",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-31",
+      "start": "17:30",
+      "end": "18:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "kardi",
+      "artist": "kardi",
+      "stage": "flood-in-the-cave",
+      "day": "2026-05-31",
+      "start": "19:00",
+      "end": "19:50",
+      "state": "scheduled"
+    }
+  ],
+  "notes": "Mint Stage와 Breeze Stage는 문화마당에서 번갈아 공연하는 두 무대로, 타임테이블에서 한 칸을 나눠 씀. 어느 쪽이 Mint인지는 최종 라인업 공지의 무대별 명단과 맞춰 정함. Loving Forest Garden=T2 야외 무대, Flood in the Cave=T2 실내 공연장. 끝 시각이 적히지 않은 칸(시작 시각만 있음)은 end를 null로 둠: 5/30 N.Flying(19:10), LUCY(20:10), 하동균(19:40), 다섯(19:00) / 5/31 원필(19:10), AKMU(20:10), 옥상달빛(19:40), KARDI(19:00). 5/30 첫 칸 AxMxP 위에 '개회사'라는 작은 띠가 붙어 있음. 5/31 까치산 위에도 같은 띠가 있음. 민트문화체육센터(T2 인근)의 이벤트와 상시 프로그램은 공연이 아니라서 넣지 않음. 5/31 타임테이블 파일 이름에 'edit'가 있어 수정본으로 보이며, 공지에 올라온 그 파일을 씀. 포스터는 최종 라인업 포스터(2250x2812). 라인업 없는 세로 포스터는 찾지 못했고, 개최 발표 이미지는 가로형(https://mintpaper.s3.ap-northeast-2.amazonaws.com/BML_2026_2661d1c2ad.jpg).\n끝 시각이 발표되지 않아 정한 공연: 2026-05-30 엔플라잉 19:10~20:00 (그 무대 가장 긴 공연 길이); 2026-05-30 루시 20:10~21:00 (그 무대 가장 긴 공연 길이); 2026-05-30 하동균 19:40~20:30 (그 무대 가장 긴 공연 길이); 2026-05-30 다섯 19:00~19:50 (그 무대 가장 긴 공연 길이); 2026-05-31 원필 19:10~20:00 (그 무대 가장 긴 공연 길이); 2026-05-31 악뮤 20:10~21:00 (그 무대 가장 긴 공연 길이); 2026-05-31 옥상달빛 19:40~20:30 (그 무대 가장 긴 공연 길이); 2026-05-31 KARDI 19:00~19:50 (그 무대 가장 긴 공연 길이)"
 }

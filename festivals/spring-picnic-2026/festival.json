@@ -6,110 +6,1104 @@
   "dayCount": 3,
   "venue": "올림픽공원",
   "venueLocation": {
-    "latitude": 37.5207,
-    "longitude": 127.1215,
-    "radiusMeters": 1500
+    "latitude": 37.5193,
+    "longitude": 127.1217,
+    "radiusMeters": 900
   },
-  "colorHex": "#F4A261",
+  "colorHex": "#A8A898",
   "status": "scheduled",
   "timetablePublished": true,
-  "tickets": [],
-  "poster": null,
+  "tickets": [
+    {
+      "seller": "멜론티켓",
+      "url": "https://ticket.melon.com/performance/index.htm?prodId=212811"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": null,
+    "backgroundHex": "#A8A898"
+  },
   "siteMap": {
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
-  "stages": [
+  "sources": [
     {
-      "id": "grass",
-      "location": {
-        "latitude": 37.5195,
-        "longitude": 127.117
-      },
-      "name": "메이 포레스트"
+      "label": "공식 홈페이지 SJF26 TIMETABLE",
+      "url": "https://www.seouljazz.co.kr/timetable-26"
     },
     {
-      "id": "tree",
-      "location": {
-        "latitude": 37.5225,
-        "longitude": 127.126
-      },
-      "name": "스프링 가든"
+      "label": "타임테이블 5/22 이미지",
+      "url": "https://cdn.imweb.me/thumbnail/20260608/4ca770296f99e.png"
+    },
+    {
+      "label": "타임테이블 5/23 이미지",
+      "url": "https://cdn.imweb.me/thumbnail/20260608/a0607eb10c45e.png"
+    },
+    {
+      "label": "타임테이블 5/24 이미지",
+      "url": "https://cdn.imweb.me/thumbnail/20260608/c9913345a5907.png"
+    },
+    {
+      "label": "공식 공지: 최종 라인업 (2026-05-12)",
+      "url": "https://www.seouljazz.co.kr/notice/?bmode=view&idx=172922002&t=board"
+    },
+    {
+      "label": "공식 공지: 라인업 변경 안내 (2026-05-12)",
+      "url": "https://www.seouljazz.co.kr/notice/?bmode=view&idx=172921992&t=board"
+    }
+  ],
+  "stages": [
+    {
+      "id": "may-forest",
+      "name": "May Forest"
+    },
+    {
+      "id": "sparkling-dome",
+      "name": "Sparkling Dome"
+    },
+    {
+      "id": "pink-avenue",
+      "name": "Pink Avenue"
+    },
+    {
+      "id": "spring-garden",
+      "name": "Spring Garden"
     }
   ],
   "artists": [
     {
-      "aliases": [],
+      "id": "buena-vista-orchestra",
+      "name": "부에나 비스타 오케스트라",
+      "aliases": [
+        "Buena Vista Orchestra"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jenevieve",
+      "name": "제네비브",
+      "aliases": [
+        "Jenevieve"
+      ],
+      "genres": []
+    },
+    {
+      "id": "leisure",
+      "name": "레저",
+      "aliases": [
+        "LEISURE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "trombone-shorty-orleans-avenue",
+      "name": "트롬본 쇼티 & 올리언스 애비뉴",
+      "aliases": [
+        "Trombone Shorty & Orleans Avenue"
+      ],
+      "genres": []
+    },
+    {
+      "id": "arturo-sandoval",
+      "name": "아투로 산도발",
+      "aliases": [
+        "Arturo Sandoval"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tabber",
+      "name": "태버",
+      "aliases": [
+        "Tabber"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kawasaki-takaya",
+      "name": "카와사키 타카야",
+      "aliases": [
+        "Kawasaki Takaya"
+      ],
+      "genres": []
+    },
+    {
+      "id": "cnblue",
+      "name": "씨엔블루",
+      "aliases": [
+        "CNBLUE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dxs",
+      "name": "DxS 도겸X승관 (세븐틴)",
+      "aliases": [
+        "D×S",
+        "도겸승관"
+      ],
+      "genres": []
+    },
+    {
+      "id": "janelle-monae",
+      "name": "자넬 모네",
+      "aliases": [
+        "Janelle Monáe"
+      ],
+      "genres": []
+    },
+    {
+      "id": "don-west",
+      "name": "돈 웨스트",
+      "aliases": [
+        "Don West"
+      ],
+      "genres": []
+    },
+    {
+      "id": "the-poles",
+      "name": "더 폴스",
+      "aliases": [
+        "The Poles"
+      ],
+      "genres": []
+    },
+    {
+      "id": "emily-king",
+      "name": "에밀리 킹",
+      "aliases": [
+        "Emily King"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jang-beom-june",
+      "name": "장범준",
+      "aliases": [
+        "Jang Beom June"
+      ],
+      "genres": []
+    },
+    {
+      "id": "mamas-gun",
+      "name": "마마스 건",
+      "aliases": [
+        "Mamas Gun"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jeebanoff",
+      "name": "지바노프",
+      "aliases": [
+        "jeebanoff"
+      ],
+      "genres": []
+    },
+    {
+      "id": "stellatatouille",
+      "name": "스텔라따뚜이",
+      "aliases": [
+        "Stellatatouille"
+      ],
+      "genres": []
+    },
+    {
+      "id": "galdive",
+      "name": "갈다이브",
+      "aliases": [
+        "Galdive"
+      ],
+      "genres": []
+    },
+    {
+      "id": "joe-armon-jones",
+      "name": "조 아몬-존스",
+      "aliases": [
+        "Joe Armon-Jones"
+      ],
+      "genres": []
+    },
+    {
+      "id": "original-love-cadejo",
+      "name": "오리지널 러브 & 까데호",
+      "aliases": [
+        "Original Love & Cadejo"
+      ],
+      "genres": []
+    },
+    {
+      "id": "latin-kitchen-luna",
+      "name": "라틴 키친 루나 with 일레인",
+      "aliases": [
+        "Latin Kitchen Luna"
+      ],
+      "genres": []
+    },
+    {
+      "id": "alfa-mist",
+      "name": "알파 미스트",
+      "aliases": [
+        "Alfa Mist"
+      ],
+      "genres": []
+    },
+    {
+      "id": "yerin-baek",
+      "name": "백예린",
+      "aliases": [
+        "Yerin Baek"
+      ],
+      "genres": []
+    },
+    {
+      "id": "cory-henry-funk-apostles",
+      "name": "코리 헨리 & 더 펑크 어파슬스",
+      "aliases": [
+        "Cory Henry & the Funk Apostles"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jon-batiste",
+      "name": "존 바티스트",
+      "aliases": [
+        "Jon Batiste Live",
+        "Jon Batiste"
+      ],
+      "genres": []
+    },
+    {
+      "id": "park-chanyoung",
+      "name": "박찬영",
+      "aliases": [
+        "Park Chanyoung"
+      ],
+      "genres": []
+    },
+    {
+      "id": "taeyong-haechan",
+      "name": "태용, 해찬",
+      "aliases": [
+        "TAEYONG",
+        "HAECHAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "prep",
+      "name": "프렙",
+      "aliases": [
+        "PREP"
+      ],
+      "genres": []
+    },
+    {
+      "id": "epik-high",
+      "name": "에픽하이",
+      "aliases": [
+        "Epik High"
+      ],
+      "genres": []
+    },
+    {
+      "id": "fkj",
+      "name": "FKJ",
+      "aliases": [
+        "프렌치 키위 주스",
+        "French Kiwi Juice"
+      ],
+      "genres": []
+    },
+    {
+      "id": "stella-jang",
+      "name": "스텔라장",
+      "aliases": [
+        "Stella Jang"
+      ],
+      "genres": []
+    },
+    {
+      "id": "stacey-ryan",
+      "name": "스테이시 라이언",
+      "aliases": [
+        "Stacey Ryan"
+      ],
+      "genres": []
+    },
+    {
+      "id": "anson-seabra",
+      "name": "앤슨 세아브라",
+      "aliases": [
+        "Anson Seabra"
+      ],
+      "genres": []
+    },
+    {
+      "id": "peder-elias",
+      "name": "페더 엘리아스",
+      "aliases": [
+        "Peder Elias"
+      ],
+      "genres": []
+    },
+    {
+      "id": "choi-yu-ree",
+      "name": "최유리",
+      "aliases": [
+        "Choi Yu Ree"
+      ],
+      "genres": []
+    },
+    {
+      "id": "mihyang-moon",
+      "name": "문미향",
+      "aliases": [
+        "MIHYANG MOON"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sm-jazz-trio",
+      "name": "SM 재즈 트리오",
+      "aliases": [
+        "SM Jazz Trio"
+      ],
+      "genres": []
+    },
+    {
+      "id": "enji",
+      "name": "엔지",
+      "aliases": [
+        "Enji"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jin-ah-lee-jazz-quartet",
+      "name": "이진아",
+      "aliases": [
+        "Jin Ah Lee Jazz Quartet"
+      ],
       "genres": [
         "재즈",
         "팝"
-      ],
-      "id": "sp-cherry",
-      "name": "선우정아"
+      ]
     },
     {
-      "aliases": [],
-      "genres": [
-        "재즈",
-        "팝"
+      "id": "summer-salt",
+      "name": "서머 솔트",
+      "aliases": [
+        "Summer Salt"
       ],
-      "id": "sp-kite",
-      "name": "이진아"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [
-        "팝"
+      "id": "seokcheol-yun-artifaction",
+      "name": "윤석철 Artifaction",
+      "aliases": [
+        "Seokcheol Yun Artifaction"
       ],
-      "id": "sp-lemon",
-      "name": "적재"
+      "genres": []
     },
     {
-      "aliases": [],
+      "id": "cimafunk",
+      "name": "시마펑크",
+      "aliases": [
+        "Cimafunk"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ella-mai",
+      "name": "엘라 마이",
+      "aliases": [
+        "Ella Mai"
+      ],
+      "genres": []
+    },
+    {
+      "id": "medeski-martin-wood",
+      "name": "메데스키 마틴 앤 우드",
+      "aliases": [
+        "Medeski Martin & Wood"
+      ],
+      "genres": []
+    },
+    {
+      "id": "herbie-hancock",
+      "name": "허비 행콕",
+      "aliases": [
+        "Herbie Hancock"
+      ],
+      "genres": []
+    },
+    {
+      "id": "mulasaki-ima",
+      "name": "무라사키 이마",
+      "aliases": [
+        "Mulasaki Ima"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hanroro",
+      "name": "한로로",
+      "aliases": [
+        "HANRORO"
+      ],
+      "genres": []
+    },
+    {
+      "id": "wave-to-earth",
+      "name": "웨이브투어스",
+      "aliases": [
+        "wave to earth"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hyukoh",
+      "name": "혁오",
+      "aliases": [
+        "HYUKOH"
+      ],
+      "genres": []
+    },
+    {
+      "id": "of-monsters-and-men",
+      "name": "오브 몬스터즈 앤 맨",
+      "aliases": [
+        "Of Monsters and Men"
+      ],
+      "genres": []
+    },
+    {
+      "id": "youra",
+      "name": "유라",
+      "aliases": [
+        "youra"
+      ],
+      "genres": []
+    },
+    {
+      "id": "thee-sacred-souls",
+      "name": "디 새크리드 소울즈",
+      "aliases": [
+        "Thee Sacred Souls"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jukjae",
+      "name": "적재",
+      "aliases": [
+        "JUKJAE"
+      ],
       "genres": [
         "팝"
+      ]
+    },
+    {
+      "id": "free-nationals",
+      "name": "프리 내셔널스",
+      "aliases": [
+        "Free Nationals"
       ],
-      "id": "sp-bubble",
-      "name": "10CM"
+      "genres": []
+    },
+    {
+      "id": "silica-gel",
+      "name": "실리카겔",
+      "aliases": [
+        "Silica Gel"
+      ],
+      "genres": []
+    },
+    {
+      "id": "milena",
+      "name": "밀레나",
+      "aliases": [
+        "Milena"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tomonari-sora",
+      "name": "토모나리 소라",
+      "aliases": [
+        "Tomonari Sora"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sangji-koh",
+      "name": "고상지",
+      "aliases": [
+        "Sangji Koh"
+      ],
+      "genres": []
+    },
+    {
+      "id": "aron",
+      "name": "애런!",
+      "aliases": [
+        "aron!"
+      ],
+      "genres": []
+    },
+    {
+      "id": "danny-koo",
+      "name": "대니 구",
+      "aliases": [
+        "Danny Koo"
+      ],
+      "genres": []
     }
   ],
   "performances": [
     {
-      "id": "sp-cherry",
-      "artist": "sp-cherry",
-      "stage": "grass",
-      "day": "2026-05-23",
-      "start": "13:00",
-      "end": "13:50",
+      "id": "buena-vista-orchestra",
+      "artist": "buena-vista-orchestra",
+      "stage": "may-forest",
+      "day": "2026-05-22",
+      "start": "12:00",
+      "end": "13:10",
       "state": "scheduled"
     },
     {
-      "id": "sp-kite",
-      "artist": "sp-kite",
-      "stage": "tree",
-      "day": "2026-05-23",
+      "id": "jenevieve",
+      "artist": "jenevieve",
+      "stage": "may-forest",
+      "day": "2026-05-22",
+      "start": "14:00",
+      "end": "15:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "leisure",
+      "artist": "leisure",
+      "stage": "may-forest",
+      "day": "2026-05-22",
+      "start": "15:50",
+      "end": "17:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "trombone-shorty-orleans-avenue",
+      "artist": "trombone-shorty-orleans-avenue",
+      "stage": "may-forest",
+      "day": "2026-05-22",
+      "start": "17:55",
+      "end": "19:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "arturo-sandoval",
+      "artist": "arturo-sandoval",
+      "stage": "may-forest",
+      "day": "2026-05-22",
+      "start": "20:00",
+      "end": "21:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "tabber",
+      "artist": "tabber",
+      "stage": "sparkling-dome",
+      "day": "2026-05-22",
+      "start": "13:10",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "kawasaki-takaya",
+      "artist": "kawasaki-takaya",
+      "stage": "sparkling-dome",
+      "day": "2026-05-22",
       "start": "15:00",
-      "end": "15:50",
+      "end": "16:00",
       "state": "scheduled"
     },
     {
-      "id": "sp-lemon",
-      "artist": "sp-lemon",
-      "stage": "grass",
-      "day": "2026-05-24",
-      "start": "16:00",
+      "id": "cnblue",
+      "artist": "cnblue",
+      "stage": "sparkling-dome",
+      "day": "2026-05-22",
+      "start": "16:50",
+      "end": "18:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "dxs",
+      "artist": "dxs",
+      "stage": "sparkling-dome",
+      "day": "2026-05-22",
+      "start": "19:00",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "janelle-monae",
+      "artist": "janelle-monae",
+      "stage": "sparkling-dome",
+      "day": "2026-05-22",
+      "start": "21:00",
+      "end": "22:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "don-west",
+      "artist": "don-west",
+      "stage": "pink-avenue",
+      "day": "2026-05-22",
+      "start": "12:30",
+      "end": "13:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "the-poles",
+      "artist": "the-poles",
+      "stage": "pink-avenue",
+      "day": "2026-05-22",
+      "start": "14:20",
+      "end": "15:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "emily-king",
+      "artist": "emily-king",
+      "stage": "pink-avenue",
+      "day": "2026-05-22",
+      "start": "16:20",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "jang-beom-june",
+      "artist": "jang-beom-june",
+      "stage": "pink-avenue",
+      "day": "2026-05-22",
+      "start": "18:20",
+      "end": "19:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "mamas-gun",
+      "artist": "mamas-gun",
+      "stage": "pink-avenue",
+      "day": "2026-05-22",
+      "start": "20:20",
+      "end": "21:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "jeebanoff",
+      "artist": "jeebanoff",
+      "stage": "spring-garden",
+      "day": "2026-05-22",
+      "start": "12:00",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "stellatatouille",
+      "artist": "stellatatouille",
+      "stage": "spring-garden",
+      "day": "2026-05-22",
+      "start": "13:40",
+      "end": "14:40",
+      "state": "changed"
+    },
+    {
+      "id": "galdive",
+      "artist": "galdive",
+      "stage": "spring-garden",
+      "day": "2026-05-22",
+      "start": "15:20",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "joe-armon-jones",
+      "artist": "joe-armon-jones",
+      "stage": "spring-garden",
+      "day": "2026-05-22",
+      "start": "17:00",
+      "end": "18:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "original-love-cadejo",
+      "artist": "original-love-cadejo",
+      "stage": "spring-garden",
+      "day": "2026-05-22",
+      "start": "19:00",
+      "end": "20:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "latin-kitchen-luna",
+      "artist": "latin-kitchen-luna",
+      "stage": "may-forest",
+      "day": "2026-05-23",
+      "start": "12:00",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "alfa-mist",
+      "artist": "alfa-mist",
+      "stage": "may-forest",
+      "day": "2026-05-23",
+      "start": "13:40",
+      "end": "14:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "yerin-baek",
+      "artist": "yerin-baek",
+      "stage": "may-forest",
+      "day": "2026-05-23",
+      "start": "15:40",
+      "end": "17:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "cory-henry-funk-apostles",
+      "artist": "cory-henry-funk-apostles",
+      "stage": "may-forest",
+      "day": "2026-05-23",
+      "start": "17:50",
+      "end": "19:05",
+      "state": "scheduled"
+    },
+    {
+      "id": "jon-batiste",
+      "artist": "jon-batiste",
+      "stage": "may-forest",
+      "day": "2026-05-23",
+      "start": "20:00",
+      "end": "21:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "park-chanyoung",
+      "artist": "park-chanyoung",
+      "stage": "sparkling-dome",
+      "day": "2026-05-23",
+      "start": "13:10",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "taeyong-haechan",
+      "artist": "taeyong-haechan",
+      "stage": "sparkling-dome",
+      "day": "2026-05-23",
+      "start": "15:10",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "prep",
+      "artist": "prep",
+      "stage": "sparkling-dome",
+      "day": "2026-05-23",
+      "start": "16:50",
+      "end": "18:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "epik-high",
+      "artist": "epik-high",
+      "stage": "sparkling-dome",
+      "day": "2026-05-23",
+      "start": "18:55",
+      "end": "20:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "fkj",
+      "artist": "fkj",
+      "stage": "sparkling-dome",
+      "day": "2026-05-23",
+      "start": "20:50",
+      "end": "22:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "stella-jang",
+      "artist": "stella-jang",
+      "stage": "pink-avenue",
+      "day": "2026-05-23",
+      "start": "12:30",
+      "end": "13:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "stacey-ryan",
+      "artist": "stacey-ryan",
+      "stage": "pink-avenue",
+      "day": "2026-05-23",
+      "start": "14:10",
+      "end": "15:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "anson-seabra",
+      "artist": "anson-seabra",
+      "stage": "pink-avenue",
+      "day": "2026-05-23",
+      "start": "15:50",
       "end": "16:50",
       "state": "scheduled"
     },
     {
-      "id": "sp-bubble",
-      "artist": "sp-bubble",
-      "stage": "tree",
+      "id": "peder-elias",
+      "artist": "peder-elias",
+      "stage": "pink-avenue",
+      "day": "2026-05-23",
+      "start": "17:40",
+      "end": "18:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "choi-yu-ree",
+      "artist": "choi-yu-ree",
+      "stage": "pink-avenue",
+      "day": "2026-05-23",
+      "start": "19:35",
+      "end": "20:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "mihyang-moon",
+      "artist": "mihyang-moon",
+      "stage": "spring-garden",
+      "day": "2026-05-23",
+      "start": "12:00",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "sm-jazz-trio",
+      "artist": "sm-jazz-trio",
+      "stage": "spring-garden",
+      "day": "2026-05-23",
+      "start": "13:40",
+      "end": "14:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "enji",
+      "artist": "enji",
+      "stage": "spring-garden",
+      "day": "2026-05-23",
+      "start": "15:20",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "sp-kite",
+      "artist": "jin-ah-lee-jazz-quartet",
+      "stage": "spring-garden",
+      "day": "2026-05-23",
+      "start": "17:00",
+      "end": "18:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "summer-salt",
+      "artist": "summer-salt",
+      "stage": "spring-garden",
+      "day": "2026-05-23",
+      "start": "18:50",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "seokcheol-yun-artifaction",
+      "artist": "seokcheol-yun-artifaction",
+      "stage": "may-forest",
       "day": "2026-05-24",
-      "start": "18:00",
-      "end": "19:00",
+      "start": "12:00",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "cimafunk",
+      "artist": "cimafunk",
+      "stage": "may-forest",
+      "day": "2026-05-24",
+      "start": "13:50",
+      "end": "15:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "ella-mai",
+      "artist": "ella-mai",
+      "stage": "may-forest",
+      "day": "2026-05-24",
+      "start": "15:50",
+      "end": "17:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "medeski-martin-wood",
+      "artist": "medeski-martin-wood",
+      "stage": "may-forest",
+      "day": "2026-05-24",
+      "start": "17:50",
+      "end": "19:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "herbie-hancock",
+      "artist": "herbie-hancock",
+      "stage": "may-forest",
+      "day": "2026-05-24",
+      "start": "20:00",
+      "end": "21:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "mulasaki-ima",
+      "artist": "mulasaki-ima",
+      "stage": "sparkling-dome",
+      "day": "2026-05-24",
+      "start": "13:00",
+      "end": "14:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "hanroro",
+      "artist": "hanroro",
+      "stage": "sparkling-dome",
+      "day": "2026-05-24",
+      "start": "14:50",
+      "end": "16:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "wave-to-earth",
+      "artist": "wave-to-earth",
+      "stage": "sparkling-dome",
+      "day": "2026-05-24",
+      "start": "16:50",
+      "end": "17:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "hyukoh",
+      "artist": "hyukoh",
+      "stage": "sparkling-dome",
+      "day": "2026-05-24",
+      "start": "18:50",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "of-monsters-and-men",
+      "artist": "of-monsters-and-men",
+      "stage": "sparkling-dome",
+      "day": "2026-05-24",
+      "start": "20:50",
+      "end": "22:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "youra",
+      "artist": "youra",
+      "stage": "pink-avenue",
+      "day": "2026-05-24",
+      "start": "12:30",
+      "end": "13:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "thee-sacred-souls",
+      "artist": "thee-sacred-souls",
+      "stage": "pink-avenue",
+      "day": "2026-05-24",
+      "start": "14:30",
+      "end": "15:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "sp-lemon",
+      "artist": "jukjae",
+      "stage": "pink-avenue",
+      "day": "2026-05-24",
+      "start": "16:20",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "free-nationals",
+      "artist": "free-nationals",
+      "stage": "pink-avenue",
+      "day": "2026-05-24",
+      "start": "18:20",
+      "end": "19:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "silica-gel",
+      "artist": "silica-gel",
+      "stage": "pink-avenue",
+      "day": "2026-05-24",
+      "start": "20:00",
+      "end": "21:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "milena",
+      "artist": "milena",
+      "stage": "spring-garden",
+      "day": "2026-05-24",
+      "start": "12:00",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "tomonari-sora",
+      "artist": "tomonari-sora",
+      "stage": "spring-garden",
+      "day": "2026-05-24",
+      "start": "13:40",
+      "end": "14:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "sangji-koh",
+      "artist": "sangji-koh",
+      "stage": "spring-garden",
+      "day": "2026-05-24",
+      "start": "15:20",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "aron",
+      "artist": "aron",
+      "stage": "spring-garden",
+      "day": "2026-05-24",
+      "start": "17:00",
+      "end": "18:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "danny-koo",
+      "artist": "danny-koo",
+      "stage": "spring-garden",
+      "day": "2026-05-24",
+      "start": "18:50",
+      "end": "20:00",
       "state": "scheduled"
     }
-  ]
+  ],
+  "notes": "id는 요청대로 spring-picnic-2026을 그대로 썼지만 내용은 제18회 서울재즈페스티벌 2026(2026-05-22~24, 올림픽공원)임. 공식 타임테이블 이미지에는 시작, 끝 시각이 글자로 없고 10분 눈금 위 칸 위치와 공연 길이(분)만 있음. 시작 시각은 칸 윗변을 눈금에 맞춰 읽고(5분 단위), 끝 시각은 시작+표기된 길이로 계산함. 칸 아랫변 위치와도 모두 맞음. 5분 안팎 오차 가능. 5/22 Trombone Shorty & Orleans Avenue는 17:55 시작으로 읽힘(다른 칸과 달리 10분 단위가 아님). 스테이지 위치: May Forest=88잔디마당, Sparkling Dome=KSPO DOME, Pink Avenue=티켓링크 라이브 아레나, Spring Garden=88호수수변무대. SJF VILLAGE(KSPO DOME 2-1 게이트 앞)의 클래스, 토크, 아티스트 Meet & Greet는 공연이 아니라서 넣지 않음. 스텔라따뚜이는 S.A.R. 불참(2026-05-12 공지)으로 바뀐 공연이라 state를 changed로 둠. 5/24 윤석철 Artifaction은 'Guest. 율음'과 함께 공연. 5/22 DxS는 타임테이블 표기 'D×S 도겸승관 세븐틴'. 포스터는 공식 홈페이지 최종 라인업 공지에 올라온 이미지(1920x2400). 라인업 없는 메인 포스터는 찾지 못함. 바탕은 위쪽 회색, 아래쪽 분홍. 예매처 멜론티켓 주소는 공지의 단축 주소(lrl.kr/dFsF6)가 열어 준 상품 번호. 해외 예매(lrl.kr/fHk25)는 열어 보지 않음. 홈페이지 TICKETS 메뉴는 2026-12-16 기준 SJF27용으로 바뀌어 있음."
 }

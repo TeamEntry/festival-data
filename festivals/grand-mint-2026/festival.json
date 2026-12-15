@@ -6,13 +6,13 @@
   "dayCount": 2,
   "venue": "올림픽공원",
   "venueLocation": {
-    "latitude": 37.5207,
-    "longitude": 127.1215,
-    "radiusMeters": 1500
+    "latitude": 37.5193,
+    "longitude": 127.1217,
+    "radiusMeters": 900
   },
-  "colorHex": "#C9799F",
+  "colorHex": "#E8C8D8",
   "status": "scheduled",
-  "timetablePublished": false,
+  "timetablePublished": true,
   "tickets": [
     {
       "seller": "NOL 티켓",
@@ -20,345 +20,882 @@
     },
     {
       "seller": "YES24 티켓",
-      "url": "https://ticket.yes24.com"
+      "url": "https://ticket.yes24.com/Perf/59339"
+    },
+    {
+      "seller": "NAVER 예약",
+      "url": "https://booking.naver.com/booking/12/bizes/1702892/items/7888657?tab=details"
+    },
+    {
+      "seller": "티켓링크",
+      "url": "https://www.ticketlink.co.kr/product/64509"
     }
   ],
   "poster": {
     "file": "poster.jpg",
-    "lineupFile": "lineup.jpg",
-    "backgroundHex": "#DDBBD2"
+    "lineupFile": null,
+    "backgroundHex": "#E8C8D8"
   },
   "siteMap": {
     "file": "site-map.jpg",
     "year": 2026
   },
-  "sources": [],
-  "stages": [],
+  "sources": [
+    {
+      "label": "민트페이퍼 공지: 타임테이블, 페스티벌 맵, 안내 사항",
+      "url": "https://www.mintpaper.co.kr/festivals/172/notice/4806"
+    },
+    {
+      "label": "타임테이블 10/17 이미지",
+      "url": "https://mintpaper.s3.ap-northeast-2.amazonaws.com/GMF_2026_807fa1238c.jpg"
+    },
+    {
+      "label": "타임테이블 10/18 이미지",
+      "url": "https://mintpaper.s3.ap-northeast-2.amazonaws.com/GMF_2026_6ef6d0c3fe.jpg"
+    },
+    {
+      "label": "민트페이퍼 공지: 최종 라인업",
+      "url": "https://www.mintpaper.co.kr/festivals/172/notice/4802"
+    },
+    {
+      "label": "민트페이퍼 공지: 티켓(예매처)",
+      "url": "https://www.mintpaper.co.kr/festivals/172/notice/4769"
+    }
+  ],
+  "stages": [
+    {
+      "id": "mint-breeze",
+      "name": "Mint Breeze Stage"
+    },
+    {
+      "id": "club-midnight-sunset",
+      "name": "Club Midnight Sunset"
+    },
+    {
+      "id": "loving-forest-garden",
+      "name": "Loving Forest Garden"
+    }
+  ],
   "artists": [
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-1",
-      "name": "이소라"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-2",
-      "name": "이승윤"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-3",
-      "name": "장기하"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-4",
-      "name": "페퍼톤스"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-5",
-      "name": "홍이삭"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-6",
-      "name": "카더가든"
-    },
-    {
+      "id": "yeonjeong",
+      "name": "연정",
       "aliases": [
-        "TOUCHED"
+        "YEONJEONG"
       ],
-      "genres": [],
-      "id": "gmf-7",
-      "name": "터치드"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-8",
-      "name": "적재"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-9",
-      "name": "정준일"
-    },
-    {
+      "id": "hi-fi-unicorn",
+      "name": "하이파이유니콘",
       "aliases": [
-        "Lacuna"
+        "Hi-Fi Un!corn"
       ],
-      "genres": [],
-      "id": "gmf-10",
-      "name": "라쿠나"
+      "genres": []
     },
     {
-      "aliases": [
-        "Redoor"
-      ],
-      "genres": [],
-      "id": "gmf-11",
-      "name": "리도어"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-12",
-      "name": "바이 바이 배드맨"
-    },
-    {
-      "aliases": [
-        "OWALLOIL"
-      ],
-      "genres": [],
-      "id": "gmf-13",
-      "name": "오월오일"
-    },
-    {
+      "id": "jisokury-club",
+      "name": "지소쿠리클럽",
       "aliases": [
         "jisokuryClub"
       ],
-      "genres": [],
-      "id": "gmf-14",
-      "name": "지소쿠리클럽"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-15",
-      "name": "알레프"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-16",
-      "name": "유라"
-    },
-    {
+      "id": "jung-joonil",
+      "name": "정준일",
       "aliases": [
-        "SUMIN"
+        "Jung Joonil"
       ],
-      "genres": [],
-      "id": "gmf-17",
-      "name": "수민"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-18",
-      "name": "거니"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-19",
-      "name": "연정"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-20",
-      "name": "하이파이유니콘"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-21",
-      "name": "리브아워티어스"
-    },
-    {
+      "id": "jukjae",
+      "name": "적재",
       "aliases": [
-        "Confined White"
+        "JUKJAE"
       ],
-      "genres": [],
-      "id": "gmf-22",
-      "name": "컨파인드 화이트"
+      "genres": []
     },
     {
+      "id": "peppertones",
+      "name": "페퍼톤스",
+      "aliases": [
+        "PEPPERTONES"
+      ],
+      "genres": []
+    },
+    {
+      "id": "chang-kiha",
+      "name": "장기하",
+      "aliases": [
+        "Chang Kiha"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lee-sora",
+      "name": "이소라",
+      "aliases": [
+        "LEE SORA"
+      ],
+      "genres": []
+    },
+    {
+      "id": "futurepeerclub",
+      "name": "퓨처피어클럽",
       "aliases": [
         "FuturePeerClub"
       ],
-      "genres": [],
-      "id": "gmf-23",
-      "name": "퓨처피어클럽"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-24",
-      "name": "러브이즈사이클"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-25",
-      "name": "윤하"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-26",
-      "name": "십란(십센치X소란)"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-27",
-      "name": "이석원"
-    },
-    {
+      "id": "leaveourtears",
+      "name": "리브아워티어스",
       "aliases": [
-        "CNBLUE"
+        "Leaveourtears"
       ],
-      "genres": [],
-      "id": "gmf-28",
-      "name": "씨엔블루"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-29",
-      "name": "로이킴"
-    },
-    {
+      "id": "owalloil",
+      "name": "오월오일",
       "aliases": [
-        "THORNAPPLE"
+        "OWALLOIL"
       ],
-      "genres": [],
-      "id": "gmf-30",
-      "name": "쏜애플"
+      "genres": []
     },
     {
+      "id": "lacuna",
+      "name": "라쿠나",
       "aliases": [
-        "N.Flying"
+        "Lacuna"
       ],
-      "genres": [],
-      "id": "gmf-31",
-      "name": "엔플라잉"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-32",
-      "name": "정승환"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-33",
-      "name": "볼빨간사춘기"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-34",
-      "name": "선우정아"
-    },
-    {
+      "id": "car-the-garden",
+      "name": "카더가든",
       "aliases": [
-        "THE SOLUTIONS"
+        "Car, the garden"
       ],
-      "genres": [],
-      "id": "gmf-35",
-      "name": "솔루션스"
+      "genres": []
     },
     {
+      "id": "redoor",
+      "name": "리도어",
       "aliases": [
-        "ONEWE"
+        "Redoor"
       ],
-      "genres": [],
-      "id": "gmf-36",
-      "name": "원위"
+      "genres": []
     },
     {
+      "id": "touched",
+      "name": "터치드",
       "aliases": [
-        "Dragon Pony"
+        "TOUCHED"
       ],
-      "genres": [],
-      "id": "gmf-37",
-      "name": "드래곤포니"
+      "genres": []
     },
     {
+      "id": "lee-seung-yoon",
+      "name": "이승윤",
       "aliases": [
-        "Far East Asian Tigers"
+        "LEE SEUNG YOON"
       ],
-      "genres": [],
-      "id": "gmf-38",
-      "name": "극동아시아타이거즈"
+      "genres": []
     },
     {
+      "id": "confined-white",
+      "name": "컨파인드 화이트",
       "aliases": [
-        "KACHISAN"
+        "Confined White"
       ],
-      "genres": [],
-      "id": "gmf-39",
-      "name": "까치산"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-40",
-      "name": "신인류"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-41",
-      "name": "신지훈"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-42",
-      "name": "이오욱(LOW)"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-43",
-      "name": "닙아카이브"
-    },
-    {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-44",
-      "name": "로시"
-    },
-    {
+      "id": "love-is-cycle",
+      "name": "러브이즈사이클",
       "aliases": [
-        "Tokai"
+        "love is cycle"
       ],
-      "genres": [],
-      "id": "gmf-45",
-      "name": "토카이"
+      "genres": []
     },
     {
+      "id": "g0nny",
+      "name": "거니",
+      "aliases": [
+        "g0nny"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sumin",
+      "name": "수민",
+      "aliases": [
+        "SUMIN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "youra",
+      "name": "유라",
+      "aliases": [
+        "youra"
+      ],
+      "genres": []
+    },
+    {
+      "id": "aleph",
+      "name": "알레프",
+      "aliases": [
+        "ALEPH"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bye-bye-badman",
+      "name": "바이 바이 배드맨",
+      "aliases": [
+        "Bye Bye Badman"
+      ],
+      "genres": []
+    },
+    {
+      "id": "isaac-hong",
+      "name": "홍이삭",
+      "aliases": [
+        "ISAAC HONG"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sanbo",
+      "name": "산보",
       "aliases": [
         "Sanbo"
       ],
-      "genres": [],
-      "id": "gmf-46",
-      "name": "산보"
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-47",
-      "name": "구구"
+      "id": "shin-in-ryu",
+      "name": "신인류",
+      "aliases": [
+        "Shin In Ryu"
+      ],
+      "genres": []
     },
     {
-      "aliases": [],
-      "genres": [],
-      "id": "gmf-48",
-      "name": "과카몰리"
+      "id": "dragon-pony",
+      "name": "드래곤포니",
+      "aliases": [
+        "Dragon Pony"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bol4",
+      "name": "볼빨간사춘기",
+      "aliases": [
+        "BOL4"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jung-seung-hwan",
+      "name": "정승환",
+      "aliases": [
+        "Jung Seung Hwan"
+      ],
+      "genres": []
+    },
+    {
+      "id": "roy-kim",
+      "name": "로이킴",
+      "aliases": [
+        "Roy Kim"
+      ],
+      "genres": []
+    },
+    {
+      "id": "cnblue",
+      "name": "씨엔블루",
+      "aliases": [
+        "CNBLUE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "younha",
+      "name": "윤하",
+      "aliases": [
+        "YOUNHA"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kwacamolee",
+      "name": "과카몰리",
+      "aliases": [
+        "kwacamolee"
+      ],
+      "genres": []
+    },
+    {
+      "id": "low",
+      "name": "이오욱(LOW)",
+      "aliases": [
+        "Lee Oh Wook (LOW)",
+        "LOW"
+      ],
+      "genres": []
+    },
+    {
+      "id": "onewe",
+      "name": "원위",
+      "aliases": [
+        "ONEWE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "far-east-asian-tigers",
+      "name": "극동아시아타이거즈",
+      "aliases": [
+        "Far East Asian Tigers"
+      ],
+      "genres": []
+    },
+    {
+      "id": "the-solutions",
+      "name": "솔루션스",
+      "aliases": [
+        "THE SOLUTIONS"
+      ],
+      "genres": []
+    },
+    {
+      "id": "n-flying",
+      "name": "엔플라잉",
+      "aliases": [
+        "N.Flying"
+      ],
+      "genres": []
+    },
+    {
+      "id": "thornapple",
+      "name": "쏜애플",
+      "aliases": [
+        "THORNAPPLE"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sipran",
+      "name": "십란(십센치X소란)",
+      "aliases": [
+        "10CM x SORAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "gugu",
+      "name": "구구",
+      "aliases": [
+        "GuGu"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tokai",
+      "name": "토카이",
+      "aliases": [
+        "Tokai"
+      ],
+      "genres": []
+    },
+    {
+      "id": "rothy",
+      "name": "로시",
+      "aliases": [
+        "Rothy"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nib-archive",
+      "name": "닙아카이브",
+      "aliases": [
+        "nib.archive"
+      ],
+      "genres": []
+    },
+    {
+      "id": "shin-ji-hoon",
+      "name": "신지훈",
+      "aliases": [
+        "Shin Ji Hoon"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kachisan",
+      "name": "까치산",
+      "aliases": [
+        "KACHISAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sunwoojunga",
+      "name": "선우정아",
+      "aliases": [
+        "sunwoojunga"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lee-souk-won",
+      "name": "이석원",
+      "aliases": [
+        "LEE SOUK WON"
+      ],
+      "genres": []
     }
   ],
-  "performances": []
+  "performances": [
+    {
+      "id": "yeonjeong",
+      "artist": "yeonjeong",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "12:20",
+      "end": "13:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "hi-fi-unicorn",
+      "artist": "hi-fi-unicorn",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "13:20",
+      "end": "14:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "jisokury-club",
+      "artist": "jisokury-club",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "14:20",
+      "end": "15:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "jung-joonil",
+      "artist": "jung-joonil",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "15:30",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "jukjae",
+      "artist": "jukjae",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "16:40",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "peppertones",
+      "artist": "peppertones",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "17:50",
+      "end": "18:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "chang-kiha",
+      "artist": "chang-kiha",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "19:10",
+      "end": "20:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "lee-sora",
+      "artist": "lee-sora",
+      "stage": "mint-breeze",
+      "day": "2026-10-17",
+      "start": "20:40",
+      "end": "21:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "futurepeerclub",
+      "artist": "futurepeerclub",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "12:50",
+      "end": "13:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "leaveourtears",
+      "artist": "leaveourtears",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "13:40",
+      "end": "14:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "owalloil",
+      "artist": "owalloil",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "14:40",
+      "end": "15:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "lacuna",
+      "artist": "lacuna",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "15:50",
+      "end": "16:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "car-the-garden",
+      "artist": "car-the-garden",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "17:10",
+      "end": "18:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "redoor",
+      "artist": "redoor",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "18:30",
+      "end": "19:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "touched",
+      "artist": "touched",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "20:00",
+      "end": "21:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "lee-seung-yoon",
+      "artist": "lee-seung-yoon",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-17",
+      "start": "21:30",
+      "end": "22:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "confined-white",
+      "artist": "confined-white",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "12:40",
+      "end": "13:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "love-is-cycle",
+      "artist": "love-is-cycle",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "13:40",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "g0nny",
+      "artist": "g0nny",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "14:30",
+      "end": "15:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "sumin",
+      "artist": "sumin",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "15:30",
+      "end": "16:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "youra",
+      "artist": "youra",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "16:40",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "aleph",
+      "artist": "aleph",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "17:50",
+      "end": "18:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "bye-bye-badman",
+      "artist": "bye-bye-badman",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "19:00",
+      "end": "19:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "isaac-hong",
+      "artist": "isaac-hong",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-17",
+      "start": "20:20",
+      "end": "21:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "sanbo",
+      "artist": "sanbo",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "12:20",
+      "end": "12:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "shin-in-ryu",
+      "artist": "shin-in-ryu",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "13:10",
+      "end": "13:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "dragon-pony",
+      "artist": "dragon-pony",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "14:10",
+      "end": "15:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "bol4",
+      "artist": "bol4",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "15:20",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "jung-seung-hwan",
+      "artist": "jung-seung-hwan",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "16:30",
+      "end": "17:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "roy-kim",
+      "artist": "roy-kim",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "17:40",
+      "end": "18:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "cnblue",
+      "artist": "cnblue",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "19:00",
+      "end": "20:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "younha",
+      "artist": "younha",
+      "stage": "mint-breeze",
+      "day": "2026-10-18",
+      "start": "20:30",
+      "end": "21:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "kwacamolee",
+      "artist": "kwacamolee",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "12:40",
+      "end": "13:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "low",
+      "artist": "low",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "13:30",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "onewe",
+      "artist": "onewe",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "14:30",
+      "end": "15:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "far-east-asian-tigers",
+      "artist": "far-east-asian-tigers",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "15:40",
+      "end": "16:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "the-solutions",
+      "artist": "the-solutions",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "16:50",
+      "end": "17:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "n-flying",
+      "artist": "n-flying",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "18:00",
+      "end": "18:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "thornapple",
+      "artist": "thornapple",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "19:20",
+      "end": "20:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "sipran",
+      "artist": "sipran",
+      "stage": "club-midnight-sunset",
+      "day": "2026-10-18",
+      "start": "20:50",
+      "end": "21:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "gugu",
+      "artist": "gugu",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "12:40",
+      "end": "13:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "tokai",
+      "artist": "tokai",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "13:30",
+      "end": "14:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "rothy",
+      "artist": "rothy",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "14:30",
+      "end": "15:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "nib-archive",
+      "artist": "nib-archive",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "15:30",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "shin-ji-hoon",
+      "artist": "shin-ji-hoon",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "16:30",
+      "end": "17:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "kachisan",
+      "artist": "kachisan",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "17:40",
+      "end": "18:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "sunwoojunga",
+      "artist": "sunwoojunga",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "18:50",
+      "end": "19:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "lee-souk-won",
+      "artist": "lee-souk-won",
+      "stage": "loving-forest-garden",
+      "day": "2026-10-18",
+      "start": "20:20",
+      "end": "21:10",
+      "state": "scheduled"
+    }
+  ],
+  "notes": "스테이지 위치: Mint Breeze Stage=88잔디마당, Club Midnight Sunset=KSPO DOME, Loving Forest Garden=88호수수변무대. 날마다 각 스테이지 마지막 공연(이소라, 이승윤, 홍이삭 / 윤하, 십란, 이석원)은 타임테이블에 시작 시각만 있고('20:40 -' 형식) 끝 시각이 없어 end를 null로 둠. KSPO DOME 수영장 사이 'RADAR' 칸의 사인회, 토크, 공개방송, 풍선아트쇼는 공연이 아니라서 넣지 않음. 포스터는 최종 라인업 포스터(2250x2812)를 씀. 라인업 없는 세로 포스터는 찾지 못했고, 개최 발표 이미지는 가로형(https://mintpaper.s3.ap-northeast-2.amazonaws.com/GMF_2026_5cb5b8c0a8.jpg). bright #15, 원콩쿨 표시는 신인 프로그램 표시로 보이며 데이터에는 반영하지 않음.\n끝 시각이 발표되지 않아 정한 공연: 2026-10-17 이소라 20:40~21:40 (그 무대 가장 긴 공연 길이); 2026-10-17 이승윤 21:30~22:30 (그 무대 가장 긴 공연 길이); 2026-10-17 홍이삭 20:20~21:10 (그 무대 가장 긴 공연 길이); 2026-10-18 윤하 20:30~21:30 (그 무대 가장 긴 공연 길이); 2026-10-18 십란(십센치X소란) 20:50~21:50 (그 무대 가장 긴 공연 길이); 2026-10-18 이석원 20:20~21:10 (그 무대 가장 긴 공연 길이)"
 }

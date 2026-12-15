@@ -8,7 +8,7 @@
   "venueLocation": {
     "latitude": 37.7917,
     "longitude": 127.5251,
-    "radiusMeters": 1500
+    "radiusMeters": 900
   },
   "colorHex": "#3F8F6B",
   "status": "scheduled",
@@ -17,12 +17,34 @@
     {
       "seller": "KREAM",
       "url": "https://kream.co.kr/content/21536"
+    },
+    {
+      "seller": "LIKDO(해외)",
+      "url": "https://likdo.asia/event/3582/"
     }
   ],
   "poster": null,
   "siteMap": null,
-  "sources": [],
+  "sources": [
+    {
+      "label": "공식 홈페이지(2027.05.28~05.30 남이섬)",
+      "url": "https://www.the-airhouse.com/"
+    },
+    {
+      "label": "공식 홈페이지 라인업(COMING SOON)",
+      "url": "https://www.the-airhouse.com/lineup"
+    },
+    {
+      "label": "공식 인스타그램 2027 키 비주얼 게시물(2026-11-24)",
+      "url": "https://www.instagram.com/the_airhouse/p/DgHe_DPE7kO/"
+    },
+    {
+      "label": "KREAM 블라인드 티켓(금-일) 상세",
+      "url": "https://kream.co.kr/products/1202574"
+    }
+  ],
   "stages": [],
   "artists": [],
-  "performances": []
+  "performances": [],
+  "notes": "2027 개최 공지 있음: 공식 홈페이지, 인스타그램 소개글, KREAM 단독 블라인드 티켓(2026-12-01 11:00 판매 시작, 공연 기간 5/28(금) 13:00 ~ 5/30(일) 16:00, 장소 남이섬). 라인업은 COMING SOON. poster.imageURL은 KREAM 상품 이미지(1120x1120)로, 공식 키 비주얼에 'BLIND TICKET FRI 14:00 - SUN 16:00' 글자가 얹힌 티켓 그림임. 글자 없는 원본은 인스타그램 게시물에만 있고 인스타그램 이미지 주소는 기한이 있는 서명 주소라 넣지 않음. 앱에 있던 첫날 2027-05-28과 같음."
 }

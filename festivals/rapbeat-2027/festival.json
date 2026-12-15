@@ -1,0 +1,635 @@
+{
+  "id": "rapbeat-2027",
+  "name": "랩비트 2027",
+  "year": 2027,
+  "firstDay": "2027-04-09",
+  "dayCount": 3,
+  "venue": "문화비축기지",
+  "venueLocation": {
+    "latitude": 37.5713,
+    "longitude": 126.8939,
+    "radiusMeters": 400
+  },
+  "colorHex": "#E8352B",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26016256"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": null,
+    "backgroundHex": "#BFE2F4"
+  },
+  "siteMap": null,
+  "sources": [
+    {
+      "label": "공식 인스타그램 1차 라인업 게시물(2026-12-15, 장소 OIL TANK CULTURE PARK)",
+      "url": "https://www.instagram.com/rapbeatfestival/p/Dg9m3iQyfJT/"
+    },
+    {
+      "label": "NOL 티켓 블라인드 3일권 상세(포스터)",
+      "url": "https://nol.yanolja.com/ticket/products/26016256"
+    }
+  ],
+  "stages": [],
+  "artists": [
+    {
+      "id": "jay-park",
+      "name": "박재범",
+      "aliases": [
+        "Jay Park"
+      ],
+      "genres": []
+    },
+    {
+      "id": "sik-k",
+      "name": "식케이",
+      "aliases": [
+        "Sik-K"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lil-moshpit",
+      "name": "릴 모쉬핏",
+      "aliases": [
+        "Lil Moshpit"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ph-1",
+      "name": "pH-1",
+      "aliases": [
+        "PH-1"
+      ],
+      "genres": []
+    },
+    {
+      "id": "lilboi",
+      "name": "릴보이",
+      "aliases": [
+        "Lilboi"
+      ],
+      "genres": []
+    },
+    {
+      "id": "woodie-gochild",
+      "name": "우디고차일드",
+      "aliases": [
+        "Woodie Gochild"
+      ],
+      "genres": []
+    },
+    {
+      "id": "dynamic-duo",
+      "name": "다이나믹듀오",
+      "aliases": [
+        "Dynamicduo"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bewhy",
+      "name": "비와이",
+      "aliases": [
+        "BewhY"
+      ],
+      "genres": []
+    },
+    {
+      "id": "coogie",
+      "name": "쿠기",
+      "aliases": [
+        "Coogie"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ash-island",
+      "name": "애쉬 아일랜드",
+      "aliases": [
+        "Ash Island"
+      ],
+      "genres": []
+    },
+    {
+      "id": "beo",
+      "name": "비오",
+      "aliases": [
+        "BE'O"
+      ],
+      "genres": []
+    },
+    {
+      "id": "camo",
+      "name": "카모",
+      "aliases": [
+        "Camo"
+      ],
+      "genres": []
+    },
+    {
+      "id": "bobby",
+      "name": "바비",
+      "aliases": [
+        "Bobby"
+      ],
+      "genres": []
+    },
+    {
+      "id": "joohoney",
+      "name": "주헌",
+      "aliases": [
+        "Joohoney"
+      ],
+      "genres": []
+    },
+    {
+      "id": "royal-44",
+      "name": "ROYAL 44",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "dirty-play",
+      "name": "DIRTY PLAY",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "uneducated-kid",
+      "name": "UNEDUCATED KID",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "polodared",
+      "name": "POLODARED",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "fleeky-bang",
+      "name": "FLEEKY BANG",
+      "aliases": [
+        "플리키뱅"
+      ],
+      "genres": []
+    },
+    {
+      "id": "tray-b",
+      "name": "TRAY B",
+      "aliases": [
+        "트레이비"
+      ],
+      "genres": []
+    },
+    {
+      "id": "luci-gang",
+      "name": "LUCI GANG",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "hyoi",
+      "name": "HYOI",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "gemini",
+      "name": "GEMINI",
+      "aliases": [
+        "제미나이"
+      ],
+      "genres": []
+    },
+    {
+      "id": "since",
+      "name": "SINCE",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "unofficialboyy",
+      "name": "UNOFFICIALBOYY",
+      "aliases": [
+        "언오피셜보이"
+      ],
+      "genres": []
+    },
+    {
+      "id": "osiggy",
+      "name": "OSIGGY",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "d-ark",
+      "name": "D.ARK",
+      "aliases": [
+        "디아크"
+      ],
+      "genres": []
+    },
+    {
+      "id": "haon",
+      "name": "HAON",
+      "aliases": [
+        "하온"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jmin",
+      "name": "JMIN",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "nowimyoung",
+      "name": "NOWIMYOUNG",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "system-seoul",
+      "name": "SYSTEM SEOUL",
+      "aliases": [
+        "시스템서울"
+      ],
+      "genres": []
+    },
+    {
+      "id": "the-cohort",
+      "name": "THE COHORT",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "kid-milli",
+      "name": "키드밀리",
+      "aliases": [
+        "Kid Milli"
+      ],
+      "genres": []
+    },
+    {
+      "id": "okashii",
+      "name": "오카시",
+      "aliases": [
+        "Okashii"
+      ],
+      "genres": []
+    },
+    {
+      "id": "c-jamm",
+      "name": "씨잼",
+      "aliases": [
+        "C Jamm"
+      ],
+      "genres": []
+    },
+    {
+      "id": "black-nut",
+      "name": "블랙넛",
+      "aliases": [
+        "Black Nut"
+      ],
+      "genres": []
+    },
+    {
+      "id": "ek",
+      "name": "EK",
+      "aliases": [
+        "이케이"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jvcki-wai",
+      "name": "JVCKI WAI",
+      "aliases": [
+        "재키와이"
+      ],
+      "genres": []
+    },
+    {
+      "id": "shyboii",
+      "name": "SHYBOII",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "hypnosis-therapy",
+      "name": "HYPNOSIS THERAPY",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "jimmy-paige",
+      "name": "JIMMY PAIGE",
+      "aliases": [
+        "지미페이지"
+      ],
+      "genres": []
+    },
+    {
+      "id": "potty-monkey",
+      "name": "POTTY MONKEY",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "pull-up-22",
+      "name": "PULL UP 22",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "b-free",
+      "name": "B-FREE",
+      "aliases": [
+        "비프리"
+      ],
+      "genres": []
+    },
+    {
+      "id": "kwon-ki-baek",
+      "name": "권기백",
+      "aliases": [
+        "Kwon Ki-baek"
+      ],
+      "genres": []
+    },
+    {
+      "id": "100kgold",
+      "name": "100KGOLD",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "ngm10000",
+      "name": "NGM10000",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "slim-tantan-lee",
+      "name": "SLIM TANTAN LEE",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "roh-yun-ha",
+      "name": "ROH YUN HA",
+      "aliases": [
+        "노윤하"
+      ],
+      "genres": []
+    },
+    {
+      "id": "jew-ian",
+      "name": "JEW IAN",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "kimmy-gone",
+      "name": "KIMMY GONE",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "zico",
+      "name": "지코",
+      "aliases": [
+        "ZICO"
+      ],
+      "genres": []
+    },
+    {
+      "id": "simon-dominic",
+      "name": "사이먼 도미닉",
+      "aliases": [
+        "Simon Dominic"
+      ],
+      "genres": []
+    },
+    {
+      "id": "loopy",
+      "name": "루피",
+      "aliases": [
+        "Loopy"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nafla",
+      "name": "나플라",
+      "aliases": [
+        "NAFLA"
+      ],
+      "genres": []
+    },
+    {
+      "id": "e-sens",
+      "name": "이센스",
+      "aliases": [
+        "E SENS"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hukky-shibaseki",
+      "name": "HUKKY SHIBASEKI",
+      "aliases": [
+        "허키 시바세키"
+      ],
+      "genres": []
+    },
+    {
+      "id": "swings",
+      "name": "스윙스",
+      "aliases": [
+        "Swings"
+      ],
+      "genres": []
+    },
+    {
+      "id": "nochang",
+      "name": "NOCHANG",
+      "aliases": [
+        "노창"
+      ],
+      "genres": []
+    },
+    {
+      "id": "yuleum",
+      "name": "YULEUM",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "shinjihang",
+      "name": "SHINJIHANG",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "hyeminsong",
+      "name": "HYEMINSONG",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "justhis",
+      "name": "저스디스",
+      "aliases": [
+        "JUSTHIS"
+      ],
+      "genres": []
+    },
+    {
+      "id": "han-yo-han",
+      "name": "한요한",
+      "aliases": [
+        "HAN YO HAN"
+      ],
+      "genres": []
+    },
+    {
+      "id": "noel",
+      "name": "노엘",
+      "aliases": [
+        "NO:EL"
+      ],
+      "genres": []
+    },
+    {
+      "id": "osun",
+      "name": "OSUN",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "verbal-jint",
+      "name": "버벌진트",
+      "aliases": [
+        "Verbal Jint"
+      ],
+      "genres": []
+    },
+    {
+      "id": "zene-the-zilla",
+      "name": "ZENE THE ZILLA",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "nosun",
+      "name": "NOSUN",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "trade-l",
+      "name": "TRADE L",
+      "aliases": [
+        "트레이드 엘"
+      ],
+      "genres": []
+    },
+    {
+      "id": "untell",
+      "name": "UNTELL",
+      "aliases": [
+        "언텔"
+      ],
+      "genres": []
+    },
+    {
+      "id": "millimax",
+      "name": "MILLIMAX",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "don-malik",
+      "name": "DON MALIK",
+      "aliases": [
+        "돈 말릭"
+      ],
+      "genres": []
+    },
+    {
+      "id": "hash-swan",
+      "name": "HASH SWAN",
+      "aliases": [
+        "해쉬스완"
+      ],
+      "genres": []
+    },
+    {
+      "id": "keem-hyo-eun",
+      "name": "KEEM HYO-EUN",
+      "aliases": [
+        "김효은"
+      ],
+      "genres": []
+    },
+    {
+      "id": "big-9ulpo",
+      "name": "BIG 9ULPO",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "jin",
+      "name": "JIN",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "panda-gomm",
+      "name": "PANDA GOMM",
+      "aliases": [
+        "팬다곰"
+      ],
+      "genres": []
+    },
+    {
+      "id": "haif",
+      "name": "HAIF",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "yf",
+      "name": "YF",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "lov3rboi",
+      "name": "LOV3RBOI",
+      "aliases": [],
+      "genres": []
+    },
+    {
+      "id": "daedongdangyeol",
+      "name": "DAEDONGDANGYEOL",
+      "aliases": [
+        "대동단결"
+      ],
+      "genres": []
+    }
+  ],
+  "performances": [],
+  "notes": "공식 인스타그램 1차 라인업 포스터를 읽어 옮김(주최 CULTURE THINK). 주최 측 표현은 '86팀'이지만 포스터에는 레이블 묶음, 합동 무대(JAY PARK x SIK-K x LIL MOSHPIT, ASH ISLAND x BE'O, E SENS with HUKKY SHIBASEKI, HAN YO HAN x NO:EL, YOUNG INMA GRILLZ = 권기백, 100KGOLD, NGM10000)로 적혀 있어 사람과 팀 단위로 풀어 82개 항목으로 넣음. 식케이는 1일차 합동 무대와 2일차 KC 무대에 모두 나옴. THE COHORT는 'COMING SOON'(세부 미공개). 포스터 맨 아래 'AND MANY MORE'. 요일: 4/9 박재범, 식케이, 릴 모쉬핏, pH-1, 릴보이, 우디고차일드, 다이나믹듀오, 비와이, 쿠기, 애쉬 아일랜드, 비오, 카모, 바비, 주헌, ROYAL 44, DIRTY PLAY, UNEDUCATED KID, POLODARED, FLEEKY BANG, TRAY B, LUCI GANG, HYOI, GEMINI, SINCE, UNOFFICIALBOYY, OSIGGY, D.ARK / 4/10 HAON, JMIN, NOWIMYOUNG, SYSTEM SEOUL, THE COHORT, 키드밀리, 오카시, 씨잼, 블랙넛, EK, JVCKI WAI, SHYBOII, HYPNOSIS THERAPY, JIMMY PAIGE, POTTY MONKEY, PULL UP 22, B-FREE, 권기백, 100KGOLD, NGM10000, SLIM TANTAN LEE, ROH YUN HA, JEW IAN, KIMMY GONE / 4/11 지코, 사이먼 도미닉, 루피, 나플라, 이센스, HUKKY SHIBASEKI, 스윙스, NOCHANG, YULEUM, SHINJIHANG, HYEMINSONG, 저스디스, 한요한, 노엘, OSUN, 버벌진트, ZENE THE ZILLA, NOSUN, TRADE L, UNTELL, MILLIMAX, DON MALIK, HASH SWAN, KEEM HYO-EUN, BIG 9ULPO, JIN, PANDA GOMM, HAIF, YF, LOV3RBOI, DAEDONGDANGYEOL. 레이블 표기: H1GHR MUSIC, MIDNIGHT RECORD, KC, POV, HEEDAE, TNMG THE NICE MUSIC, JUST MUSIC, AMBITION MUSIK, HW MUSIC. 한글 표기는 널리 쓰는 이름만 붙이고 확신 없는 것은 포스터 영문 그대로 둠. NOL 블라인드 티켓 상품은 장소를 아직 '서울 일대(추후 공개)'로 적고 있음. 1일권(VIP, 1ST)은 2026-12-18 18:00 오픈(NOL, KREAM, 카카오톡 선물하기, Trip.com)이라 상품 주소가 아직 없음. 1차 라인업 포스터는 인스타그램에만 있어(기한 있는 서명 주소) lineupImageURL은 비움. poster.imageURL은 NOL 블라인드 티켓 포스터(라인업 없는 판)."
+}
