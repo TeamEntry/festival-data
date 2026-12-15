@@ -132,6 +132,8 @@ def festival_page(festival_id, api, paths):
     for s in f.get("sources", []):
         parts.append(f"<li>출처: <a href='{e(s['url'])}'>{e(s['label'])}</a></li>")
     parts.append(f"<li><a href='{REPOSITORY}/commits/main/festivals/{festival_id}'>바뀐 기록</a></li></ul>")
+    if f.get("notes"):
+        parts.append(f"<h2>메모</h2><p class='sub' style='white-space:pre-line'>{e(f['notes'])}</p>")
     artists = {a["id"]: a for a in f.get("artists", [])}
     stages = f.get("stages", [])
     performances = f.get("performances", [])
@@ -209,7 +211,11 @@ def main():
         os.makedirs(os.path.join(SITE, "festivals"), exist_ok=True)
         with open(os.path.join(SITE, "festivals", f"{festival_id}.html"), "w", encoding="utf-8") as out:
             out.write(festival_page(festival_id, api, paths))
-    write_json(os.path.join(SITE, "api", "v1", "index.json"), {"schemaVersion": SCHEMA_VERSION, "festivals": index})
+    published = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    write_json(
+        os.path.join(SITE, "api", "v1", "index.json"),
+        {"schemaVersion": SCHEMA_VERSION, "generatedAt": published, "festivals": index},
+    )
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as out:
         out.write(index_page(entries, generated))
     with open(os.path.join(SITE, ".nojekyll"), "w") as out:
