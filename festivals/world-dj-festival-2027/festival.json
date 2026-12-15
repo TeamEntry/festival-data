@@ -1,0 +1,32 @@
+{
+  "id": "world-dj-festival-2027",
+  "name": "월드 디제이 페스티벌 2027",
+  "year": 2027,
+  "firstDay": "2027-06-12",
+  "dayCount": 2,
+  "venue": "서울랜드",
+  "venueLocation": {
+    "latitude": 37.4341,
+    "longitude": 127.0203,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#7A3FF2",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26014860"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": null,
+    "backgroundHex": "#140A24"
+  },
+  "siteMap": null,
+  "sources": [],
+  "stages": [],
+  "artists": [],
+  "performances": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "waterbomb-seoul-2027",
+  "name": "워터밤 서울 2027",
+  "year": 2027,
+  "firstDay": "2027-07-24",
+  "dayCount": 2,
+  "venue": "킨텍스 야외 글로벌 스테이지",
+  "venueLocation": {
+    "latitude": 37.6647,
+    "longitude": 126.7419,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#F21CE0",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "워터밤 공식 예매 안내",
+      "url": "https://www.waterbombfestival.com/ticket-seoul"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": null,
+    "backgroundHex": "#FFF000"
+  },
+  "siteMap": null,
+  "sources": [],
+  "stages": [],
+  "artists": [],
+  "performances": []
+}

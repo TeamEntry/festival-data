@@ -1,0 +1,30 @@
+{
+  "id": "beautiful-mint-life-2026",
+  "name": "뷰티풀 민트 라이프 2026",
+  "year": 2026,
+  "firstDay": "2026-05-30",
+  "dayCount": 2,
+  "venue": "문화비축기지",
+  "venueLocation": {
+    "latitude": 37.5716,
+    "longitude": 126.8935,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#E5566D",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": null,
+    "backgroundHex": "#191C19"
+  },
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2026
+  },
+  "sources": [],
+  "stages": [],
+  "artists": [],
+  "performances": []
+}

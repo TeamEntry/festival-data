@@ -1,0 +1,113 @@
+{
+  "id": "autumn-star-2025",
+  "name": "자라섬 재즈 페스티벌 2025",
+  "year": 2025,
+  "firstDay": "2025-10-11",
+  "dayCount": 2,
+  "venue": "가평 자라섬",
+  "venueLocation": {
+    "latitude": 37.817,
+    "longitude": 127.524,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#9B5DE5",
+  "status": "scheduled",
+  "timetablePublished": true,
+  "tickets": [],
+  "poster": null,
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2025
+  },
+  "sources": [],
+  "stages": [
+    {
+      "id": "olympic",
+      "location": {
+        "latitude": 37.818,
+        "longitude": 127.5225
+      },
+      "name": "재즈 아일랜드"
+    },
+    {
+      "id": "lake",
+      "location": {
+        "latitude": 37.816,
+        "longitude": 127.526
+      },
+      "name": "파티 스테이지"
+    }
+  ],
+  "artists": [
+    {
+      "aliases": [],
+      "genres": [
+        "재즈"
+      ],
+      "id": "as-comet",
+      "name": "윤석철 트리오"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "재즈"
+      ],
+      "id": "as-orbit",
+      "name": "나윤선"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "재즈"
+      ],
+      "id": "as-milkyway",
+      "name": "웅산"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "재즈"
+      ],
+      "id": "as-moonlight",
+      "name": "말로"
+    }
+  ],
+  "performances": [
+    {
+      "id": "as-comet",
+      "artist": "as-comet",
+      "stage": "lake",
+      "day": "2025-10-11",
+      "start": "14:00",
+      "end": "14:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "as-orbit",
+      "artist": "as-orbit",
+      "stage": "olympic",
+      "day": "2025-10-11",
+      "start": "17:00",
+      "end": "18:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "as-milkyway",
+      "artist": "as-milkyway",
+      "stage": "olympic",
+      "day": "2025-10-12",
+      "start": "16:00",
+      "end": "16:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "as-moonlight",
+      "artist": "as-moonlight",
+      "stage": "lake",
+      "day": "2025-10-12",
+      "start": "18:30",
+      "end": "19:30",
+      "state": "scheduled"
+    }
+  ]
+}

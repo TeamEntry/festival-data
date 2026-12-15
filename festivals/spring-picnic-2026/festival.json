@@ -1,0 +1,115 @@
+{
+  "id": "spring-picnic-2026",
+  "name": "서울재즈페스티벌 2026",
+  "year": 2026,
+  "firstDay": "2026-05-22",
+  "dayCount": 3,
+  "venue": "올림픽공원",
+  "venueLocation": {
+    "latitude": 37.5207,
+    "longitude": 127.1215,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#F4A261",
+  "status": "scheduled",
+  "timetablePublished": true,
+  "tickets": [],
+  "poster": null,
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2026
+  },
+  "sources": [],
+  "stages": [
+    {
+      "id": "grass",
+      "location": {
+        "latitude": 37.5195,
+        "longitude": 127.117
+      },
+      "name": "메이 포레스트"
+    },
+    {
+      "id": "tree",
+      "location": {
+        "latitude": 37.5225,
+        "longitude": 127.126
+      },
+      "name": "스프링 가든"
+    }
+  ],
+  "artists": [
+    {
+      "aliases": [],
+      "genres": [
+        "재즈",
+        "팝"
+      ],
+      "id": "sp-cherry",
+      "name": "선우정아"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "재즈",
+        "팝"
+      ],
+      "id": "sp-kite",
+      "name": "이진아"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "팝"
+      ],
+      "id": "sp-lemon",
+      "name": "적재"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "팝"
+      ],
+      "id": "sp-bubble",
+      "name": "10CM"
+    }
+  ],
+  "performances": [
+    {
+      "id": "sp-cherry",
+      "artist": "sp-cherry",
+      "stage": "grass",
+      "day": "2026-05-23",
+      "start": "13:00",
+      "end": "13:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "sp-kite",
+      "artist": "sp-kite",
+      "stage": "tree",
+      "day": "2026-05-23",
+      "start": "15:00",
+      "end": "15:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "sp-lemon",
+      "artist": "sp-lemon",
+      "stage": "grass",
+      "day": "2026-05-24",
+      "start": "16:00",
+      "end": "16:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "sp-bubble",
+      "artist": "sp-bubble",
+      "stage": "tree",
+      "day": "2026-05-24",
+      "start": "18:00",
+      "end": "19:00",
+      "state": "scheduled"
+    }
+  ]
+}

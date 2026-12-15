@@ -1,0 +1,78 @@
+{
+  "id": "lets-rock-2026",
+  "name": "렛츠락 페스티벌 2026",
+  "year": 2026,
+  "firstDay": "2026-10-03",
+  "dayCount": 2,
+  "venue": "난지한강공원",
+  "venueLocation": {
+    "latitude": 37.5663,
+    "longitude": 126.8758,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#E04E8B",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26010980"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": "poster.jpg",
+    "backgroundHex": "#F08FB5"
+  },
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2026
+  },
+  "sources": [],
+  "stages": [],
+  "artists": [
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "lr-1",
+      "name": "Nothing But Thieves"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "lr-2",
+      "name": "넬"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "lr-3",
+      "name": "자우림"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "lr-4",
+      "name": "국카스텐"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "lr-5",
+      "name": "크라잉넛"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "lr-6",
+      "name": "노브레인"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "lr-7",
+      "name": "갤럭시 익스프레스"
+    }
+  ],
+  "performances": []
+}

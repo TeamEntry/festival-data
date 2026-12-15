@@ -1,0 +1,28 @@
+{
+  "id": "air-house-2027",
+  "name": "디 에어하우스 2027",
+  "year": 2027,
+  "firstDay": "2027-05-28",
+  "dayCount": 3,
+  "venue": "남이섬",
+  "venueLocation": {
+    "latitude": 37.7917,
+    "longitude": 127.5251,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#3F8F6B",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "KREAM",
+      "url": "https://kream.co.kr/content/21536"
+    }
+  ],
+  "poster": null,
+  "siteMap": null,
+  "sources": [],
+  "stages": [],
+  "artists": [],
+  "performances": []
+}

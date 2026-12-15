@@ -1,0 +1,159 @@
+{
+  "id": "first-music-station-2027",
+  "name": "퍼스트 뮤직 스테이션 2027",
+  "year": 2027,
+  "firstDay": "2027-01-30",
+  "dayCount": 2,
+  "venue": "킨텍스",
+  "venueLocation": {
+    "latitude": 37.6656,
+    "longitude": 126.7413,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#E4003A",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26016908"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": "lineup.jpg",
+    "backgroundHex": "#7A0F2A"
+  },
+  "siteMap": null,
+  "sources": [],
+  "stages": [],
+  "artists": [
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "fms-1",
+      "name": "공원"
+    },
+    {
+      "aliases": [
+        "Far East Asian Tigers"
+      ],
+      "genres": [],
+      "id": "fms-2",
+      "name": "극동아시아타이거즈"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "fms-3",
+      "name": "더 폴스"
+    },
+    {
+      "aliases": [
+        "Redoor"
+      ],
+      "genres": [],
+      "id": "fms-4",
+      "name": "리도어"
+    },
+    {
+      "aliases": [
+        "Sanbo"
+      ],
+      "genres": [],
+      "id": "fms-5",
+      "name": "산보"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "fms-6",
+      "name": "점무"
+    },
+    {
+      "aliases": [
+        "KARDI"
+      ],
+      "genres": [],
+      "id": "fms-7",
+      "name": "카디"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "fms-8",
+      "name": "페퍼톤스"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "fms-9",
+      "name": "하이파이유니콘"
+    },
+    {
+      "aliases": [
+        "Dragon Pony"
+      ],
+      "genres": [],
+      "id": "fms-10",
+      "name": "드래곤포니"
+    },
+    {
+      "aliases": [
+        "Lacuna"
+      ],
+      "genres": [],
+      "id": "fms-11",
+      "name": "라쿠나"
+    },
+    {
+      "aliases": [
+        "LUCY"
+      ],
+      "genres": [],
+      "id": "fms-12",
+      "name": "루시"
+    },
+    {
+      "aliases": [
+        "THE SOLUTIONS"
+      ],
+      "genres": [],
+      "id": "fms-13",
+      "name": "솔루션스"
+    },
+    {
+      "aliases": [
+        "에이엠피"
+      ],
+      "genres": [],
+      "id": "fms-14",
+      "name": "AxMxP"
+    },
+    {
+      "aliases": [
+        "FTISLAND"
+      ],
+      "genres": [],
+      "id": "fms-15",
+      "name": "FT아일랜드"
+    },
+    {
+      "aliases": [
+        "N.Flying"
+      ],
+      "genres": [],
+      "id": "fms-16",
+      "name": "엔플라잉"
+    },
+    {
+      "aliases": [
+        "FuturePeerClub"
+      ],
+      "genres": [],
+      "id": "fms-17",
+      "name": "퓨처피어클럽"
+    }
+  ],
+  "performances": []
+}

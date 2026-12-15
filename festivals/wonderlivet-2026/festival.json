@@ -1,0 +1,289 @@
+{
+  "id": "wonderlivet-2026",
+  "name": "원더리벳 2026",
+  "year": 2026,
+  "firstDay": "2026-11-20",
+  "dayCount": 3,
+  "venue": "킨텍스",
+  "venueLocation": {
+    "latitude": 37.6656,
+    "longitude": 126.7413,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#FF6A13",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": "lineup.jpg",
+    "backgroundHex": "#0E0A09"
+  },
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2026
+  },
+  "sources": [],
+  "stages": [],
+  "artists": [
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-1",
+      "name": "THE ORAL CIGARETTES"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-2",
+      "name": "AIWEO"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-3",
+      "name": "amazarashi"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-4",
+      "name": "CLAN QUEEN"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-5",
+      "name": "Conton Candy"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-6",
+      "name": "Da-iCE"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-7",
+      "name": "Hoshimachi Suisei"
+    },
+    {
+      "aliases": [
+        "IDIOTAPE"
+      ],
+      "genres": [],
+      "id": "wl-8",
+      "name": "이디오테잎"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-9",
+      "name": "jo0ji"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-10",
+      "name": "natori"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-11",
+      "name": "nishina"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-12",
+      "name": "ReoNa"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-13",
+      "name": "송소희"
+    },
+    {
+      "aliases": [
+        "THORNAPPLE"
+      ],
+      "genres": [],
+      "id": "wl-14",
+      "name": "쏜애플"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-15",
+      "name": "[Alexandros]"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-16",
+      "name": "CHiCO with HoneyWorks"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-17",
+      "name": "FREDERIC"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-18",
+      "name": "한로로"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-19",
+      "name": "indigo la End"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-20",
+      "name": "Kyary Pamyu Pamyu"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-21",
+      "name": "Midnight Grand Orchestra"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-22",
+      "name": "MyGO!!!!!"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-23",
+      "name": "Roselia"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-24",
+      "name": "SAMBOMASTER"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-25",
+      "name": "TAK with Hatsune Miku & Kasane Teto"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-26",
+      "name": "Tani Yuuki"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-27",
+      "name": "더 셰퍼드 보이즈"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-28",
+      "name": "yama"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-29",
+      "name": "YUZU"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-30",
+      "name": "Ai Otsuka"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-31",
+      "name": "BRANDY SENKI"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-32",
+      "name": "CANDY TUNE"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-33",
+      "name": "Chevon"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-34",
+      "name": "eill"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-35",
+      "name": "HUMBREADERS"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-36",
+      "name": "KUROMI"
+    },
+    {
+      "aliases": [
+        "윤마치"
+      ],
+      "genres": [],
+      "id": "wl-37",
+      "name": "MRCH"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-38",
+      "name": "넬"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-39",
+      "name": "QWER"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-40",
+      "name": "SUKIMASWITCH"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-41",
+      "name": "SWEET STEADY"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "wl-42",
+      "name": "Tomatomat"
+    }
+  ],
+  "performances": []
+}

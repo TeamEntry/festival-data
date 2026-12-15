@@ -1,0 +1,155 @@
+{
+  "id": "summer-wave-2025",
+  "name": "렛츠락 페스티벌 2025",
+  "year": 2025,
+  "firstDay": "2025-07-26",
+  "dayCount": 2,
+  "venue": "난지한강공원",
+  "venueLocation": {
+    "latitude": 37.5663,
+    "longitude": 126.8758,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#3A86FF",
+  "status": "scheduled",
+  "timetablePublished": true,
+  "tickets": [],
+  "poster": null,
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2025
+  },
+  "sources": [],
+  "stages": [
+    {
+      "id": "beach",
+      "location": {
+        "latitude": 37.567,
+        "longitude": 126.8735
+      },
+      "name": "렛츠 스테이지"
+    },
+    {
+      "id": "pine",
+      "location": {
+        "latitude": 37.5655,
+        "longitude": 126.8785
+      },
+      "name": "락 스테이지"
+    }
+  ],
+  "artists": [
+    {
+      "aliases": [],
+      "genres": [
+        "펑크",
+        "록"
+      ],
+      "id": "sw-seagull",
+      "name": "크라잉넛"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "록"
+      ],
+      "id": "sw-sunscreen",
+      "name": "몽니"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "인디",
+        "록"
+      ],
+      "id": "sw-tide",
+      "name": "위아더나잇"
+    },
+    {
+      "aliases": [],
+      "genres": [
+        "인디",
+        "록"
+      ],
+      "id": "sw-hourglass",
+      "name": "새소년"
+    },
+    {
+      "aliases": [
+        "Say Sue Me"
+      ],
+      "genres": [
+        "인디",
+        "록"
+      ],
+      "id": "sw-shell",
+      "name": "세이수미"
+    },
+    {
+      "aliases": [
+        "IDIOTAPE"
+      ],
+      "genres": [
+        "일렉트로닉"
+      ],
+      "id": "sw-lighthouse",
+      "name": "이디오테잎"
+    }
+  ],
+  "performances": [
+    {
+      "id": "sw-seagull",
+      "artist": "sw-seagull",
+      "stage": "beach",
+      "day": "2025-07-26",
+      "start": "15:00",
+      "end": "15:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "sw-sunscreen",
+      "artist": "sw-sunscreen",
+      "stage": "pine",
+      "day": "2025-07-26",
+      "start": "17:00",
+      "end": "17:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "sw-tide",
+      "artist": "sw-tide",
+      "stage": "beach",
+      "day": "2025-07-26",
+      "start": "19:00",
+      "end": "20:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "sw-hourglass",
+      "artist": "sw-hourglass",
+      "stage": "pine",
+      "day": "2025-07-27",
+      "start": "14:00",
+      "end": "14:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "sw-shell",
+      "artist": "sw-shell",
+      "stage": "pine",
+      "day": "2025-07-27",
+      "start": "16:00",
+      "end": "16:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "sw-lighthouse",
+      "artist": "sw-lighthouse",
+      "stage": "beach",
+      "day": "2025-07-27",
+      "start": "19:30",
+      "end": "20:40",
+      "state": "scheduled"
+    }
+  ]
+}

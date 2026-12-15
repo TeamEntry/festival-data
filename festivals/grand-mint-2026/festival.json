@@ -1,0 +1,364 @@
+{
+  "id": "grand-mint-2026",
+  "name": "그랜드 민트 페스티벌 2026",
+  "year": 2026,
+  "firstDay": "2026-10-17",
+  "dayCount": 2,
+  "venue": "올림픽공원",
+  "venueLocation": {
+    "latitude": 37.5207,
+    "longitude": 127.1215,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#C9799F",
+  "status": "scheduled",
+  "timetablePublished": false,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26010721"
+    },
+    {
+      "seller": "YES24 티켓",
+      "url": "https://ticket.yes24.com"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": "lineup.jpg",
+    "backgroundHex": "#DDBBD2"
+  },
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2026
+  },
+  "sources": [],
+  "stages": [],
+  "artists": [
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-1",
+      "name": "이소라"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-2",
+      "name": "이승윤"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-3",
+      "name": "장기하"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-4",
+      "name": "페퍼톤스"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-5",
+      "name": "홍이삭"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-6",
+      "name": "카더가든"
+    },
+    {
+      "aliases": [
+        "TOUCHED"
+      ],
+      "genres": [],
+      "id": "gmf-7",
+      "name": "터치드"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-8",
+      "name": "적재"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-9",
+      "name": "정준일"
+    },
+    {
+      "aliases": [
+        "Lacuna"
+      ],
+      "genres": [],
+      "id": "gmf-10",
+      "name": "라쿠나"
+    },
+    {
+      "aliases": [
+        "Redoor"
+      ],
+      "genres": [],
+      "id": "gmf-11",
+      "name": "리도어"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-12",
+      "name": "바이 바이 배드맨"
+    },
+    {
+      "aliases": [
+        "OWALLOIL"
+      ],
+      "genres": [],
+      "id": "gmf-13",
+      "name": "오월오일"
+    },
+    {
+      "aliases": [
+        "jisokuryClub"
+      ],
+      "genres": [],
+      "id": "gmf-14",
+      "name": "지소쿠리클럽"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-15",
+      "name": "알레프"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-16",
+      "name": "유라"
+    },
+    {
+      "aliases": [
+        "SUMIN"
+      ],
+      "genres": [],
+      "id": "gmf-17",
+      "name": "수민"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-18",
+      "name": "거니"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-19",
+      "name": "연정"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-20",
+      "name": "하이파이유니콘"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-21",
+      "name": "리브아워티어스"
+    },
+    {
+      "aliases": [
+        "Confined White"
+      ],
+      "genres": [],
+      "id": "gmf-22",
+      "name": "컨파인드 화이트"
+    },
+    {
+      "aliases": [
+        "FuturePeerClub"
+      ],
+      "genres": [],
+      "id": "gmf-23",
+      "name": "퓨처피어클럽"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-24",
+      "name": "러브이즈사이클"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-25",
+      "name": "윤하"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-26",
+      "name": "십란(십센치X소란)"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-27",
+      "name": "이석원"
+    },
+    {
+      "aliases": [
+        "CNBLUE"
+      ],
+      "genres": [],
+      "id": "gmf-28",
+      "name": "씨엔블루"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-29",
+      "name": "로이킴"
+    },
+    {
+      "aliases": [
+        "THORNAPPLE"
+      ],
+      "genres": [],
+      "id": "gmf-30",
+      "name": "쏜애플"
+    },
+    {
+      "aliases": [
+        "N.Flying"
+      ],
+      "genres": [],
+      "id": "gmf-31",
+      "name": "엔플라잉"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-32",
+      "name": "정승환"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-33",
+      "name": "볼빨간사춘기"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-34",
+      "name": "선우정아"
+    },
+    {
+      "aliases": [
+        "THE SOLUTIONS"
+      ],
+      "genres": [],
+      "id": "gmf-35",
+      "name": "솔루션스"
+    },
+    {
+      "aliases": [
+        "ONEWE"
+      ],
+      "genres": [],
+      "id": "gmf-36",
+      "name": "원위"
+    },
+    {
+      "aliases": [
+        "Dragon Pony"
+      ],
+      "genres": [],
+      "id": "gmf-37",
+      "name": "드래곤포니"
+    },
+    {
+      "aliases": [
+        "Far East Asian Tigers"
+      ],
+      "genres": [],
+      "id": "gmf-38",
+      "name": "극동아시아타이거즈"
+    },
+    {
+      "aliases": [
+        "KACHISAN"
+      ],
+      "genres": [],
+      "id": "gmf-39",
+      "name": "까치산"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-40",
+      "name": "신인류"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-41",
+      "name": "신지훈"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-42",
+      "name": "이오욱(LOW)"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-43",
+      "name": "닙아카이브"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-44",
+      "name": "로시"
+    },
+    {
+      "aliases": [
+        "Tokai"
+      ],
+      "genres": [],
+      "id": "gmf-45",
+      "name": "토카이"
+    },
+    {
+      "aliases": [
+        "Sanbo"
+      ],
+      "genres": [],
+      "id": "gmf-46",
+      "name": "산보"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-47",
+      "name": "구구"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "gmf-48",
+      "name": "과카몰리"
+    }
+  ],
+  "performances": []
+}

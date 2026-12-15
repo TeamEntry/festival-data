@@ -1,0 +1,579 @@
+{
+  "id": "countdown-fantasy-2026",
+  "name": "카운트다운 판타지 2026-2027",
+  "year": 2026,
+  "firstDay": "2026-12-31",
+  "dayCount": 1,
+  "venue": "킨텍스",
+  "venueLocation": {
+    "latitude": 37.6656,
+    "longitude": 126.7413,
+    "radiusMeters": 1500
+  },
+  "colorHex": "#2BE23A",
+  "status": "scheduled",
+  "timetablePublished": true,
+  "tickets": [
+    {
+      "seller": "NOL 티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26014568"
+    },
+    {
+      "seller": "YES24 티켓",
+      "url": "https://ticket.yes24.com"
+    }
+  ],
+  "poster": {
+    "file": "poster.jpg",
+    "lineupFile": "poster.jpg",
+    "backgroundHex": "#2F3E5C"
+  },
+  "siteMap": {
+    "file": "site-map.jpg",
+    "year": 2026
+  },
+  "sources": [],
+  "stages": [
+    {
+      "id": "stardust",
+      "name": "스테이션 스타더스트"
+    },
+    {
+      "id": "vivid",
+      "name": "비비드 플래닛 27"
+    },
+    {
+      "id": "whitemoon",
+      "name": "화이트문 라운지"
+    }
+  ],
+  "artists": [
+    {
+      "aliases": [
+        "Tokai"
+      ],
+      "genres": [],
+      "id": "cdf-tokai",
+      "name": "토카이"
+    },
+    {
+      "aliases": [
+        "KACHISAN"
+      ],
+      "genres": [],
+      "id": "cdf-kachisan",
+      "name": "까치산"
+    },
+    {
+      "aliases": [
+        "Band Nah"
+      ],
+      "genres": [],
+      "id": "cdf-band-nah",
+      "name": "나상현씨밴드"
+    },
+    {
+      "aliases": [
+        "jisokuryClub"
+      ],
+      "genres": [],
+      "id": "cdf-jisokury-club",
+      "name": "지소쿠리클럽"
+    },
+    {
+      "aliases": [
+        "Dragon Pony"
+      ],
+      "genres": [],
+      "id": "cdf-dragon-pony",
+      "name": "드래곤포니"
+    },
+    {
+      "aliases": [
+        "Far East Asian Tigers"
+      ],
+      "genres": [],
+      "id": "cdf-far-east-asian-tigers",
+      "name": "극동아시아타이거즈"
+    },
+    {
+      "aliases": [
+        "TOUCHED"
+      ],
+      "genres": [],
+      "id": "cdf-touched",
+      "name": "터치드"
+    },
+    {
+      "aliases": [
+        "HYUKOH"
+      ],
+      "genres": [],
+      "id": "cdf-hyukoh",
+      "name": "혁오"
+    },
+    {
+      "aliases": [
+        "Silica Gel"
+      ],
+      "genres": [],
+      "id": "cdf-silica-gel",
+      "name": "실리카겔"
+    },
+    {
+      "aliases": [
+        "Lacuna"
+      ],
+      "genres": [],
+      "id": "cdf-lacuna",
+      "name": "라쿠나"
+    },
+    {
+      "aliases": [
+        "오팔디"
+      ],
+      "genres": [],
+      "id": "cdf-58d",
+      "name": "58D"
+    },
+    {
+      "aliases": [
+        "Confined White"
+      ],
+      "genres": [],
+      "id": "cdf-confined-white",
+      "name": "컨파인드 화이트"
+    },
+    {
+      "aliases": [
+        "에이엠피"
+      ],
+      "genres": [],
+      "id": "cdf-axmxp",
+      "name": "AxMxP"
+    },
+    {
+      "aliases": [
+        "can't be blue"
+      ],
+      "genres": [],
+      "id": "cdf-cant-be-blue",
+      "name": "캔트비블루"
+    },
+    {
+      "aliases": [
+        "OWALLOIL"
+      ],
+      "genres": [],
+      "id": "cdf-owalloil",
+      "name": "오월오일"
+    },
+    {
+      "aliases": [
+        "ONEWE"
+      ],
+      "genres": [],
+      "id": "cdf-onewe",
+      "name": "원위"
+    },
+    {
+      "aliases": [
+        "Redoor"
+      ],
+      "genres": [],
+      "id": "cdf-redoor",
+      "name": "리도어"
+    },
+    {
+      "aliases": [
+        "FTISLAND"
+      ],
+      "genres": [],
+      "id": "cdf-ftisland",
+      "name": "FT아일랜드"
+    },
+    {
+      "aliases": [
+        "CNBLUE"
+      ],
+      "genres": [],
+      "id": "cdf-cnblue",
+      "name": "씨엔블루"
+    },
+    {
+      "aliases": [
+        "LUCY"
+      ],
+      "genres": [],
+      "id": "cdf-lucy",
+      "name": "루시"
+    },
+    {
+      "aliases": [
+        "FuturePeerClub"
+      ],
+      "genres": [],
+      "id": "cdf-future-peer-club",
+      "name": "퓨처피어클럽"
+    },
+    {
+      "aliases": [
+        "Sanbo"
+      ],
+      "genres": [],
+      "id": "cdf-sanbo",
+      "name": "산보"
+    },
+    {
+      "aliases": [
+        "OYSTERS"
+      ],
+      "genres": [],
+      "id": "cdf-oysters",
+      "name": "오이스터즈"
+    },
+    {
+      "aliases": [
+        "POSER"
+      ],
+      "genres": [],
+      "id": "cdf-poser",
+      "name": "포져군단"
+    },
+    {
+      "aliases": [
+        "LOW HIGH LOW"
+      ],
+      "genres": [],
+      "id": "cdf-low-high-low",
+      "name": "로우하이로우"
+    },
+    {
+      "aliases": [
+        "GREENFLAMEBOYS"
+      ],
+      "genres": [],
+      "id": "cdf-greenflameboys",
+      "name": "초록불꽃소년단"
+    },
+    {
+      "aliases": [
+        "THE SOLUTIONS"
+      ],
+      "genres": [],
+      "id": "cdf-the-solutions",
+      "name": "솔루션스"
+    },
+    {
+      "aliases": [
+        "KARDI"
+      ],
+      "genres": [],
+      "id": "cdf-kardi",
+      "name": "카디"
+    },
+    {
+      "aliases": [
+        "LIFERADIO"
+      ],
+      "genres": [],
+      "id": "cdf-liferadio",
+      "name": "라이프라디오"
+    },
+    {
+      "aliases": [
+        "IDIOTAPE"
+      ],
+      "genres": [],
+      "id": "cdf-idiotape",
+      "name": "이디오테잎"
+    },
+    {
+      "aliases": [],
+      "genres": [],
+      "id": "cdf-funkin-cat",
+      "name": "DJ 펀킨캣"
+    }
+  ],
+  "performances": [
+    {
+      "id": "cdf-tokai",
+      "artist": "cdf-tokai",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "15:30",
+      "end": "16:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-kachisan",
+      "artist": "cdf-kachisan",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "16:30",
+      "end": "17:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-band-nah",
+      "artist": "cdf-band-nah",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "17:30",
+      "end": "18:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-jisokury-club",
+      "artist": "cdf-jisokury-club",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "18:30",
+      "end": "19:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-dragon-pony",
+      "artist": "cdf-dragon-pony",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "19:30",
+      "end": "20:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-far-east-asian-tigers",
+      "artist": "cdf-far-east-asian-tigers",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "20:40",
+      "end": "21:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-touched",
+      "artist": "cdf-touched",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "22:00",
+      "end": "22:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-hyukoh",
+      "artist": "cdf-hyukoh",
+      "stage": "stardust",
+      "day": "2026-12-31",
+      "start": "23:20",
+      "end": "00:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-silica-gel",
+      "artist": "cdf-silica-gel",
+      "stage": "stardust",
+      "day": "2027-01-01",
+      "start": "00:50",
+      "end": "01:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-lacuna",
+      "artist": "cdf-lacuna",
+      "stage": "stardust",
+      "day": "2027-01-01",
+      "start": "02:00",
+      "end": "02:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-58d",
+      "artist": "cdf-58d",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "14:00",
+      "end": "14:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-confined-white",
+      "artist": "cdf-confined-white",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "14:50",
+      "end": "15:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-axmxp",
+      "artist": "cdf-axmxp",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "15:50",
+      "end": "16:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-cant-be-blue",
+      "artist": "cdf-cant-be-blue",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "16:50",
+      "end": "17:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-owalloil",
+      "artist": "cdf-owalloil",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "17:50",
+      "end": "18:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-onewe",
+      "artist": "cdf-onewe",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "19:00",
+      "end": "19:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-redoor",
+      "artist": "cdf-redoor",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "20:20",
+      "end": "21:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-ftisland",
+      "artist": "cdf-ftisland",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "21:40",
+      "end": "22:30",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-cnblue",
+      "artist": "cdf-cnblue",
+      "stage": "vivid",
+      "day": "2026-12-31",
+      "start": "23:00",
+      "end": "23:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-lucy",
+      "artist": "cdf-lucy",
+      "stage": "vivid",
+      "day": "2027-01-01",
+      "start": "00:20",
+      "end": "01:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-future-peer-club",
+      "artist": "cdf-future-peer-club",
+      "stage": "whitemoon",
+      "day": "2026-12-31",
+      "start": "17:30",
+      "end": "18:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-sanbo",
+      "artist": "cdf-sanbo",
+      "stage": "whitemoon",
+      "day": "2026-12-31",
+      "start": "18:30",
+      "end": "19:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-oysters",
+      "artist": "cdf-oysters",
+      "stage": "whitemoon",
+      "day": "2026-12-31",
+      "start": "19:30",
+      "end": "20:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-poser",
+      "artist": "cdf-poser",
+      "stage": "whitemoon",
+      "day": "2026-12-31",
+      "start": "20:30",
+      "end": "21:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-low-high-low",
+      "artist": "cdf-low-high-low",
+      "stage": "whitemoon",
+      "day": "2026-12-31",
+      "start": "21:30",
+      "end": "22:10",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-greenflameboys",
+      "artist": "cdf-greenflameboys",
+      "stage": "whitemoon",
+      "day": "2026-12-31",
+      "start": "22:30",
+      "end": "23:20",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-the-solutions",
+      "artist": "cdf-the-solutions",
+      "stage": "whitemoon",
+      "day": "2026-12-31",
+      "start": "23:50",
+      "end": "00:40",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-kardi",
+      "artist": "cdf-kardi",
+      "stage": "whitemoon",
+      "day": "2027-01-01",
+      "start": "01:00",
+      "end": "01:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-liferadio",
+      "artist": "cdf-liferadio",
+      "stage": "whitemoon",
+      "day": "2027-01-01",
+      "start": "02:10",
+      "end": "02:50",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-idiotape",
+      "artist": "cdf-idiotape",
+      "stage": "whitemoon",
+      "day": "2027-01-01",
+      "start": "03:10",
+      "end": "04:00",
+      "state": "scheduled"
+    },
+    {
+      "id": "cdf-funkin-cat",
+      "artist": "cdf-funkin-cat",
+      "stage": "whitemoon",
+      "day": "2027-01-01",
+      "start": "04:00",
+      "end": "05:00",
+      "state": "scheduled"
+    }
+  ]
+}
